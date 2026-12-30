@@ -148,3 +148,10 @@ table.anx-tab{display:table;width:100%;border-collapse:collapse;font-size:14.5px
 table.anx-tab th{background:var(--a-goldl,#f6efdd);color:var(--a-gold2,#8a6514);font-weight:700;font-size:13.5px;text-align:left;padding:8px 10px;border-bottom:1px solid var(--a-line,#e6dfcf)}
 table.anx-tab td{padding:8px 10px;border-bottom:1px solid var(--a-line,#e6dfcf);vertical-align:top}
 
+
+/* pastilles de rang A et B des objectifs de connaissance (R2C) */
+span.rgA,span.rgB{display:inline-block;min-width:1.15em;height:1.15em;line-height:1.15em;text-align:center;font:700 .68em/1.15em "DejaVu Sans",Arial,sans-serif;border-radius:4px;margin-left:.35em;vertical-align:.12em;letter-spacing:0;white-space:nowrap}
+span.rgA{background:#b8892b;color:#fff;border:1px solid #8a6514}
+span.rgB{background:transparent;color:#6b6b6b;border:1px solid #9a9a9a}
+html[data-theme=dark] span.rgA,html[data-theme=royal] span.rgA,html[data-theme=vert] span.rgA{background:#d9a81f;color:#1a1a1a;border-color:#f0d48a}
+html[data-theme=dark] span.rgB,html[data-theme=royal] span.rgB,html[data-theme=vert] span.rgB{color:#cfc6b4;border-color:#8d8578}
