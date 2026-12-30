@@ -10,9 +10,13 @@ for dp,dn,fn in os.walk(R):
         if f in ('files.json',) or f.startswith('.'): continue
         p=os.path.join(dp,f); rel=os.path.relpath(p,R)
         files[rel]=hashlib.sha1(open(p,'rb').read()).hexdigest()[:10]
-v=1
+# chg : fichiers modifiés à chaque version, lus par sw.js pour rafraîchir l'application installée
+v,chg=1,{}
 if os.path.exists(R+'/files.json'):
-    try: v=json.load(open(R+'/files.json'))['v']+1
+    try:
+        old=json.load(open(R+'/files.json',encoding='utf8'))
+        v=old['v']+1; chg=old.get('chg') or {}
+        chg[str(v)]=sorted(k for k,h in files.items() if old['files'].get(k)!=h)
     except Exception: pass
-json.dump({'v':v,'changed':'','files':files,'chg':{}}, open(R+'/files.json','w',encoding='utf8'), ensure_ascii=False)
-print('version',v,'|',len(files),'fichiers')
+json.dump({'v':v,'changed':'','files':files,'chg':chg}, open(R+'/files.json','w',encoding='utf8'), ensure_ascii=False)
+print('version',v,'|',len(files),'fichiers |',len(chg.get(str(v),[])),'modifiés')

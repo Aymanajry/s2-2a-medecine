@@ -36,3 +36,7 @@ Sept unités d'enseignement, inscrites d'après les programmes officiels : `card
 
 ## Annales
 - Un sujet d'examen = une fiche `an-<matière>-<année>` dans `data/courses.json` ; l'identifiant en `an-` la place dans le groupe « Annales ». Les fiches synthèse d'annales portent l'identifiant `fa-…` et ne sont jamais étoilées.
+
+## Couleur des encadrés de clarification
+
+Les encadrés « clarification » (classe `.bx rose` : clarifications, pièges, précisions) sont en **bleu turquoise** dans tous les thèmes, jamais en rose. Le nom de classe `rose` est conservé pour ne pas toucher au contenu. Clair : fond `#d9efec`, filet `#1f9a94`, titre `#0f625e`. Sombre : fond `#173f40`, filet `#2ba8a2`, titre `#7fd6d0`.

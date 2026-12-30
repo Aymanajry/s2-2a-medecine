@@ -21,8 +21,8 @@ html[data-theme=vert] .fil{background:#0f3f45}
 html[data-theme=vert] .fil .h{color:#8fdcd8}
 html[data-theme=vert] .def{background:#153c2d;border-color:#d9b24c}
 html[data-theme=vert] .def .h,html[data-theme=vert] .syn .h{color:#f0d48a}
-html[data-theme=vert] .rose{background:#4a1426}
-html[data-theme=vert] .rose .h{color:#f2a0bd}
+html[data-theme=vert] .rose{background:#14474a;border-color:#35b5ae}
+html[data-theme=vert] .rose .h{color:#8be0da}
 html[data-theme=vert] .or{background:#3d2a10}
 html[data-theme=vert] .or .h{color:#f0d48a}
 html[data-theme=vert] .jaune{background:#3a3010}
