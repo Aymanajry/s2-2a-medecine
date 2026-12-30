@@ -1,0 +1,433 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prérequis · neurosciences (EC15)</title><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;color:#23242e;font:13px/1.5 "DejaVu Sans","Segoe UI",system-ui,sans-serif}
+.pf{width:794px;height:1123px;position:relative;background:#fff;overflow:hidden}.in{position:absolute;left:60px;right:60px;top:46px;height:1016px;overflow:hidden}
+.ft{position:absolute;left:60px;right:60px;bottom:24px;border-top:1px solid #dcdfe6;padding-top:5px;font-size:10px;color:#5b6170;display:flex;justify-content:space-between}
+h1{font:700 27px/1.2 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:8px 0 8px}h2{font:700 16.5px/1.3 "DejaVu Serif",Georgia,serif;color:#fff;background:#3d3a8c;padding:9px 14px;margin:16px 0 9px}
+h3{font:700 14px/1.3 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:12px 0 5px}h4{font:700 12px/1.3 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:9px 0 4px}p{margin:0 0 7px}.sub{color:#5b6170;font-size:12px}
+ul{margin:0 0 7px;padding-left:17px}li{margin:0 0 3px}table{width:100%;border-collapse:collapse;font-size:11.6px;line-height:1.42;margin:0 0 9px}th{background:#eceaf8;color:#3d3a8c;text-align:left;padding:5px 7px;border:1px solid #d6d2ee}td{padding:5px 7px;border:1px solid #dfe1e8;vertical-align:top}
+.bx{padding:9px 13px;margin:9px 0;border-left:4px solid;font-size:12.3px}.bx .h{font-weight:700;font-size:10.5px;text-transform:uppercase;margin-bottom:2px}.bx p:last-child,.bx ul:last-child{margin-bottom:0}
+.train{background:#3d3a8c;color:#fff;border-color:#2c2a6b}.train .h{color:#ffd166}.train a{color:#ffd166;font-weight:700;overflow-wrap:anywhere}.fil{background:#e5f4ec;border-color:#1d7a52}.fil .h{color:#1d7a52}.def{background:#eceaf8;border-color:#3d3a8c}.def .h{color:#3d3a8c}.rose{background:#fce6ee;border-color:#c04a7a}.rose .h{color:#b03a6c}.or{background:#f7edcf;border-color:#b8892b}.or .h{color:#8a6514}.jaune{background:#fffbe3;border-color:#e2c044}.jaune .h{color:#8a6d10}.syn{background:#f4f3fc;border-color:#8c86e0}.syn .h{color:#3d3a8c}
+.hcx{background:#fff3b0;border-radius:3px;padding:0 3px}.rk{color:#a8761a;font-weight:700;background:#f7edcf;border-radius:3px;padding:0 4px}svg{display:block;margin:6px auto;max-width:100%}.cap{font-size:10.8px;color:#5b6170;text-align:center;margin:-2px 0 9px}.im{display:block;margin:10px auto 6px;max-width:calc(100% - 20px);max-height:330px;padding:6px;background:transparent;border:5px double #b8892b;outline:1px solid #8a6514;outline-offset:3px;box-shadow:inset 0 0 0 1px #e2c06a}a{color:#3d3a8c}/* thèmes de l'application (fiches de synthèse seulement) */
+html[data-theme=dark] body{color:#e6e4f0}html[data-theme=dark] .pf{background:#1c1b26}
+html[data-theme=dark] h1{color:#c9c3f7}html[data-theme=dark] h3,html[data-theme=dark] h4{color:#b9b3f5}
+html[data-theme=dark] .sub,html[data-theme=dark] .ft,html[data-theme=dark] .cap{color:#a9a6c6}html[data-theme=dark] .ft{border-color:#34324a}
+html[data-theme=dark] th{background:#2a2750;color:#d8d5f5;border-color:#3a3760}html[data-theme=dark] td{border-color:#34324a}
+html[data-theme=dark] .fil{background:#16302a}html[data-theme=dark] .fil .h{color:#7fd8a8}
+html[data-theme=dark] .def{background:#2a2750}html[data-theme=dark] .def .h,html[data-theme=dark] .syn .h{color:#c9c3f7}
+html[data-theme=dark] .rose{background:#3a1d28}html[data-theme=dark] .rose .h{color:#f29ab4}
+html[data-theme=dark] .or{background:#2e2716}html[data-theme=dark] .or .h{color:#f0d48a}
+html[data-theme=dark] .jaune{background:#2e2a12}html[data-theme=dark] .jaune .h{color:#f3dfae}
+html[data-theme=dark] .syn{background:#24223a}
+html[data-theme=dark] .hcx{background:#5a4a10;color:#fff3b0}html[data-theme=dark] .rk{background:#3a2f14;color:#f0d48a}html[data-theme=dark] a{color:#c9c3f7}
+html[data-theme=royal] body{color:#f6ead2}html[data-theme=royal] .pf{background:#2f0c15}
+html[data-theme=royal] h1{color:#f0d48a}html[data-theme=royal] h2{background:#5a0f1e;border-bottom:2px solid #d9b24c}html[data-theme=royal] h3,html[data-theme=royal] h4{color:#e7c873}
+html[data-theme=royal] .sub,html[data-theme=royal] .ft,html[data-theme=royal] .cap{color:#d9c3a3}html[data-theme=royal] .ft{border-color:#6b2a33}
+html[data-theme=royal] th{background:#521722;color:#f0d48a;border-color:#6b2a33}html[data-theme=royal] td{border-color:#5a2530}
+html[data-theme=royal] .train{background:#5a0f1e;border-color:#d9b24c}html[data-theme=royal] .train .h,html[data-theme=royal] .train a{color:#f0d48a}
+html[data-theme=royal] .fil{background:#1f2e22}html[data-theme=royal] .fil .h{color:#9fd8b0}
+html[data-theme=royal] .def{background:#4a1420;border-color:#d9b24c}html[data-theme=royal] .def .h,html[data-theme=royal] .syn .h{color:#f0d48a}
+html[data-theme=royal] .rose{background:#4a1426}html[data-theme=royal] .rose .h{color:#f2a0bd}
+html[data-theme=royal] .or{background:#3d2a10}html[data-theme=royal] .or .h{color:#f0d48a}
+html[data-theme=royal] .jaune{background:#3a3010}html[data-theme=royal] .jaune .h{color:#f3dfae}
+html[data-theme=royal] .syn{background:#3d1019;border-color:#d9b24c}
+html[data-theme=royal] .hcx{background:#6b5410;color:#fff3b0}html[data-theme=royal] .rk{background:#3d2a10;color:#f0d48a}html[data-theme=royal] a{color:#f0d48a}
+html[data-theme=dark] svg,html[data-theme=royal] svg{background:#fff;border-radius:6px;padding:4px}
+html[data-theme=dark] .pf::before,html[data-theme=dark] .pf::after{background:#1c1b26}html[data-theme=royal] .pf::before,html[data-theme=royal] .pf::after{background:#2f0c15}
+.bx .h{font:700 12.5px/1.35 "DejaVu Serif",Georgia,serif;text-transform:none;margin-bottom:3px}.bx{border-radius:5px}h2{border-radius:5px}th.sec{background:#3d3a8c;color:#fff;font-family:"DejaVu Serif",Georgia,serif}.lien{background:#f4f3fc;border:1.5px dashed #8c86e0}.lien .h{color:#5b54b8}.ret{border:1.6px solid #3d3a8c}.ret .h{color:#3d3a8c}.jaune .h{color:#6f5708}.bx table{margin-top:4px}.phs{display:flex;justify-content:center;gap:12px;align-items:flex-start}.phc img{display:block;margin:4px auto;max-width:100%;height:auto}.phs .cap,.phc .cap{margin:2px 0 8px}.phc img.tdark,.phc img.troyal,.phc img.tvert{display:none}.plan{columns:2;font-size:12.3px;margin:0 0 8px;padding:0;list-style:none}html[data-theme=dark] .phc img.tl{display:none}html[data-theme=dark] .phc img.tdark{display:block}html[data-theme=dark] th.sec{background:#4a45a8;color:#fff}html[data-theme=dark] .lien{background:#24223a;border-color:#b3adf5}html[data-theme=dark] .lien .h,html[data-theme=dark] .ret .h{color:#b3adf5}html[data-theme=dark] .ret{border-color:#b3adf5}html[data-theme=dark] .jaune .h{color:#f3dfae}html[data-theme=royal] .phc img.tl{display:none}html[data-theme=royal] .phc img.troyal{display:block}html[data-theme=royal] th.sec{background:#5a0f1e;color:#fff}html[data-theme=royal] .lien{background:#3a101b;border-color:#e7c873}html[data-theme=royal] .lien .h,html[data-theme=royal] .ret .h{color:#e7c873}html[data-theme=royal] .ret{border-color:#e7c873}html[data-theme=royal] .jaune .h{color:#f3dfae}html[data-theme=vert] .phc img.tl{display:none}html[data-theme=vert] .phc img.tvert{display:block}html[data-theme=vert] th.sec{background:#124934;color:#fff}html[data-theme=vert] .lien{background:#113225;border-color:#e7c873}html[data-theme=vert] .lien .h,html[data-theme=vert] .ret .h{color:#e7c873}html[data-theme=vert] .ret{border-color:#e7c873}html[data-theme=vert] .jaune .h{color:#f3dfae}</style><link rel="stylesheet" href="view.css"></head><body><div id="page-container"><div class="pf" id="pf1"><div class="in"><h2>L'EC15 en un coup d'œil</h2>
+<p><b>Master Biologie-Santé, M1, UE 2.2 « Approches translationnelles des pathologies »</b>, enseignement constitutif n° 15 : <i>Bases physiologiques, pharmacologiques et explorations en neurosciences</i>. <b>3 ECTS, 30 heures</b>, accessible aux étudiants de MED-2 par les enseignements complémentaires libres. Contact : Thavarak Ouk.</p>
+<h3>Les trois blocs du programme</h3>
+<table><thead><tr><th>Bloc</th><th>Contenu</th><th>Dans cette fiche</th></tr></thead><tbody>
+<tr><td><b>1</b></td><td>Généralités sur l'organisation et la communication des cellules nerveuses</td><td>neurone, glie, potentiel de repos et d'action, synapse, récepteurs, plasticité</td></tr>
+<tr><td><b>2</b></td><td>Techniques d'exploration : <b>électrophysiologie, imagerie, comportement</b></td><td>patch-clamp, EEG, potentiels évoqués, IRM et IRM fonctionnelle, TEP, microscopie, tests comportementaux et modèles animaux</td></tr>
+<tr><td><b>3</b></td><td>Principaux systèmes de neurotransmission et leur implication dans les pathologies neurologiques</td><td>glutamate, GABA, acétylcholine, dopamine, noradrénaline, sérotonine, et les cibles thérapeutiques correspondantes</td></tr>
+</tbody></table>
+<p><b>Évaluation</b> : 30 % de contrôle continu, 70 % d'écrit terminal.</p>
+<div class="bx fil"><div class="h">L'esprit de l'enseignement</div><p>Ce n'est pas un cours de neurologie clinique mais un cours de <b>recherche translationnelle</b> : comment on passe d'un mécanisme cellulaire à une cible pharmacologique, puis d'un modèle animal à un essai clinique. Trois questions reviennent donc en permanence : <b>quel est le mécanisme</b>, <b>comment le mesure-t-on</b>, et <b>comment le module-t-on</b> ? Gardez ce triptyque en tête pour chaque système de neurotransmission.</p></div>
+<h3>Comment utiliser cette fiche</h3>
+<p>Les prérequis annoncés sont une appétence pour les neurosciences et pour la pharmacologie. Concrètement, il faut arriver avec : la physiologie de la membrane excitable, la structure d'une synapse, le vocabulaire de la pharmacologie des récepteurs (agoniste, antagoniste, affinité, efficacité), et une idée de ce que mesure chaque technique. C'est exactement ce que couvrent les pages qui suivent.</p></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 1 / 20</span></div></div><div class="pf" id="pf2"><div class="in"><h2>1. L'organisation du système nerveux</h2>
+<h3>1.1 Les deux grandes divisions</h3>
+<table><thead><tr><th></th><th>Système nerveux <b>central</b></th><th>Système nerveux <b>périphérique</b></th></tr></thead><tbody>
+<tr><td><b>Contenu</b></td><td>encéphale (cerveau, tronc cérébral, cervelet) et moelle spinale</td><td>nerfs crâniens et spinaux, ganglions, terminaisons</td></tr>
+<tr><td><b>Cellules de soutien</b></td><td>astrocytes, oligodendrocytes, microglie, épendymocytes</td><td><b>cellules de Schwann</b>, cellules satellites</td></tr>
+<tr><td><b>Myéline</b></td><td>un <b>oligodendrocyte</b> myélinise plusieurs axones</td><td>une <b>cellule de Schwann</b> myélinise un seul segment d'un seul axone</td></tr>
+<tr><td><b>Régénération</b></td><td><b>quasi nulle</b> : environnement inhibiteur, cicatrice gliale</td><td><b>possible</b> : repousse d'environ 1 mm par jour le long des gaines conservées</td></tr>
+</tbody></table>
+<p>Le système nerveux périphérique se subdivise en <b>somatique</b> (volontaire, muscles striés) et <b>végétatif</b> ou autonome, lui-même <b>sympathique</b> (noradrénergique en postganglionnaire, « fuite ou combat »), <b>parasympathique</b> (cholinergique, « repos et digestion ») et <b>entérique</b>.</p>
+<h3>1.2 Substance grise et substance blanche</h3>
+<p>La <b>substance grise</b> contient les corps cellulaires, les dendrites et les synapses : c'est là que se fait l'intégration. La <b>substance blanche</b> contient les axones myélinisés : c'est le câblage. Dans l'encéphale, la grise est en surface (cortex) et en profondeur (noyaux gris centraux) ; dans la moelle, c'est l'inverse — la grise est centrale, en forme de papillon.</p>
+<h3>1.3 Les grands repères encéphaliques</h3>
+<ul><li><b>Cortex cérébral</b> : six couches ; lobes frontal (motricité, fonctions exécutives, langage par l'aire de Broca), pariétal (somesthésie), temporal (audition, mémoire par l'hippocampe, langage par l'aire de Wernicke), occipital (vision), insula.</li>
+<li><b>Noyaux gris centraux</b> : striatum (noyau caudé et putamen), pallidum, noyau sous-thalamique, <b>substance noire</b> — la boucle motrice dont la défaillance fait la maladie de Parkinson.</li>
+<li><b>Système limbique</b> : hippocampe (mémoire), amygdale (émotions, peur), cortex cingulaire, hypothalamus.</li>
+<li><b>Thalamus</b> : relais obligatoire de toutes les voies sensorielles vers le cortex, sauf l'olfaction.</li>
+<li><b>Tronc cérébral</b> : mésencéphale, pont, bulbe ; noyaux des nerfs crâniens, centres végétatifs vitaux, <b>formation réticulée</b> (éveil).</li>
+<li><b>Cervelet</b> : coordination, équilibre, apprentissage moteur.</li></ul>
+<div class="bx jaune"><div class="h">Les chiffres à avoir en tête</div><p>Environ <b>86 milliards de neurones</b> et autant de cellules gliales. Chaque neurone forme en moyenne <b>1 000 à 10 000 synapses</b>. Le cerveau représente 2 % du poids du corps mais consomme <b>20 % de l'oxygène</b> et 20 % du glucose, sans réserve propre — d'où sa vulnérabilité absolue à l'ischémie et à l'hypoglycémie.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 2 / 20</span></div></div><div class="pf" id="pf3"><div class="in"><h2>A. Les grandes voies sensitives et motrices</h2>
+<h3>A.1 La voie motrice volontaire</h3>
+<p><b>Faisceau cortico-spinal (pyramidal)</b> : du cortex moteur primaire (aire 4, gyrus précentral, organisé en <b>homonculus</b>) à la moelle. Les axones descendent par la capsule interne et le tronc cérébral, et <b>décussent</b> à la jonction bulbo-médullaire (<b>pyramides</b>) pour environ 85 % des fibres. Ils se terminent sur le <b>motoneurone α</b> de la corne ventrale, qui innerve le muscle.</p>
+<table><thead><tr><th></th><th>Syndrome pyramidal (<b>motoneurone central</b>)</th><th>Atteinte du <b>motoneurone périphérique</b></th></tr></thead><tbody>
+<tr><td><b>Tonus</b></td><td><b>spasticité</b> (hypertonie élastique, en lame de canif)</td><td><b>hypotonie</b></td></tr>
+<tr><td><b>Réflexes</b></td><td><b>vifs, diffusés, polycinétiques</b> ; clonus</td><td><b>abolis</b></td></tr>
+<tr><td><b>Signe de Babinski</b></td><td><b>présent</b> (extension du gros orteil)</td><td>absent</td></tr>
+<tr><td><b>Amyotrophie</b></td><td>tardive, modérée</td><td><b>précoce et marquée</b>, avec <b>fasciculations</b></td></tr>
+<tr><td><b>Topographie</b></td><td>globale, souvent hémicorporelle</td><td>tronculaire ou radiculaire</td></tr>
+</tbody></table>
+<p>S'y ajoutent les voies <b>extrapyramidales</b> (noyaux gris centraux : initiation et automatismes) et le <b>cervelet</b> (coordination, équilibre) : leur atteinte ne donne pas de paralysie mais un trouble du mouvement — tremblement, rigidité, akinésie, ataxie, dysmétrie.</p>
+<h3>A.2 Les voies sensitives</h3>
+<table><thead><tr><th></th><th><b>Voie lemniscale</b> (cordons dorsaux)</th><th><b>Voie spino-thalamique</b> (extra-lemniscale)</th></tr></thead><tbody>
+<tr><td><b>Modalités</b></td><td>tact fin et discriminatif, <b>proprioception consciente</b>, vibration</td><td><b>douleur</b>, <b>température</b>, tact grossier</td></tr>
+<tr><td><b>Fibres</b></td><td>grosses, myélinisées, rapides (Aβ)</td><td>fines, peu ou pas myélinisées (Aδ et C), lentes</td></tr>
+<tr><td><b>Trajet</b></td><td>le premier neurone monte <b>du même côté</b> jusqu'au bulbe ; décussation <b>bulbaire</b></td><td>le deuxième neurone décusse <b>immédiatement</b> dans la moelle, au niveau d'entrée</td></tr>
+<tr><td><b>Conséquence d'une hémisection médullaire</b></td><td>déficit proprioceptif <b>du même côté</b></td><td>déficit thermo-algique <b>du côté opposé</b></td></tr>
+</tbody></table>
+<p>Cette dissociation définit le <b>syndrome de Brown-Séquard</b>, et constitue l'une des démonstrations les plus élégantes de l'anatomie fonctionnelle. Tous ces systèmes font relais dans le <b>thalamus</b> avant d'atteindre le cortex somesthésique (gyrus postcentral), lui aussi organisé en homonculus.</p>
+<h3>A.3 La douleur : première approche</h3>
+<p>Les <b>nocicepteurs</b> sont des terminaisons libres ; les fibres <b>Aδ</b> transmettent la douleur rapide et bien localisée, les fibres <b>C</b> la douleur tardive, sourde et diffuse. La <b>théorie du portillon</b> explique que la stimulation des grosses fibres Aβ (frotter, masser, neurostimulation transcutanée) ferme la porte médullaire aux fibres fines. Les <b>contrôles descendants</b>, noradrénergiques et sérotoninergiques, issus du tronc cérébral, modulent cette transmission : c'est pourquoi les antidépresseurs mixtes sont antalgiques dans les douleurs neuropathiques.</p></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 3 / 20</span></div></div><div class="pf" id="pf4"><div class="in"><h2>B. Enveloppes, liquide cérébrospinal et vascularisation</h2>
+<h3>B.1 Les méninges et le liquide cérébrospinal</h3>
+<p>Trois enveloppes, de la superficie vers la profondeur : <b>dure-mère</b> (épaisse, qui forme la faux du cerveau et la tente du cervelet), <b>arachnoïde</b>, <b>pie-mère</b> (accolée au parenchyme). Le <b>liquide cérébrospinal</b> circule dans l'espace <b>sub-arachnoïdien</b>, entre arachnoïde et pie-mère.</p>
+<ul><li>Production : environ <b>500 mL par jour</b> par les <b>plexus choroïdes</b> des ventricules, pour un volume total d'environ <b>150 mL</b> — il est donc renouvelé trois à quatre fois par jour.</li>
+<li>Circulation : ventricules latéraux → foramens interventriculaires → troisième ventricule → aqueduc du mésencéphale → quatrième ventricule → espaces sub-arachnoïdiens.</li>
+<li>Résorption : <b>granulations arachnoïdiennes</b> vers les sinus veineux duraux, et voies lymphatiques méningées.</li>
+<li>Rôles : protection mécanique (le cerveau « flotte » et son poids apparent est réduit d'environ 97 %), homéostasie, évacuation des déchets — c'est le <b>système glymphatique</b>, particulièrement actif pendant le sommeil.</li></ul>
+<p>Une entrave à la circulation ou à la résorption fait l'<b>hydrocéphalie</b>. Les hématomes se classent selon le plan où ils siègent : <b>extradural</b> (entre os et dure-mère, souvent artériel, d'évolution rapide, lentille biconvexe), <b>subdural</b> (veineux, en croissant, parfois chronique chez le sujet âgé), <b>sub-arachnoïdien</b> (rupture d'anévrisme : céphalée en coup de tonnerre).</p>
+<h3>B.2 La vascularisation artérielle</h3>
+<p>Deux systèmes : les <b>carotides internes</b> (circulation antérieure) et les <b>artères vertébrales</b>, qui fusionnent en <b>tronc basilaire</b> (circulation postérieure). Ils sont réunis par le <b>cercle artériel du cerveau</b> (polygone de Willis), système d'anastomose qui permet une suppléance.</p>
+<table><thead><tr><th>Artère</th><th>Territoire</th><th>Tableau en cas d'occlusion</th></tr></thead><tbody>
+<tr><td><b>Cérébrale antérieure</b></td><td>face médiale des hémisphères</td><td>déficit à prédominance <b>crurale</b> (membre inférieur)</td></tr>
+<tr><td><b>Cérébrale moyenne</b> (sylvienne)</td><td>face latérale, capsule interne, noyaux gris</td><td>la plus fréquente : hémiplégie à prédominance <b>brachio-faciale</b>, <b>aphasie</b> si l'hémisphère dominant est touché, héminégligence sinon</td></tr>
+<tr><td><b>Cérébrale postérieure</b></td><td>lobe occipital, thalamus</td><td><b>hémianopsie latérale homonyme</b></td></tr>
+<tr><td><b>Tronc basilaire</b></td><td>tronc cérébral, cervelet</td><td>atteintes des nerfs crâniens, syndromes alternes, troubles de la vigilance</td></tr>
+</tbody></table>
+<p>Le retour veineux se fait par les veines cérébrales vers les <b>sinus duraux</b>, puis les veines jugulaires internes. Une <b>thrombose veineuse cérébrale</b> donne céphalées, crises et déficits ne correspondant pas à un territoire artériel.</p>
+<div class="bx def"><div class="h">Débit sanguin cérébral et autorégulation</div><p>Le débit est d'environ <b>50 mL pour 100 g et par minute</b>, maintenu constant par <b>autorégulation</b> pour une pression artérielle moyenne comprise entre environ 60 et 150 mmHg. Au-dessous de <b>20 mL/100 g/min</b>, l'activité électrique cesse mais les cellules survivent : c'est la <b>pénombre ischémique</b>, cible de la reperfusion. Au-dessous de <b>10</b>, la mort cellulaire est rapide. Le CO₂ est un puissant vasodilatateur cérébral : l'hyperventilation, en abaissant la capnie, réduit le débit et la pression intracrânienne — mais au prix d'une ischémie si elle est excessive.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 4 / 20</span></div></div><div class="pf" id="pf5"><div class="in"><h2>2. Le neurone et les cellules gliales</h2>
+<h3>2.1 Le neurone</h3>
+<p>Unité fonctionnelle du système nerveux, <b>cellule excitable</b> et hautement polarisée.</p>
+<table><thead><tr><th>Partie</th><th>Rôle</th></tr></thead><tbody>
+<tr><td><b>Dendrites</b></td><td>réception des signaux ; surface d'intégration, couverte d'<b>épines dendritiques</b> dont le nombre et la forme varient avec l'activité (support de la plasticité)</td></tr>
+<tr><td><b>Corps cellulaire</b> (soma, péricaryon)</td><td>noyau, corps de Nissl (réticulum rugueux abondant : forte synthèse protéique)</td></tr>
+<tr><td><b>Cône d'émergence</b></td><td><b>zone gâchette</b> : c'est là que se décide le déclenchement du potentiel d'action, car la densité de canaux sodiques voltage-dépendants y est maximale</td></tr>
+<tr><td><b>Axone</b></td><td>conduction ; unique, parfois très long ; <b>transport axonal</b> antérograde (kinésine) et rétrograde (dynéine) le long des microtubules</td></tr>
+<tr><td><b>Terminaisons</b></td><td>boutons synaptiques, libération du neurotransmetteur</td></tr>
+</tbody></table>
+<p>Classification morphologique : <b>multipolaire</b> (le cas général), <b>bipolaire</b> (rétine, voies sensorielles), <b>pseudo-unipolaire</b> (neurone sensitif du ganglion spinal). Classification fonctionnelle : <b>afférent</b> (sensitif), <b>efférent</b> (moteur), <b>interneurone</b> — qui représente la très grande majorité des neurones du système nerveux central.</p>
+<h3>2.2 Les cellules gliales</h3>
+<table><thead><tr><th>Cellule</th><th>Fonctions</th></tr></thead><tbody>
+<tr><td><b>Astrocyte</b></td><td>la plus nombreuse. Soutien ; constitution de la <b>barrière hémato-encéphalique</b> par ses pieds péri-vasculaires ; <b>recapture du glutamate et du potassium</b> ; apport métabolique au neurone (navette lactate) ; participation à la <b>synapse tripartite</b> ; <b>cicatrice gliale</b> après lésion</td></tr>
+<tr><td><b>Oligodendrocyte</b></td><td>myélinisation centrale ; cible de la <b>sclérose en plaques</b></td></tr>
+<tr><td><b>Microglie</b></td><td><b>macrophage résident</b> du système nerveux, d'origine myéloïde ; surveillance, phagocytose, élagage synaptique ; son activation chronique fait la <b>neuro-inflammation</b></td></tr>
+<tr><td><b>Épendymocyte</b></td><td>tapisse les ventricules ; participe à la production et à la circulation du liquide cérébrospinal (plexus choroïdes)</td></tr>
+<tr><td><b>Cellule de Schwann</b></td><td>myélinisation périphérique ; guide la <b>repousse axonale</b></td></tr>
+</tbody></table>
+<div class="bx def"><div class="h">La glie n'est pas un simple remplissage</div><p>C'était la vision ancienne — <i>glia</i> signifie « colle ». On sait aujourd'hui que les astrocytes <b>modulent activement la transmission synaptique</b> (ils captent le glutamate, libèrent des gliotransmetteurs et règlent le milieu ionique) et que la microglie <b>sculpte les réseaux</b> en éliminant les synapses peu actives. La plupart des maladies neurodégénératives comportent une composante gliale majeure : c'est un axe de recherche central aujourd'hui.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 5 / 20</span></div></div><div class="pf" id="pf6"><div class="in"><h2>3. Le potentiel de repos et le potentiel d'action</h2>
+<h3>3.1 Le potentiel de repos</h3>
+<p>Environ <b>−70 mV</b> à l'intérieur par rapport à l'extérieur. Il résulte de trois facteurs :</p>
+<ul><li>des <b>gradients ioniques</b> inégaux : le <b>potassium</b> est concentré à l'intérieur, le <b>sodium</b>, le <b>calcium</b> et le <b>chlore</b> à l'extérieur ;</li>
+<li>une <b>perméabilité au repos</b> très supérieure pour le K⁺ (canaux de fuite) : le potentiel de repos est donc proche du potentiel d'équilibre du potassium (environ −90 mV), sans l'atteindre du fait d'une petite perméabilité au Na⁺ ;</li>
+<li>la <b>pompe Na⁺/K⁺-ATPase</b>, qui expulse 3 Na⁺ contre 2 K⁺ entrants : <b>électrogène</b>, elle maintient les gradients et consomme la majeure partie de l'énergie du neurone.</li></ul>
+<p>L'<b>équation de Nernst</b> donne le potentiel d'équilibre d'un ion ; l'équation de <b>Goldman</b> le potentiel de membrane en tenant compte des perméabilités relatives de plusieurs ions.</p>
+<h3>3.2 Le potentiel d'action</h3>
+<p>Signal <b>tout ou rien</b>, stéréotypé, propagé sans atténuation, déclenché lorsque la dépolarisation atteint le <b>seuil</b> (environ −55 mV) au cône d'émergence.</p>
+<table><thead><tr><th>Phase</th><th>Mécanisme ionique</th></tr></thead><tbody>
+<tr><td><b>Dépolarisation</b></td><td>ouverture rapide des <b>canaux Na⁺ voltage-dépendants</b> : entrée massive de Na⁺, boucle de rétroaction positive jusqu'à environ +30 mV</td></tr>
+<tr><td><b>Repolarisation</b></td><td><b>inactivation</b> des canaux Na⁺ (porte d'inactivation) et ouverture retardée des <b>canaux K⁺ voltage-dépendants</b> : sortie de K⁺</td></tr>
+<tr><td><b>Hyperpolarisation tardive</b></td><td>fermeture lente des canaux K⁺ : le potentiel passe transitoirement sous le repos</td></tr>
+<tr><td><b>Retour</b></td><td>la pompe Na⁺/K⁺ rétablit les gradients</td></tr>
+</tbody></table>
+<p><b>Périodes réfractaires</b> : <b>absolue</b> (canaux Na⁺ inactivés : aucun potentiel d'action possible, quelle que soit la stimulation — elle impose le sens de propagation et limite la fréquence maximale) et <b>relative</b> (un stimulus plus fort peut déclencher un potentiel d'action).</p>
+<h3>3.3 La propagation</h3>
+<ul><li><b>Fibres amyéliniques</b> : propagation de proche en proche, lente (0,5 à 2 m/s).</li>
+<li><b>Fibres myélinisées</b> : la myéline isole l'axone et les canaux sodiques se concentrent aux <b>nœuds de Ranvier</b> : le potentiel d'action « saute » d'un nœud à l'autre — <b>conduction saltatoire</b>, rapide (jusqu'à 120 m/s) et économe en énergie.</li>
+<li>La vitesse augmente aussi avec le <b>diamètre</b> de la fibre.</li></ul>
+<div class="bx rose"><div class="h">Pharmacologie des canaux</div><p>Les <b>anesthésiques locaux</b> (lidocaïne) bloquent les canaux Na⁺ voltage-dépendants et abolissent la conduction. La <b>tétrodotoxine</b> du fugu les bloque irréversiblement. Plusieurs <b>antiépileptiques</b> (carbamazépine, lamotrigine, phénytoïne) stabilisent leur état inactivé. Une <b>démyélinisation</b> (sclérose en plaques, Guillain-Barré) ralentit ou bloque la conduction : c'est ce que mesure l'électroneurographie.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 6 / 20</span></div></div><div class="pf" id="pf7"><div class="in"><h2>4. La synapse et la libération du neurotransmetteur</h2>
+<h3>4.1 Les deux types de synapses</h3>
+<table><thead><tr><th></th><th>Synapse <b>chimique</b></th><th>Synapse <b>électrique</b></th></tr></thead><tbody>
+<tr><td><b>Structure</b></td><td>élément présynaptique, <b>fente</b> de 20 à 40 nm, élément postsynaptique</td><td><b>jonction communicante</b> (connexons) : continuité cytoplasmique</td></tr>
+<tr><td><b>Délai</b></td><td>0,5 à 1 ms</td><td>quasi nul</td></tr>
+<tr><td><b>Sens</b></td><td>unidirectionnel</td><td>souvent bidirectionnel</td></tr>
+<tr><td><b>Modulation</b></td><td><b>importante</b> : c'est le site de l'intégration, de la plasticité et de l'action des médicaments</td><td>faible</td></tr>
+<tr><td><b>Fréquence</b></td><td>la très grande majorité</td><td>minoritaire ; synchronisation de populations neuronales</td></tr>
+</tbody></table>
+<h3>4.2 Les étapes de la transmission chimique</h3>
+<ol><li><b>Synthèse</b> du neurotransmetteur (dans la terminaison pour les petites molécules, dans le soma pour les neuropeptides) et <b>stockage</b> dans des vésicules, par des transporteurs vésiculaires.</li>
+<li><b>Arrivée du potentiel d'action</b> à la terminaison : dépolarisation.</li>
+<li><b>Ouverture des canaux calciques voltage-dépendants</b> : l'entrée de <b>Ca²⁺</b> est le signal déclencheur — c'est l'étape clé, et la cible de nombreuses toxines et médicaments.</li>
+<li><b>Exocytose</b> : fusion des vésicules avec la membrane grâce aux protéines <b>SNARE</b> (synaptobrévine, syntaxine, SNAP-25) et à la <b>synaptotagmine</b>, senseur du calcium. Libération <b>quantique</b> : un quantum = une vésicule.</li>
+<li><b>Diffusion</b> dans la fente et <b>liaison aux récepteurs</b> postsynaptiques (et présynaptiques, dits <b>autorécepteurs</b>, qui freinent la libération en rétrocontrôle).</li>
+<li><b>Arrêt du signal</b>, par trois voies possibles : <b>recapture</b> par un transporteur (le mécanisme principal pour le glutamate, le GABA et les monoamines), <b>dégradation enzymatique</b> (acétylcholinestérase, monoamine oxydase, COMT), ou <b>diffusion</b>.</li>
+<li><b>Recyclage</b> des vésicules par endocytose.</li></ol>
+<div class="bx or"><div class="h">Trois toxines qui démontrent le mécanisme</div><p>La <b>toxine botulique</b> clive les protéines SNARE de la jonction neuromusculaire : plus de libération d'acétylcholine, d'où une <b>paralysie flasque</b> — et son usage thérapeutique dans les dystonies et la spasticité. La <b>toxine tétanique</b> agit de même, mais sur les interneurones <b>inhibiteurs</b> de la moelle : la levée de l'inhibition donne une <b>paralysie spastique</b>, avec contractures. Les deux sont des protéases agissant sur la même machinerie : la différence de tableau ne tient qu'à la cible neuronale.</p></div>
+<h3>4.3 Les critères d'un neurotransmetteur</h3>
+<p>Pour qu'une molécule soit reconnue comme neurotransmetteur, elle doit être <b>synthétisée</b> par le neurone, <b>stockée</b> dans ses terminaisons, <b>libérée</b> de façon calcium-dépendante par le potentiel d'action, se lier à des <b>récepteurs spécifiques</b> postsynaptiques reproduisant l'effet physiologique, et disposer d'un <b>mécanisme d'inactivation</b>.</p></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 7 / 20</span></div></div><div class="pf" id="pf8"><div class="in"><h2>5. Les récepteurs et l'intégration synaptique</h2>
+<h3>5.1 Deux grandes familles de récepteurs</h3>
+<table><thead><tr><th></th><th><b>Ionotropes</b> (canaux ioniques ligand-dépendants)</th><th><b>Métabotropes</b> (couplés aux protéines G)</th></tr></thead><tbody>
+<tr><td><b>Mécanisme</b></td><td>le récepteur <b>est</b> le canal : sa liaison l'ouvre</td><td>cascade intracellulaire : protéine G, second messager (AMPc, IP3, Ca²⁺), kinases</td></tr>
+<tr><td><b>Délai</b></td><td><b>millisecondes</b></td><td>centaines de millisecondes à secondes</td></tr>
+<tr><td><b>Durée</b></td><td>brève</td><td>prolongée ; effets sur la transcription possibles</td></tr>
+<tr><td><b>Exemples</b></td><td>nicotinique de l'acétylcholine, AMPA, NMDA et kaïnate (glutamate), GABA-A, glycine, 5-HT3</td><td>muscariniques, mGluR, GABA-B, tous les récepteurs dopaminergiques (D1 à D5), adrénergiques, sérotoninergiques sauf 5-HT3, opioïdes</td></tr>
+<tr><td><b>Rôle</b></td><td><b>transmission</b> rapide, point par point</td><td><b>modulation</b> : ils règlent le gain du réseau</td></tr>
+</tbody></table>
+<h3>5.2 Les potentiels postsynaptiques</h3>
+<ul><li><b>PPSE</b> (potentiel postsynaptique excitateur) : <b>dépolarisation</b>, par entrée de Na⁺ ou de Ca²⁺ — glutamate, acétylcholine.</li>
+<li><b>PPSI</b> (potentiel postsynaptique inhibiteur) : <b>hyperpolarisation</b>, par entrée de Cl⁻ ou sortie de K⁺ — GABA, glycine.</li>
+<li>Ils sont <b>gradués</b>, locaux et décroissants : contrairement au potentiel d'action, leur amplitude varie avec le stimulus.</li></ul>
+<h3>5.3 L'intégration</h3>
+<p>Le neurone est un <b>intégrateur</b> : il somme en permanence des milliers de PPSE et de PPSI, et ne déclenche un potentiel d'action que si la somme atteint le seuil au cône d'émergence.</p>
+<ul><li><b>Sommation temporelle</b> : plusieurs potentiels rapprochés dans le temps à la même synapse.</li><li><b>Sommation spatiale</b> : plusieurs synapses actives en même temps.</li></ul>
+<p>S'ajoutent des mécanismes de modulation : <b>inhibition présynaptique</b> (réduction de la libération), <b>autorécepteurs</b>, <b>neuromodulateurs</b> (monoamines, neuropeptides) qui ne transmettent pas une information point par point mais règlent l'état global du réseau.</p>
+<h3>5.4 La plasticité synaptique</h3>
+<table><thead><tr><th>Phénomène</th><th>Mécanisme</th><th>Signification</th></tr></thead><tbody>
+<tr><td><b>Potentialisation à long terme (LTP)</b></td><td>stimulation à haute fréquence → activation des récepteurs <b>NMDA</b> (dont le blocage par le magnésium est levé par la dépolarisation) → entrée de <b>Ca²⁺</b> → CaMKII → insertion de récepteurs <b>AMPA</b> supplémentaires et renforcement de l'épine dendritique</td><td>modèle cellulaire de l'<b>apprentissage et de la mémoire</b>, décrit dans l'hippocampe</td></tr>
+<tr><td><b>Dépression à long terme (LTD)</b></td><td>stimulation de basse fréquence, entrée calcique modeste → retrait de récepteurs AMPA</td><td>affaiblissement sélectif : l'autre face de l'apprentissage</td></tr>
+<tr><td><b>Plasticité structurale</b></td><td>création, élimination et remodelage des épines dendritiques ; neurogenèse adulte limitée (gyrus denté)</td><td>base de la récupération après lésion et de la rééducation</td></tr>
+</tbody></table>
+<div class="bx def"><div class="h">Le récepteur NMDA, détecteur de coïncidence</div><p>Il ne s'ouvre que si <b>deux conditions</b> sont réunies simultanément : la présence de <b>glutamate</b> (et de son co-agoniste, glycine ou D-sérine) <b>et</b> une <b>dépolarisation</b> suffisante de la membrane pour chasser l'ion Mg²⁺ qui bouche le canal. Il signale donc qu'une entrée présynaptique et une activité postsynaptique coïncident — exactement la règle de Hebb : « les neurones qui déchargent ensemble se câblent ensemble ».</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 8 / 20</span></div></div><div class="pf" id="pf9"><div class="in"><h2>6. Le glutamate et le GABA</h2>
+<h3>6.1 Le glutamate, principal neurotransmetteur excitateur</h3>
+<p>Il assure la majorité des transmissions excitatrices du système nerveux central. Synthétisé à partir de la glutamine (cycle glutamate-glutamine avec les <b>astrocytes</b>), stocké par des transporteurs vésiculaires, recapté par les transporteurs astrocytaires EAAT.</p>
+<table><thead><tr><th>Récepteur</th><th>Type</th><th>Particularités</th></tr></thead><tbody>
+<tr><td><b>AMPA</b></td><td>ionotrope (Na⁺)</td><td>transmission rapide de base ; leur nombre à la synapse détermine sa force</td></tr>
+<tr><td><b>NMDA</b></td><td>ionotrope (Na⁺ et surtout <b>Ca²⁺</b>)</td><td>bloqué par le Mg²⁺ au repos ; <b>détecteur de coïncidence</b>, clé de la LTP ; co-agoniste glycine ou D-sérine</td></tr>
+<tr><td><b>Kaïnate</b></td><td>ionotrope</td><td>modulation</td></tr>
+<tr><td><b>mGluR</b> (1 à 8)</td><td>métabotropes</td><td>modulation lente, pré- et postsynaptique</td></tr>
+</tbody></table>
+<div class="bx rose"><div class="h">L'excitotoxicité</div><p>Un excès de glutamate — libération massive lors d'une <b>ischémie</b> (l'arrêt de la pompe Na⁺/K⁺ fait fonctionner les transporteurs à l'envers), d'un traumatisme crânien ou d'une crise d'épilepsie — ouvre massivement les récepteurs NMDA : la <b>surcharge calcique</b> active protéases, lipases et nucléases, produit des radicaux libres et conduit à la mort neuronale. C'est le mécanisme central de la <b>pénombre ischémique</b> de l'accident vasculaire cérébral, et la cible de très nombreuses molécules neuroprotectrices testées — presque toutes en échec clinique à ce jour, ce qui est l'un des grands enseignements de la recherche translationnelle en neurosciences.</p></div>
+<p>Applications pharmacologiques : la <b>mémantine</b>, antagoniste NMDA de faible affinité, est utilisée dans la maladie d'Alzheimer ; la <b>kétamine</b>, antagoniste NMDA, est un anesthésique et un antidépresseur d'action rapide ; le <b>riluzole</b>, qui réduit la libération de glutamate, est utilisé dans la sclérose latérale amyotrophique ; plusieurs antiépileptiques modulent cette transmission.</p>
+<h3>6.2 Le GABA et la glycine, neurotransmetteurs inhibiteurs</h3>
+<p>Le <b>GABA</b> est le principal inhibiteur de l'encéphale, la <b>glycine</b> celui de la moelle et du tronc cérébral. Le GABA est synthétisé à partir du glutamate par la <b>glutamate décarboxylase (GAD)</b> — la même molécule est donc le précurseur de l'excitation et de l'inhibition.</p>
+<table><thead><tr><th>Récepteur</th><th>Type</th><th>Effet et pharmacologie</th></tr></thead><tbody>
+<tr><td><b>GABA-A</b></td><td>ionotrope, canal <b>Cl⁻</b></td><td>inhibition rapide. Sites modulateurs allostériques : <b>benzodiazépines</b> (augmentent la fréquence d'ouverture), <b>barbituriques</b> (augmentent la durée), alcool, certains anesthésiques généraux, neurostéroïdes. Antagoniste : flumazénil</td></tr>
+<tr><td><b>GABA-B</b></td><td>métabotrope</td><td>inhibition lente, par ouverture de canaux K⁺ et fermeture de canaux Ca²⁺ ; agoniste : <b>baclofène</b> (antispastique)</td></tr>
+<tr><td><b>Glycine</b></td><td>ionotrope, canal Cl⁻</td><td>antagoniste : <b>strychnine</b> (convulsivant), ce qui démontre son rôle inhibiteur</td></tr>
+</tbody></table>
+<p>Pharmacologie : l'<b>équilibre excitation-inhibition</b> est le concept central. Un excès d'excitation ou un défaut d'inhibition fait l'<b>épilepsie</b> ; renforcer l'inhibition GABAergique est donc un principe majeur des antiépileptiques, des anxiolytiques, des hypnotiques et des anesthésiques. Mais une inhibition excessive donne sédation, dépression respiratoire, amnésie et, à l'arrêt, un syndrome de sevrage.</p></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 9 / 20</span></div></div><div class="pf" id="pf10"><div class="in"><h2>7. L'acétylcholine et la dopamine</h2>
+<h3>7.1 L'acétylcholine</h3>
+<p>Synthétisée par la <b>choline acétyltransférase</b> à partir de choline et d'acétyl-CoA, dégradée dans la fente par l'<b>acétylcholinestérase</b> — l'une des rares inactivations enzymatiques, et une cible pharmacologique de premier plan.</p>
+<p><b>Localisations</b> : jonction neuromusculaire ; tout le système nerveux végétatif en <b>préganglionnaire</b> ; le <b>parasympathique postganglionnaire</b> ; dans le système nerveux central, les projections du <b>noyau basal de Meynert</b> vers le cortex (attention, mémoire) et les interneurones du striatum.</p>
+<table><thead><tr><th>Récepteur</th><th>Type</th><th>Localisation</th><th>Pharmacologie</th></tr></thead><tbody>
+<tr><td><b>Nicotinique</b></td><td>ionotrope</td><td>jonction neuromusculaire, ganglions végétatifs, système nerveux central</td><td>agoniste : nicotine. Antagonistes : <b>curares</b> (bloc neuromusculaire). Cible de la <b>myasthénie</b>, maladie auto-immune par anticorps anti-récepteur</td></tr>
+<tr><td><b>Muscarinique</b> (M1 à M5)</td><td>métabotrope</td><td>effecteurs parasympathiques, système nerveux central</td><td>agoniste : muscarine, pilocarpine. Antagoniste : <b>atropine</b> (tachycardie, mydriase, sécheresse, rétention, confusion)</td></tr>
+</tbody></table>
+<p>Applications : les <b>anticholinestérasiques</b> augmentent l'acétylcholine disponible — néostigmine dans la myasthénie et pour l'antagonisation des curares, <b>donépézil et rivastigmine</b> dans la maladie d'Alzheimer, où la voie cholinergique dégénère précocement. À l'inverse, les <b>effets anticholinergiques</b> de nombreux médicaments (certains antidépresseurs, neuroleptiques, antihistaminiques) expliquent confusion et chutes chez le sujet âgé. Les <b>organophosphorés</b> (insecticides, neurotoxiques de guerre) sont des inhibiteurs irréversibles : syndrome cholinergique aigu.</p>
+<h3>7.2 La dopamine</h3>
+<p>Catécholamine synthétisée à partir de la tyrosine : <b>tyrosine → L-DOPA</b> (par la tyrosine hydroxylase, <b>étape limitante</b>) <b>→ dopamine</b>. Inactivation par recapture (transporteur DAT) puis dégradation par la <b>MAO</b> et la <b>COMT</b>.</p>
+<table><thead><tr><th>Voie</th><th>Trajet</th><th>Fonction</th><th>Pathologie</th></tr></thead><tbody>
+<tr><td><b>Nigro-striée</b></td><td>substance noire → striatum</td><td>contrôle moteur</td><td><b>maladie de Parkinson</b> : les symptômes apparaissent après la perte de 60 à 80 % des neurones</td></tr>
+<tr><td><b>Méso-limbique</b></td><td>aire tegmentale ventrale → noyau accumbens</td><td><b>récompense, motivation</b></td><td>addictions ; symptômes positifs de la schizophrénie</td></tr>
+<tr><td><b>Méso-corticale</b></td><td>aire tegmentale ventrale → cortex préfrontal</td><td>cognition, fonctions exécutives</td><td>symptômes négatifs et cognitifs de la schizophrénie</td></tr>
+<tr><td><b>Tubéro-infundibulaire</b></td><td>hypothalamus → hypophyse</td><td><b>inhibition de la prolactine</b></td><td>hyperprolactinémie sous neuroleptiques</td></tr>
+</tbody></table>
+<p>Récepteurs : tous <b>métabotropes</b>, famille <b>D1</b> (D1, D5 ; stimulation de l'adénylate cyclase) et famille <b>D2</b> (D2, D3, D4 ; inhibition).</p>
+<div class="bx or"><div class="h">Les quatre voies expliquent les effets indésirables</div><p>Un <b>antagoniste D2</b> (neuroleptique) corrige les symptômes positifs par la voie méso-limbique, mais bloque aussi la nigro-striée — d'où le <b>syndrome extrapyramidal</b> — et la tubéro-infundibulaire — d'où l'<b>hyperprolactinémie</b>. Inversement, la <b>L-DOPA</b> du parkinsonien restaure la voie nigro-striée, mais stimule la méso-limbique — d'où les troubles du contrôle des impulsions et les hallucinations. Une même molécule, quatre voies, quatre conséquences : c'est l'exemple canonique de la pharmacologie des neurosciences.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 10 / 20</span></div></div><div class="pf" id="pf11"><div class="in"><h2>8. Noradrénaline, sérotonine et les autres systèmes</h2>
+<h3>8.1 La noradrénaline</h3>
+<p>Même voie de synthèse que la dopamine, avec une étape supplémentaire (dopamine β-hydroxylase). Dans le système nerveux central, elle provient presque entièrement du <b>locus cœruleus</b>, petit noyau du pont dont les axones se projettent sur tout l'encéphale.</p>
+<p>Fonctions : <b>éveil, vigilance, attention</b>, réponse au stress, modulation de la douleur, humeur. Récepteurs <b>α1, α2</b> (dont les autorécepteurs présynaptiques), <b>β1, β2, β3</b>, tous métabotropes. En périphérie, c'est le médiateur du <b>sympathique postganglionnaire</b>.</p>
+<p>Pharmacologie : les <b>inhibiteurs de recapture de la noradrénaline</b> et les mixtes (venlafaxine, duloxétine) sont antidépresseurs et antalgiques dans les douleurs neuropathiques ; la <b>clonidine</b> (agoniste α2) est antihypertensive et sédative ; les <b>bêtabloquants</b> agissent surtout en périphérie.</p>
+<h3>8.2 La sérotonine (5-hydroxytryptamine)</h3>
+<p>Synthétisée à partir du <b>tryptophane</b>. Dans le système nerveux central, elle provient des <b>noyaux du raphé</b> du tronc cérébral ; mais <b>plus de 90 % de la sérotonine de l'organisme est digestive</b> (cellules entérochromaffines), ce qui explique les effets digestifs de ses médicaments.</p>
+<p>Fonctions : humeur, anxiété, <b>sommeil</b>, appétit, douleur, comportement. Récepteurs très nombreux (<b>5-HT1</b> à <b>5-HT7</b>), tous métabotropes sauf le <b>5-HT3</b>, ionotrope — cible des <b>sétrons</b>, antiémétiques.</p>
+<p>Pharmacologie : les <b>inhibiteurs sélectifs de la recapture de la sérotonine</b> sont les antidépresseurs de première intention ; les <b>triptans</b> (agonistes 5-HT1B/1D) traitent la migraine. Risque à connaître : le <b>syndrome sérotoninergique</b> (agitation, myoclonies, hyperthermie, instabilité végétative) en cas d'association de plusieurs sérotoninergiques.</p>
+<h3>8.3 Les autres systèmes</h3>
+<table><thead><tr><th>Système</th><th>Rôle</th><th>Pharmacologie</th></tr></thead><tbody>
+<tr><td><b>Histamine</b></td><td>éveil, vigilance (noyau tubéro-mamillaire)</td><td>les antihistaminiques H1 de première génération franchissent la barrière : <b>sédation</b></td></tr>
+<tr><td><b>Peptides opioïdes</b> (endorphines, enképhalines, dynorphines)</td><td>analgésie, récompense ; récepteurs <b>μ, δ, κ</b></td><td>morphiniques : analgésie, mais dépression respiratoire, constipation, tolérance et dépendance. Antagoniste : naloxone</td></tr>
+<tr><td><b>Endocannabinoïdes</b></td><td>messagers <b>rétrogrades</b> : libérés par le neurone postsynaptique, ils freinent la libération présynaptique ; récepteurs CB1 et CB2</td><td>modulation de la douleur, de l'appétit, de l'anxiété</td></tr>
+<tr><td><b>Purines</b> (ATP, adénosine)</td><td>neuromodulation ; l'adénosine favorise le sommeil</td><td>la <b>caféine</b> est un antagoniste de l'adénosine : d'où son effet éveillant</td></tr>
+<tr><td><b>Monoxyde d'azote</b></td><td>gaz, messager rétrograde, non stocké : il diffuse</td><td>vasodilatation, plasticité</td></tr>
+<tr><td><b>Neuropeptides</b> (substance P, CGRP, neuropeptide Y, orexines)</td><td>modulation lente, à distance</td><td>les <b>anti-CGRP</b> sont des traitements récents de la migraine ; les antagonistes des orexines, des hypnotiques</td></tr>
+</tbody></table>
+<div class="bx jaune"><div class="h">Transmetteur ou modulateur ?</div><p>Le glutamate et le GABA transmettent l'<b>information</b>, point par point, en millisecondes. Les monoamines — dopamine, noradrénaline, sérotonine, histamine — partent de petits noyaux du tronc cérébral et diffusent largement : elles ne transmettent pas un message précis, elles règlent l'<b>état</b> du réseau (vigilance, humeur, motivation). C'est pourquoi leurs médicaments ont des effets globaux et différés, alors que les molécules agissant sur le GABA-A agissent en quelques minutes.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 11 / 20</span></div></div><div class="pf" id="pf12"><div class="in"><h2>9. Barrière hémato-encéphalique et pharmacologie</h2>
+<h3>9.1 La barrière hémato-encéphalique</h3>
+<p>Elle est constituée par l'endothélium des capillaires cérébraux, dont les cellules sont unies par des <b>jonctions serrées</b> continues, entourées d'une membrane basale, de <b>péricytes</b> et des <b>pieds astrocytaires</b>. Elle isole le parenchyme cérébral du sang et maintient la constance du milieu neuronal.</p>
+<ul><li><b>Passent</b> : les molécules <b>liposolubles</b> et de <b>faible poids moléculaire</b> (gaz, éthanol, anesthésiques, morphiniques liposolubles), et celles disposant d'un <b>transporteur</b> (glucose par GLUT1, acides aminés, L-DOPA par le transporteur des acides aminés neutres).</li>
+<li><b>Ne passent pas</b> : les molécules hydrophiles, ionisées ou de haut poids moléculaire, la plupart des anticorps, de nombreux antibiotiques — d'où les difficultés de traitement des infections cérébrales.</li>
+<li>Des <b>pompes d'efflux</b> (P-glycoprotéine) rejettent activement de nombreux médicaments : c'est une cause majeure d'échec thérapeutique en neuro-oncologie.</li>
+<li><b>Zones sans barrière</b> : les <b>organes circumventriculaires</b> (area postrema — centre du vomissement, éminence médiane, organe subfornical), qui doivent justement « goûter » le sang.</li>
+<li>La barrière est <b>altérée</b> dans l'inflammation, l'ischémie, les tumeurs — ce qui explique la prise de contraste en imagerie et permet le passage de certains traitements.</li></ul>
+<h3>9.2 Le vocabulaire de la pharmacologie des récepteurs</h3>
+<table><thead><tr><th>Terme</th><th>Définition</th></tr></thead><tbody>
+<tr><td><b>Affinité</b></td><td>force de liaison au récepteur ; mesurée par la constante de dissociation Kd — plus elle est basse, plus l'affinité est grande</td></tr>
+<tr><td><b>Efficacité</b></td><td>capacité à produire une réponse une fois lié</td></tr>
+<tr><td><b>Agoniste</b></td><td>se lie et active. <b>Complet</b> (effet maximal), <b>partiel</b> (effet sous-maximal, même à saturation : il agit comme un antagoniste en présence d'un agoniste complet), <b>inverse</b> (il diminue l'activité constitutive du récepteur)</td></tr>
+<tr><td><b>Antagoniste</b></td><td>se lie sans activer. <b>Compétitif</b> (il déplace la courbe dose-réponse vers la droite, surmontable par une dose plus forte) ou <b>non compétitif</b> (il abaisse l'effet maximal, insurmontable)</td></tr>
+<tr><td><b>Modulateur allostérique</b></td><td>se lie à un site distinct du site du ligand et modifie la réponse : <b>positif</b> (benzodiazépines sur le GABA-A) ou négatif</td></tr>
+<tr><td><b>CE50, DE50, CI50</b></td><td>concentration ou dose produisant 50 % de l'effet maximal, ou 50 % d'inhibition</td></tr>
+<tr><td><b>Index thérapeutique</b></td><td>rapport entre dose toxique et dose efficace : il dit la marge de sécurité</td></tr>
+<tr><td><b>Tolérance</b> et <b>sensibilisation</b></td><td>diminution ou augmentation de l'effet à dose constante, par internalisation ou surexpression des récepteurs</td></tr>
+</tbody></table>
+<div class="bx def"><div class="h">Les cinq points d'attaque d'un médicament sur une synapse</div><p>1. La <b>synthèse</b> du transmetteur (L-DOPA). 2. Son <b>stockage</b> vésiculaire (réserpine). 3. Sa <b>libération</b> (toxine botulique, amphétamines qui l'inversent). 4. Le <b>récepteur</b>, en agoniste ou antagoniste (morphine, neuroleptiques, benzodiazépines). 5. L'<b>inactivation</b>, par blocage de la recapture (inhibiteurs de recapture) ou de la dégradation (anticholinestérasiques, inhibiteurs de la MAO et de la COMT). Devant n'importe quelle molécule, demandez-vous à laquelle de ces cinq étapes elle agit : c'est la grille de lecture de tout le bloc 3 du programme.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 12 / 20</span></div></div><div class="pf" id="pf13"><div class="in"><h2>C. Éveil, sommeil et rythmes</h2>
+<h3>C.1 Les systèmes de l'éveil</h3>
+<p>L'éveil est maintenu par un ensemble de noyaux du tronc cérébral et du diencéphale, projetant diffusément sur le cortex : <b>formation réticulée activatrice ascendante</b>, <b>locus cœruleus</b> (noradrénaline), <b>noyaux du raphé</b> (sérotonine), noyau tubéro-mamillaire (<b>histamine</b>), noyaux cholinergiques du pont, neurones à <b>orexine</b> (hypocrétine) de l'hypothalamus latéral — dont la perte cause la <b>narcolepsie</b>.</p>
+<p>L'endormissement vient de l'inhibition de ces systèmes par des neurones <b>GABAergiques</b> de l'hypothalamus antérieur, sous l'effet conjoint de deux processus : la <b>pression de sommeil</b> homéostatique (accumulation d'<b>adénosine</b> au cours de la veille — que la caféine antagonise) et le <b>rythme circadien</b>.</p>
+<h3>C.2 L'architecture du sommeil</h3>
+<table><thead><tr><th>Stade</th><th>EEG</th><th>Caractéristiques</th></tr></thead><tbody>
+<tr><td><b>Éveil</b></td><td>bêta, puis <b>alpha</b> yeux fermés</td><td>—</td></tr>
+<tr><td><b>Sommeil lent léger</b> (N1, N2)</td><td>thêta ; <b>fuseaux</b> et complexes K en N2</td><td>transition ; consolidation mnésique</td></tr>
+<tr><td><b>Sommeil lent profond</b> (N3)</td><td><b>ondes delta</b> lentes et amples</td><td>récupération, sécrétion de <b>GH</b>, drainage glymphatique ; prédomine en début de nuit</td></tr>
+<tr><td><b>Sommeil paradoxal</b> (REM)</td><td>activité rapide, proche de l'éveil</td><td><b>mouvements oculaires rapides</b>, <b>atonie musculaire</b> complète, rêves élaborés ; prédomine en fin de nuit</td></tr>
+</tbody></table>
+<p>Une nuit comporte 4 à 6 <b>cycles</b> d'environ 90 minutes. La proportion de sommeil paradoxal est maximale chez le nouveau-né, celle de sommeil lent profond diminue avec l'âge.</p>
+<h3>C.3 Les rythmes circadiens</h3>
+<p>L'horloge centrale est le <b>noyau suprachiasmatique</b> de l'hypothalamus, synchronisé par la lumière via la rétine (cellules à mélanopsine) et le tractus rétino-hypothalamique. Il commande la sécrétion nocturne de <b>mélatonine</b> par l'épiphyse, le rythme du <b>cortisol</b> (maximal au réveil), la température corporelle et le cycle veille-sommeil. Des horloges périphériques existent dans tous les organes.</p>
+<p>Applications : décalage horaire, travail posté, luminothérapie, mélatonine, chronopharmacologie — l'effet et la toxicité d'un médicament varient selon l'heure d'administration.</p>
+<div class="bx jaune"><div class="h">Pourquoi cela concerne la pharmacologie</div><p>La plupart des médicaments de l'éveil et du sommeil agissent sur ces systèmes : les <b>hypnotiques</b> renforcent l'inhibition GABAergique, les <b>antihistaminiques H1</b> et les <b>antagonistes des orexines</b> bloquent des systèmes d'éveil, la <b>caféine</b> et les psychostimulants lèvent le frein adénosinergique ou augmentent les monoamines. Comprendre les systèmes, c'est prévoir à la fois l'effet recherché et les effets indésirables.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 13 / 20</span></div></div><div class="pf" id="pf14"><div class="in"><h2>10. Les techniques : l'électrophysiologie</h2>
+<p>L'électrophysiologie mesure directement l'activité électrique, de la molécule à l'organisme. Elle est la technique de référence des neurosciences : seule à offrir une résolution temporelle de l'ordre de la milliseconde.</p>
+<table><thead><tr><th>Technique</th><th>Échelle</th><th>Ce qu'elle mesure</th><th>Usage</th></tr></thead><tbody>
+<tr><td><b>Patch-clamp</b></td><td>un <b>canal</b> ou une <b>cellule</b></td><td>courants ioniques. Configurations : <i>cell-attached</i>, <i>whole-cell</i>, <i>inside-out</i>, <i>outside-out</i>. Modes <b>voltage-clamp</b> (on impose le potentiel et on mesure le courant) et <b>current-clamp</b> (on impose le courant et on mesure le potentiel)</td><td>caractériser un canal, tester une molécule, étudier une mutation — prix Nobel 1991 (Neher et Sakmann)</td></tr>
+<tr><td><b>Enregistrement extracellulaire unitaire</b></td><td>un neurone <i>in vivo</i></td><td>potentiels d'action, fréquence de décharge</td><td>codage neuronal, champs récepteurs</td></tr>
+<tr><td><b>Potentiels de champ locaux, électrodes multiples</b></td><td>un réseau</td><td>activité synchronisée d'une population</td><td>oscillations, LTP sur tranche d'hippocampe</td></tr>
+<tr><td><b>EEG</b></td><td>le cerveau entier, en surface</td><td>sommation des potentiels postsynaptiques des neurones pyramidaux corticaux ; résolution temporelle <b>excellente</b>, spatiale médiocre</td><td><b>épilepsie</b>, sommeil, coma, mort encéphalique</td></tr>
+<tr><td><b>Potentiels évoqués</b></td><td>une voie</td><td>réponse moyennée à un stimulus répété : visuels, auditifs, somesthésiques, moteurs</td><td>exploration d'une voie : sclérose en plaques, surdité, monitorage peropératoire</td></tr>
+<tr><td><b>ENMG</b></td><td>nerf et muscle</td><td>vitesses de conduction, amplitudes, activité de détection</td><td>distinguer atteinte <b>axonale</b> et <b>démyélinisante</b>, neurogène et myogène</td></tr>
+<tr><td><b>Optogénétique, chémogénétique</b></td><td>une population définie</td><td>on <b>active ou inhibe</b> des neurones précis par la lumière (opsines) ou par un ligand de synthèse (DREADD)</td><td>établir une <b>causalité</b>, et non une simple corrélation</td></tr>
+</tbody></table>
+<h3>Les rythmes de l'EEG</h3>
+<table><thead><tr><th>Rythme</th><th>Fréquence</th><th>État</th></tr></thead><tbody>
+<tr><td><b>Delta</b></td><td>&lt; 4 Hz</td><td>sommeil lent profond ; pathologique à l'éveil</td></tr>
+<tr><td><b>Thêta</b></td><td>4 à 8 Hz</td><td>somnolence, mémoire (hippocampe)</td></tr>
+<tr><td><b>Alpha</b></td><td>8 à 13 Hz</td><td>éveil calme, yeux fermés, dominant en occipital ; il disparaît à l'ouverture des yeux</td></tr>
+<tr><td><b>Bêta</b></td><td>13 à 30 Hz</td><td>éveil actif, attention</td></tr>
+<tr><td><b>Gamma</b></td><td>&gt; 30 Hz</td><td>traitement cognitif, liage perceptif</td></tr>
+</tbody></table>
+<div class="bx jaune"><div class="h">Pourquoi l'EEG voit surtout le cortex</div><p>Le signal provient de la <b>sommation des potentiels postsynaptiques</b> — et non des potentiels d'action — des neurones <b>pyramidaux</b>, dont les dendrites apicales sont parallèles et perpendiculaires à la surface : leurs dipôles s'additionnent. Les structures profondes et les populations désorganisées ne produisent pas de signal de surface mesurable. C'est la limite fondamentale de la technique, et la raison pour laquelle on la complète par l'imagerie.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 14 / 20</span></div></div><div class="pf" id="pf15"><div class="in"><h2>11. Les techniques : l'imagerie</h2>
+<h3>11.1 L'imagerie structurale et fonctionnelle</h3>
+<table><thead><tr><th>Technique</th><th>Principe</th><th>Résolution</th><th>Usage</th></tr></thead><tbody>
+<tr><td><b>Scanner</b></td><td>atténuation des rayons X</td><td>spatiale bonne, temporelle nulle</td><td>urgence : hémorragie, fracture, effet de masse</td></tr>
+<tr><td><b>IRM anatomique</b></td><td>résonance des protons dans un champ magnétique ; séquences T1, T2, FLAIR, diffusion</td><td>spatiale <b>excellente</b> (sub-millimétrique)</td><td>lésions, atrophie, démyélinisation ; la <b>diffusion</b> montre l'ischémie dès les premières minutes</td></tr>
+<tr><td><b>IRM de diffusion et tractographie</b></td><td>diffusion de l'eau, anisotrope le long des faisceaux</td><td>spatiale bonne</td><td>cartographier les <b>faisceaux de substance blanche</b></td></tr>
+<tr><td><b>IRM fonctionnelle (IRMf)</b></td><td>signal <b>BOLD</b> : variation du rapport oxyhémoglobine / désoxyhémoglobine, reflet <b>indirect</b> de l'activité par le couplage neuro-vasculaire</td><td>spatiale bonne (millimètre), temporelle <b>médiocre</b> (quelques secondes)</td><td>cartographie fonctionnelle, réseaux au repos, recherche cognitive</td></tr>
+<tr><td><b>TEP</b> (tomographie par émission de positons)</td><td>traceur radioactif : <b>FDG</b> pour le métabolisme glucidique, ligands spécifiques pour un récepteur, un transporteur, l'amyloïde ou la protéine tau</td><td>spatiale moyenne, <b>moléculaire</b></td><td>quantifier <i>in vivo</i> l'occupation d'un récepteur par un médicament, visualiser la pathologie moléculaire</td></tr>
+<tr><td><b>Spectroscopie proche infrarouge (NIRS)</b></td><td>absorption optique de l'hémoglobine</td><td>superficielle, portable</td><td>nourrisson, situations de terrain</td></tr>
+<tr><td><b>Microscopie</b></td><td>immunohistochimie, fluorescence, confocale, biphotonique <i>in vivo</i>, microscopie électronique, techniques de transparisation</td><td>cellulaire à moléculaire</td><td>morphologie, localisation des protéines, imagerie calcique de l'activité</td></tr>
+</tbody></table>
+<h3>11.2 Les compromis à comprendre</h3>
+<p>Aucune technique n'a tout. Le principe à retenir est celui du <b>compromis entre résolution spatiale, résolution temporelle et caractère invasif</b> :</p>
+<ul><li>l'<b>EEG</b> et la <b>magnétoencéphalographie</b> ont une résolution temporelle de la milliseconde mais localisent mal ;</li>
+<li>l'<b>IRMf</b> localise bien mais à l'échelle de la seconde, et mesure un signal <b>indirect</b> — hémodynamique, et non électrique ;</li>
+<li>la <b>TEP</b> est la seule à donner une information <b>moléculaire</b> quantitative <i>in vivo</i>, mais elle est irradiante et lente ;</li>
+<li>les techniques <b>invasives</b> (électrodes intracérébrales, optogénétique, imagerie biphotonique) offrent le meilleur des deux, mais sont réservées à l'animal ou à des indications cliniques précises.</li></ul>
+<p>C'est pourquoi la recherche moderne <b>combine</b> les approches : EEG-IRMf simultanés, TEP-IRM, optogénétique couplée à l'IRMf chez l'animal.</p>
+<div class="bx rose"><div class="h">Corrélation n'est pas causalité</div><p>Une activation en IRM fonctionnelle montre qu'une région est <b>active pendant</b> une tâche. Elle ne prouve pas qu'elle est <b>nécessaire</b> à cette tâche. Pour établir une causalité, il faut une <b>perturbation</b> : lésion, inactivation pharmacologique, stimulation magnétique transcrânienne chez l'homme, optogénétique ou chémogénétique chez l'animal. C'est l'un des points méthodologiques majeurs de l'enseignement.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 15 / 20</span></div></div><div class="pf" id="pf16"><div class="in"><h2>12. Les techniques : le comportement et les modèles</h2>
+<h3>12.1 Pourquoi le comportement</h3>
+<p>Un mécanisme cellulaire n'a d'intérêt translationnel que s'il se traduit par un comportement mesurable, et qu'un traitement peut corriger. Le comportement est donc le <b>critère de jugement</b> de la recherche préclinique.</p>
+<table><thead><tr><th>Domaine</th><th>Tests classiques chez le rongeur</th></tr></thead><tbody>
+<tr><td><b>Activité et motricité</b></td><td>champ ouvert (<i>open field</i>), rotarod (coordination), test du cylindre, analyse de la démarche, échelle de score neurologique après ischémie</td></tr>
+<tr><td><b>Mémoire et apprentissage</b></td><td><b>piscine de Morris</b> (mémoire spatiale), reconnaissance d'objet nouveau, labyrinthe en Y ou radial, conditionnement de peur</td></tr>
+<tr><td><b>Anxiété</b></td><td>labyrinthe en croix surélevé, champ ouvert (temps passé au centre), boîte clair-obscur</td></tr>
+<tr><td><b>Dépression et motivation</b></td><td>nage forcée, suspension caudale, préférence pour le saccharose (anhédonie)</td></tr>
+<tr><td><b>Douleur</b></td><td>filaments de von Frey (allodynie mécanique), plaque chaude, test à la formaline</td></tr>
+<tr><td><b>Social et cognitif</b></td><td>interaction sociale, reconnaissance sociale, tâches attentionnelles</td></tr>
+</tbody></table>
+<h3>12.2 Les modèles animaux et leur validité</h3>
+<p>Un bon modèle doit répondre à <b>trois critères de validité</b> :</p>
+<ul><li><b>Validité de face</b> (apparente) : il reproduit les symptômes observés chez l'homme.</li>
+<li><b>Validité de construit</b> : il repose sur le même <b>mécanisme</b> physiopathologique.</li>
+<li><b>Validité prédictive</b> : les traitements efficaces chez l'homme y sont efficaces, et réciproquement. C'est le critère le plus important et le plus difficile à satisfaire.</li></ul>
+<table><thead><tr><th>Pathologie</th><th>Modèles courants</th></tr></thead><tbody>
+<tr><td><b>Ischémie cérébrale</b></td><td>occlusion de l'artère cérébrale moyenne, thrombo-embolique, photothrombose</td></tr>
+<tr><td><b>Parkinson</b></td><td>toxiques (6-OHDA, MPTP), modèles génétiques (α-synucléine)</td></tr>
+<tr><td><b>Alzheimer</b></td><td>souris transgéniques (APP, PS1, tau)</td></tr>
+<tr><td><b>Épilepsie</b></td><td>pilocarpine, kaïnate, embrasement (<i>kindling</i>), électrochocs</td></tr>
+<tr><td><b>Douleur neuropathique</b></td><td>ligature du nerf sciatique, neuropathie chimio-induite</td></tr>
+<tr><td><b>Sclérose en plaques</b></td><td>encéphalomyélite auto-immune expérimentale (EAE)</td></tr>
+</tbody></table>
+<h3>12.3 Méthodologie et éthique</h3>
+<ul><li><b>Règle des 3R</b> : <b>Remplacer</b> (cultures, organoïdes, modèles <i>in silico</i>), <b>Réduire</b> (nombre d'animaux, par un dimensionnement statistique correct), <b>Raffiner</b> (limiter la douleur et le stress, analgésie, enrichissement). Encadrement par un comité d'éthique et une autorisation de projet.</li>
+<li><b>Rigueur expérimentale</b> : <b>randomisation</b>, <b>aveugle</b> de l'expérimentateur, calcul préalable de l'effectif, critère de jugement défini à l'avance, <b>préenregistrement</b>, publication des résultats négatifs. Les recommandations <b>ARRIVE</b> en fixent le cadre.</li>
+<li><b>Reproductibilité</b> : une grande part des échecs de la translation vient d'études précliniques mal contrôlées, sur un seul sexe, une seule souche, des animaux jeunes et sains — alors que les patients sont âgés et comorbides.</li></ul>
+<div class="bx def"><div class="h">La vallée de la mort de la translation</div><p>En neurosciences, des centaines de molécules neuroprotectrices efficaces chez le rongeur ont échoué chez l'homme. Les causes identifiées : différences d'espèce, modèles trop éloignés de la maladie humaine, fenêtre thérapeutique irréaliste, biais méthodologiques, critères de jugement non comparables. C'est précisément l'objet d'un enseignement <b>translationnel</b> : comprendre pourquoi, et concevoir des études qui résistent au passage à l'homme.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 16 / 20</span></div></div><div class="pf" id="pf17"><div class="in"><h2>D. Les méthodes moléculaires et cellulaires</h2>
+<h3>D.1 Les modèles d'étude <i>in vitro</i> et <i>ex vivo</i></h3>
+<table><thead><tr><th>Modèle</th><th>Intérêt</th><th>Limite</th></tr></thead><tbody>
+<tr><td><b>Cultures primaires</b> de neurones ou de glie</td><td>contrôle total des conditions ; étude moléculaire fine</td><td>pas de réseau, pas d'environnement</td></tr>
+<tr><td><b>Lignées cellulaires</b></td><td>reproductibilité, criblage à haut débit</td><td>cellules transformées, éloignées du neurone réel</td></tr>
+<tr><td><b>Tranches de cerveau</b> (hippocampe)</td><td>circuits locaux préservés ; référence pour l'étude de la <b>LTP</b></td><td>survie limitée, connexions longues coupées</td></tr>
+<tr><td><b>Neurones dérivés d'<b>iPSC</b></b> humaines</td><td>cellules <b>humaines</b>, porteuses du génome du patient ; modèles de maladies génétiques</td><td>maturation incomplète, coût</td></tr>
+<tr><td><b>Organoïdes cérébraux</b></td><td>organisation en trois dimensions, développement</td><td>pas de vascularisation ni de microglie ; variabilité</td></tr>
+</tbody></table>
+<h3>D.2 Les outils de manipulation et d'analyse</h3>
+<ul><li><b>Transgenèse et lignées knock-out ou knock-in</b> : supprimer ou modifier un gène. Les systèmes <b>Cre-Lox</b> permettent des délétions <b>conditionnelles</b>, restreintes à un type cellulaire ou à une période — indispensable lorsque la délétion complète est létale.</li>
+<li><b>CRISPR-Cas9</b> : édition ciblée du génome, y compris sur cellules humaines en culture.</li>
+<li><b>ARN interférence et oligonucléotides antisens</b> : éteindre l'expression d'un gène ; certains sont devenus des <b>médicaments</b> (amyotrophie spinale).</li>
+<li><b>Vecteurs viraux</b> (AAV, lentivirus) : exprimer une protéine, un rapporteur, une opsine, dans une population ciblée par un promoteur ; base de la <b>thérapie génique</b> et de l'optogénétique.</li>
+<li><b>Rapporteurs et biosenseurs</b> : GFP, indicateurs calciques (GCaMP) et de voltage, qui transforment l'activité neuronale en signal optique.</li>
+<li><b>Techniques d'analyse</b> : immunohistochimie, western blot, PCR quantitative, <b>transcriptomique</b> et <b>séquençage sur cellule unique</b>, protéomique, métabolomique — les « omiques », qui permettent de décrire un état cellulaire sans hypothèse préalable.</li></ul>
+<h3>D.3 De la paillasse au patient</h3>
+<p>Le parcours d'une molécule : <b>cible</b> identifiée → criblage et optimisation → <b>études précliniques</b> (efficacité sur modèles, pharmacocinétique — absorption, distribution dont le passage de la barrière, métabolisme, élimination —, toxicologie réglementaire) → <b>essais cliniques</b> de phase I (tolérance chez le volontaire sain), II (efficacité et dose), III (comparaison au traitement de référence, randomisée en double aveugle), IV (pharmacovigilance après mise sur le marché).</p>
+<div class="bx rose"><div class="h">Les spécificités des neurosciences</div><p>Trois obstacles rendent ce parcours particulièrement difficile. <b>La barrière hémato-encéphalique</b> écarte la majorité des candidats. <b>Les critères de jugement</b> sont souvent des échelles cliniques, moins objectives qu'une glycémie ou une pression artérielle. <b>Les modèles animaux</b> reproduisent mal des maladies lentes, humaines et comportementales. D'où l'importance des <b>biomarqueurs</b> — imagerie moléculaire, marqueurs du liquide cérébrospinal ou du sang — qui objectivent la cible et l'effet du traitement, et sont aujourd'hui au cœur de la recherche translationnelle en neurosciences.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 17 / 20</span></div></div><div class="pf" id="pf18"><div class="in"><h2>13. Les grandes pathologies et leurs cibles</h2>
+<table><thead><tr><th>Pathologie</th><th>Mécanisme</th><th>Cibles pharmacologiques</th></tr></thead><tbody>
+<tr><td><b>Maladie de Parkinson</b></td><td>dégénérescence des neurones <b>dopaminergiques</b> de la substance noire, agrégats d'α-synucléine (corps de Lewy) ; symptômes après perte de 60 à 80 %</td><td><b>L-DOPA</b> + inhibiteur de la dopa-décarboxylase périphérique ; agonistes dopaminergiques ; inhibiteurs de la <b>MAO-B</b> et de la <b>COMT</b> ; anticholinergiques ; <b>stimulation cérébrale profonde</b> du noyau sous-thalamique</td></tr>
+<tr><td><b>Maladie d'Alzheimer</b></td><td>plaques <b>amyloïdes</b> extracellulaires et dégénérescence neurofibrillaire (<b>tau</b> hyperphosphorylée) ; perte cholinergique précoce ; neuro-inflammation</td><td><b>anticholinestérasiques</b> (donépézil, rivastigmine), <b>mémantine</b> (antagoniste NMDA) ; immunothérapies anti-amyloïde récentes</td></tr>
+<tr><td><b>Épilepsie</b></td><td>déséquilibre <b>excitation / inhibition</b>, décharges hypersynchrones</td><td>blocage des canaux <b>Na⁺</b> (carbamazépine, lamotrigine) ou <b>Ca²⁺</b> ; renforcement <b>GABA</b> (benzodiazépines, valproate, vigabatrine) ; modulation du glutamate ; lévétiracétam (protéine SV2A)</td></tr>
+<tr><td><b>Dépression</b></td><td>hypothèse monoaminergique (sérotonine, noradrénaline), mais aussi plasticité, BDNF, inflammation, axe du stress</td><td><b>inhibiteurs de recapture</b> de la sérotonine ou mixtes ; tricycliques ; IMAO ; <b>kétamine</b> (NMDA, action rapide) ; stimulation magnétique transcrânienne</td></tr>
+<tr><td><b>Schizophrénie</b></td><td>hyperdopaminergie méso-limbique, hypodopaminergie méso-corticale ; hypofonction NMDA</td><td><b>antagonistes D2</b> (neuroleptiques classiques) ; antipsychotiques de seconde génération (D2 et 5-HT2A)</td></tr>
+<tr><td><b>Douleur neuropathique</b></td><td>sensibilisation périphérique et centrale, perte d'inhibition descendante</td><td>antiépileptiques (gabapentine, prégabaline : sous-unité α2δ des canaux calciques), antidépresseurs <b>mixtes</b>, opioïdes ; les anti-inflammatoires sont peu efficaces</td></tr>
+<tr><td><b>Accident vasculaire cérébral ischémique</b></td><td>interruption du débit → déplétion énergétique → <b>excitotoxicité glutamatergique</b>, surcharge calcique, stress oxydant, inflammation ; <b>pénombre</b> potentiellement récupérable</td><td><b>reperfusion</b> (thrombolyse, thrombectomie) : seule stratégie validée ; neuroprotection encore expérimentale ; rééducation et plasticité</td></tr>
+<tr><td><b>Sclérose en plaques</b></td><td>démyélinisation auto-immune du système nerveux central, perte axonale secondaire</td><td>immunomodulateurs et immunosuppresseurs ; traitement des poussées par corticoïdes ; exploration par potentiels évoqués et IRM</td></tr>
+<tr><td><b>Myasthénie</b></td><td>anticorps anti-récepteur <b>nicotinique</b> de la jonction neuromusculaire</td><td><b>anticholinestérasiques</b>, immunosuppresseurs, thymectomie</td></tr>
+<tr><td><b>Addictions</b></td><td>détournement du circuit <b>méso-limbique</b> de la récompense ; neuroadaptations durables</td><td>agonistes substitutifs (méthadone), antagonistes (naltrexone), prise en charge comportementale</td></tr>
+</tbody></table>
+<div class="bx or"><div class="h">Le fil rouge à retenir</div><p>Dans presque toutes ces maladies, on retrouve <b>trois mécanismes transversaux</b> : un déséquilibre d'un système de neurotransmission, une <b>excitotoxicité</b> ou une souffrance énergétique, et une <b>neuro-inflammation</b> avec activation gliale. Et dans presque toutes, l'enjeu thérapeutique est le même : agir <b>tôt</b>, dans une fenêtre où les neurones sont encore sauvables, et faire passer la molécule à travers la <b>barrière hémato-encéphalique</b>.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 18 / 20</span></div></div><div class="pf" id="pf19"><div class="in"><h2>E. Lexique du module</h2>
+<table><thead><tr><th>Terme</th><th>Définition</th></tr></thead><tbody>
+<tr><td><b>Afférent / efférent</b></td><td>qui va vers le centre / qui en part</td></tr>
+<tr><td><b>Autorécepteur</b></td><td>récepteur présynaptique sensible au transmetteur que la cellule libère, qui freine sa propre libération</td></tr>
+<tr><td><b>Excitotoxicité</b></td><td>mort neuronale par excès de stimulation glutamatergique et surcharge calcique</td></tr>
+<tr><td><b>Gliotransmetteur</b></td><td>molécule libérée par un astrocyte modulant la synapse (D-sérine, ATP, glutamate)</td></tr>
+<tr><td><b>Synapse tripartite</b></td><td>élément présynaptique, postsynaptique et <b>astrocyte</b>, considérés comme une unité fonctionnelle</td></tr>
+<tr><td><b>Neuromodulation</b></td><td>action lente et diffuse qui règle le gain d'un réseau, par opposition à la transmission point par point</td></tr>
+<tr><td><b>Plasticité</b></td><td>capacité du système nerveux à modifier durablement sa structure et sa fonction</td></tr>
+<tr><td><b>LTP / LTD</b></td><td>potentialisation / dépression à long terme d'une synapse</td></tr>
+<tr><td><b>Règle de Hebb</b></td><td>deux neurones actifs en même temps renforcent leur connexion</td></tr>
+<tr><td><b>Pénombre ischémique</b></td><td>tissu hypoperfusé mais encore viable, cible de la reperfusion</td></tr>
+<tr><td><b>Neurogenèse adulte</b></td><td>production de nouveaux neurones chez l'adulte, limitée au gyrus denté et à la zone sous-ventriculaire</td></tr>
+<tr><td><b>Système glymphatique</b></td><td>drainage des déchets du parenchyme par le liquide cérébrospinal, surtout pendant le sommeil</td></tr>
+<tr><td><b>Signal BOLD</b></td><td><i>Blood Oxygen Level Dependent</i> : base de l'IRM fonctionnelle</td></tr>
+<tr><td><b>Voltage-clamp / current-clamp</b></td><td>on impose le potentiel et on mesure le courant / l'inverse</td></tr>
+<tr><td><b>Optogénétique</b></td><td>contrôle de neurones par la lumière, après expression d'opsines</td></tr>
+<tr><td><b>Chémogénétique (DREADD)</b></td><td>contrôle de neurones par un ligand de synthèse inerte</td></tr>
+<tr><td><b>Validité prédictive</b></td><td>capacité d'un modèle à prédire la réponse thérapeutique humaine</td></tr>
+<tr><td><b>Biomarqueur</b></td><td>indicateur mesurable d'un état biologique ou d'une réponse au traitement</td></tr>
+<tr><td><b>Règle des 3R</b></td><td>remplacer, réduire, raffiner l'expérimentation animale</td></tr>
+<tr><td><b>Index thérapeutique</b></td><td>rapport entre dose toxique et dose efficace</td></tr>
+</tbody></table>
+<div class="bx or"><div class="h">Les cinq questions à se poser pour chaque système de neurotransmission</div><p>1. <b>Où</b> sont les neurones qui le produisent, et où projettent-ils ? 2. <b>Comment</b> le transmetteur est-il synthétisé, stocké, libéré, inactivé ? 3. <b>Quels récepteurs</b>, ionotropes ou métabotropes, et quel effet ? 4. <b>Quelle fonction</b> physiologique, et quelle pathologie en cas de déséquilibre ? 5. <b>Quels médicaments</b> agissent dessus, à laquelle des cinq étapes, et avec quels effets indésirables prévisibles ? Qui sait répondre à ces cinq questions pour le glutamate, le GABA, l'acétylcholine, la dopamine, la noradrénaline et la sérotonine possède l'essentiel du bloc 3 du programme.</p></div></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 19 / 20</span></div></div><div class="pf" id="pf20"><div class="in"><h2>14. Mémo de neurosciences</h2>
+<ol style="font-size:11.7px;line-height:1.45">
+<li>Un oligodendrocyte myélinise plusieurs axones centraux ; une cellule de Schwann, un seul segment périphérique.</li>
+<li>Le système nerveux central ne régénère pratiquement pas ; le périphérique repousse d'environ 1 mm par jour.</li>
+<li>L'astrocyte constitue la barrière hémato-encéphalique, recapte le glutamate et le potassium, et nourrit le neurone.</li>
+<li>La microglie est le macrophage résident du cerveau ; son activation chronique fait la neuro-inflammation.</li>
+<li>Le potentiel de repos, environ −70 mV, dépend du gradient du potassium et de la pompe Na⁺/K⁺-ATPase.</li>
+<li>Le potentiel d'action est tout ou rien ; il naît au cône d'émergence, où les canaux Na⁺ sont les plus denses.</li>
+<li>Dépolarisation = entrée de Na⁺ ; repolarisation = inactivation du Na⁺ et sortie de K⁺.</li>
+<li>La période réfractaire absolue impose le sens de propagation et limite la fréquence de décharge.</li>
+<li>La conduction saltatoire, de nœud de Ranvier en nœud de Ranvier, est rapide et économe.</li>
+<li>Les anesthésiques locaux bloquent les canaux sodiques voltage-dépendants.</li>
+<li>L'entrée de calcium dans la terminaison déclenche l'exocytose, par les protéines SNARE et la synaptotagmine.</li>
+<li>La toxine botulique donne une paralysie flasque ; la toxine tétanique, une paralysie spastique — même mécanisme, cible différente.</li>
+<li>Récepteur ionotrope = canal, action en millisecondes. Métabotrope = protéine G, action lente et modulatrice.</li>
+<li>PPSE = dépolarisation ; PPSI = hyperpolarisation par le chlore ou le potassium ; ils se somment dans le temps et l'espace.</li>
+<li>Le récepteur NMDA est un détecteur de coïncidence : il faut le glutamate et la dépolarisation pour chasser le magnésium.</li>
+<li>La LTP repose sur l'entrée de calcium par le NMDA puis l'insertion de récepteurs AMPA : c'est le modèle de la mémoire.</li>
+<li>Le glutamate est le principal excitateur ; le GABA le principal inhibiteur de l'encéphale, la glycine celui de la moelle.</li>
+<li>Le GABA est synthétisé à partir du glutamate par la glutamate décarboxylase.</li>
+<li>Les benzodiazépines augmentent la fréquence d'ouverture du canal GABA-A, les barbituriques sa durée.</li>
+<li>L'excitotoxicité glutamatergique est le mécanisme central de la mort neuronale ischémique.</li>
+<li>L'acétylcholine est dégradée dans la fente par l'acétylcholinestérase, cible des anticholinestérasiques.</li>
+<li>Récepteurs nicotiniques ionotropes (jonction neuromusculaire, ganglions) et muscariniques métabotropes (parasympathique).</li>
+<li>La myasthénie est due à des anticorps anti-récepteur nicotinique.</li>
+<li>Dopamine : quatre voies — nigro-striée, méso-limbique, méso-corticale, tubéro-infundibulaire.</li>
+<li>Un antagoniste D2 donne un syndrome extrapyramidal et une hyperprolactinémie : ce sont les voies nigro-striée et tubéro-infundibulaire.</li>
+<li>La tyrosine hydroxylase est l'étape limitante de la synthèse des catécholamines.</li>
+<li>La noradrénaline centrale vient du locus cœruleus ; la sérotonine, des noyaux du raphé.</li>
+<li>Plus de 90 % de la sérotonine de l'organisme est digestive ; le 5-HT3 est le seul récepteur ionotrope.</li>
+<li>La caféine est un antagoniste de l'adénosine ; les endocannabinoïdes sont des messagers rétrogrades.</li>
+<li>La barrière hémato-encéphalique laisse passer les molécules liposolubles et celles ayant un transporteur.</li>
+<li>Les organes circumventriculaires, dont l'area postrema, sont dépourvus de barrière.</li>
+<li>Agoniste partiel : effet sous-maximal ; il se comporte en antagoniste face à un agoniste complet.</li>
+<li>Un antagoniste compétitif déplace la courbe vers la droite ; un non compétitif abaisse l'effet maximal.</li>
+<li>Cinq points d'attaque sur une synapse : synthèse, stockage, libération, récepteur, inactivation.</li>
+<li>Le patch-clamp enregistre les courants d'un canal ou d'une cellule ; voltage-clamp impose le potentiel.</li>
+<li>L'EEG reflète la sommation des potentiels postsynaptiques des pyramidales corticales : bon en temps, mauvais en espace.</li>
+<li>Le rythme alpha, occipital, disparaît à l'ouverture des yeux.</li>
+<li>L'IRM fonctionnelle mesure le signal BOLD, indirect et hémodynamique, à l'échelle de la seconde.</li>
+<li>La TEP est la seule à quantifier une cible moléculaire in vivo, par exemple l'occupation d'un récepteur.</li>
+<li>Corrélation n'est pas causalité : il faut une perturbation (lésion, optogénétique, stimulation) pour conclure.</li>
+<li>Un modèle animal se juge sur trois validités : de face, de construit, et surtout prédictive.</li>
+<li>Règle des 3R : remplacer, réduire, raffiner ; randomisation et aveugle sont la base de la rigueur préclinique.</li>
+</ol></div><div class="ft"><span>Prérequis · EC15 — bases physiologiques, pharmacologiques et explorations</span><span>page 20 / 20</span></div></div></div><script src="view.js"></script></body></html>

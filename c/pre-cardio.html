@@ -1,0 +1,488 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prérequis · Cardiologie</title><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;color:#23242e;font:13px/1.5 "DejaVu Sans","Segoe UI",system-ui,sans-serif}
+.pf{width:794px;height:1123px;position:relative;background:#fff;overflow:hidden}.in{position:absolute;left:60px;right:60px;top:46px;height:1016px;overflow:hidden}
+.ft{position:absolute;left:60px;right:60px;bottom:24px;border-top:1px solid #dcdfe6;padding-top:5px;font-size:10px;color:#5b6170;display:flex;justify-content:space-between}
+h1{font:700 27px/1.2 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:8px 0 8px}h2{font:700 16.5px/1.3 "DejaVu Serif",Georgia,serif;color:#fff;background:#3d3a8c;padding:9px 14px;margin:16px 0 9px}
+h3{font:700 14px/1.3 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:12px 0 5px}h4{font:700 12px/1.3 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:9px 0 4px}p{margin:0 0 7px}.sub{color:#5b6170;font-size:12px}
+ul{margin:0 0 7px;padding-left:17px}li{margin:0 0 3px}table{width:100%;border-collapse:collapse;font-size:11.6px;line-height:1.42;margin:0 0 9px}th{background:#eceaf8;color:#3d3a8c;text-align:left;padding:5px 7px;border:1px solid #d6d2ee}td{padding:5px 7px;border:1px solid #dfe1e8;vertical-align:top}
+.bx{padding:9px 13px;margin:9px 0;border-left:4px solid;font-size:12.3px}.bx .h{font-weight:700;font-size:10.5px;text-transform:uppercase;margin-bottom:2px}.bx p:last-child,.bx ul:last-child{margin-bottom:0}
+.train{background:#3d3a8c;color:#fff;border-color:#2c2a6b}.train .h{color:#ffd166}.train a{color:#ffd166;font-weight:700;overflow-wrap:anywhere}.fil{background:#e5f4ec;border-color:#1d7a52}.fil .h{color:#1d7a52}.def{background:#eceaf8;border-color:#3d3a8c}.def .h{color:#3d3a8c}.rose{background:#fce6ee;border-color:#c04a7a}.rose .h{color:#b03a6c}.or{background:#f7edcf;border-color:#b8892b}.or .h{color:#8a6514}.jaune{background:#fffbe3;border-color:#e2c044}.jaune .h{color:#8a6d10}.syn{background:#f4f3fc;border-color:#8c86e0}.syn .h{color:#3d3a8c}
+.hcx{background:#fff3b0;border-radius:3px;padding:0 3px}.rk{color:#a8761a;font-weight:700;background:#f7edcf;border-radius:3px;padding:0 4px}svg{display:block;margin:6px auto;max-width:100%}.cap{font-size:10.8px;color:#5b6170;text-align:center;margin:-2px 0 9px}.im{display:block;margin:10px auto 6px;max-width:calc(100% - 20px);max-height:330px;padding:6px;background:transparent;border:5px double #b8892b;outline:1px solid #8a6514;outline-offset:3px;box-shadow:inset 0 0 0 1px #e2c06a}a{color:#3d3a8c}/* thèmes de l'application (fiches de synthèse seulement) */
+html[data-theme=dark] body{color:#e6e4f0}html[data-theme=dark] .pf{background:#1c1b26}
+html[data-theme=dark] h1{color:#c9c3f7}html[data-theme=dark] h3,html[data-theme=dark] h4{color:#b9b3f5}
+html[data-theme=dark] .sub,html[data-theme=dark] .ft,html[data-theme=dark] .cap{color:#a9a6c6}html[data-theme=dark] .ft{border-color:#34324a}
+html[data-theme=dark] th{background:#2a2750;color:#d8d5f5;border-color:#3a3760}html[data-theme=dark] td{border-color:#34324a}
+html[data-theme=dark] .fil{background:#16302a}html[data-theme=dark] .fil .h{color:#7fd8a8}
+html[data-theme=dark] .def{background:#2a2750}html[data-theme=dark] .def .h,html[data-theme=dark] .syn .h{color:#c9c3f7}
+html[data-theme=dark] .rose{background:#3a1d28}html[data-theme=dark] .rose .h{color:#f29ab4}
+html[data-theme=dark] .or{background:#2e2716}html[data-theme=dark] .or .h{color:#f0d48a}
+html[data-theme=dark] .jaune{background:#2e2a12}html[data-theme=dark] .jaune .h{color:#f3dfae}
+html[data-theme=dark] .syn{background:#24223a}
+html[data-theme=dark] .hcx{background:#5a4a10;color:#fff3b0}html[data-theme=dark] .rk{background:#3a2f14;color:#f0d48a}html[data-theme=dark] a{color:#c9c3f7}
+html[data-theme=royal] body{color:#f6ead2}html[data-theme=royal] .pf{background:#2f0c15}
+html[data-theme=royal] h1{color:#f0d48a}html[data-theme=royal] h2{background:#5a0f1e;border-bottom:2px solid #d9b24c}html[data-theme=royal] h3,html[data-theme=royal] h4{color:#e7c873}
+html[data-theme=royal] .sub,html[data-theme=royal] .ft,html[data-theme=royal] .cap{color:#d9c3a3}html[data-theme=royal] .ft{border-color:#6b2a33}
+html[data-theme=royal] th{background:#521722;color:#f0d48a;border-color:#6b2a33}html[data-theme=royal] td{border-color:#5a2530}
+html[data-theme=royal] .train{background:#5a0f1e;border-color:#d9b24c}html[data-theme=royal] .train .h,html[data-theme=royal] .train a{color:#f0d48a}
+html[data-theme=royal] .fil{background:#1f2e22}html[data-theme=royal] .fil .h{color:#9fd8b0}
+html[data-theme=royal] .def{background:#4a1420;border-color:#d9b24c}html[data-theme=royal] .def .h,html[data-theme=royal] .syn .h{color:#f0d48a}
+html[data-theme=royal] .rose{background:#4a1426}html[data-theme=royal] .rose .h{color:#f2a0bd}
+html[data-theme=royal] .or{background:#3d2a10}html[data-theme=royal] .or .h{color:#f0d48a}
+html[data-theme=royal] .jaune{background:#3a3010}html[data-theme=royal] .jaune .h{color:#f3dfae}
+html[data-theme=royal] .syn{background:#3d1019;border-color:#d9b24c}
+html[data-theme=royal] .hcx{background:#6b5410;color:#fff3b0}html[data-theme=royal] .rk{background:#3d2a10;color:#f0d48a}html[data-theme=royal] a{color:#f0d48a}
+html[data-theme=dark] svg,html[data-theme=royal] svg{background:#fff;border-radius:6px;padding:4px}
+html[data-theme=dark] .pf::before,html[data-theme=dark] .pf::after{background:#1c1b26}html[data-theme=royal] .pf::before,html[data-theme=royal] .pf::after{background:#2f0c15}
+.bx .h{font:700 12.5px/1.35 "DejaVu Serif",Georgia,serif;text-transform:none;margin-bottom:3px}.bx{border-radius:5px}h2{border-radius:5px}th.sec{background:#3d3a8c;color:#fff;font-family:"DejaVu Serif",Georgia,serif}.lien{background:#f4f3fc;border:1.5px dashed #8c86e0}.lien .h{color:#5b54b8}.ret{border:1.6px solid #3d3a8c}.ret .h{color:#3d3a8c}.jaune .h{color:#6f5708}.bx table{margin-top:4px}.phs{display:flex;justify-content:center;gap:12px;align-items:flex-start}.phc img{display:block;margin:4px auto;max-width:100%;height:auto}.phs .cap,.phc .cap{margin:2px 0 8px}.phc img.tdark,.phc img.troyal,.phc img.tvert{display:none}.plan{columns:2;font-size:12.3px;margin:0 0 8px;padding:0;list-style:none}html[data-theme=dark] .phc img.tl{display:none}html[data-theme=dark] .phc img.tdark{display:block}html[data-theme=dark] th.sec{background:#4a45a8;color:#fff}html[data-theme=dark] .lien{background:#24223a;border-color:#b3adf5}html[data-theme=dark] .lien .h,html[data-theme=dark] .ret .h{color:#b3adf5}html[data-theme=dark] .ret{border-color:#b3adf5}html[data-theme=dark] .jaune .h{color:#f3dfae}html[data-theme=royal] .phc img.tl{display:none}html[data-theme=royal] .phc img.troyal{display:block}html[data-theme=royal] th.sec{background:#5a0f1e;color:#fff}html[data-theme=royal] .lien{background:#3a101b;border-color:#e7c873}html[data-theme=royal] .lien .h,html[data-theme=royal] .ret .h{color:#e7c873}html[data-theme=royal] .ret{border-color:#e7c873}html[data-theme=royal] .jaune .h{color:#f3dfae}html[data-theme=vert] .phc img.tl{display:none}html[data-theme=vert] .phc img.tvert{display:block}html[data-theme=vert] th.sec{background:#124934;color:#fff}html[data-theme=vert] .lien{background:#113225;border-color:#e7c873}html[data-theme=vert] .lien .h,html[data-theme=vert] .ret .h{color:#e7c873}html[data-theme=vert] .ret{border-color:#e7c873}html[data-theme=vert] .jaune .h{color:#f3dfae}</style><link rel="stylesheet" href="view.css"></head><body><div id="page-container"><div class="pf" id="pf1"><div class="in"><h1>Prérequis · Cardiologie</h1>
+<p class="sub">Ce qu'il faut déjà savoir avant le premier séminaire du 12 janvier 2027 — et où vous l'avez vu au premier semestre.</p>
+<div class="bx fil"><div class="h">À quoi sert cette fiche</div><p>Le module de cardiologie ne reprend pas les bases : il les <b>utilise</b> dès la première heure. Le séminaire 1 enchaîne anatomie du cœur, cycle cardiaque, circulation, échanges capillaires, puis potentiel d'action et troubles du rythme — le tout en quatre heures. Cette fiche rassemble les notions supposées acquises, avec leur origine : anatomie et histologie de première année, biophysique, biochimie des lipides, hémostase, et les bases de pharmacologie et d'épidémiologie vues en S1.</p></div>
+<h2>Le module en un coup d'œil</h2>
+<table><thead><tr><th>Séminaire</th><th>Contenu</th><th>Ce qu'il suppose acquis</th></tr></thead><tbody>
+<tr><td><b>1</b> · 12 janvier</td><td>Anatomie du cœur, cycle cardiaque, circulation, échanges capillaires ; physiologie cellulaire et potentiel d'action</td><td>Anatomie thoracique, potentiel de membrane, canaux ioniques, loi de Starling des échanges</td></tr>
+<tr><td><b>2, 2 bis, 2 ter</b> · 14 et 20 janvier, 3 février</td><td>Athérosclérose, facteurs de risque, dyslipidémies, pression artérielle, pharmacologie</td><td>Lipoprotéines, endothélium, statistique du risque, récepteurs adrénergiques, SRAA</td></tr>
+<tr><td><b>3</b> · 21 janvier</td><td>Hémostase primaire, coagulation, antithrombotiques</td><td>Plaquettes, facteur von Willebrand, cascade de la coagulation, vitamine K</td></tr>
+<tr><td><b>4 et 4 bis</b> · 27 et 28 janvier</td><td>Insuffisance cardiaque, états de choc, arrêt cardiaque</td><td>Débit cardiaque, précharge et postcharge, loi de Frank-Starling</td></tr>
+<tr><td><b>5 et 5 bis</b> · 28 janvier, 5 février</td><td>ECG, syncopes, palpitations</td><td>Vecteur électrique, dérivations, dépolarisation et repolarisation</td></tr>
+<tr><td><b>6</b> · 2 février</td><td>Souffles et valvulopathies, dont l'enfant</td><td>Anatomie des valves, bruits du cœur, régimes d'écoulement</td></tr>
+<tr><td><b>7</b> · 3 février</td><td>Maladie coronaire, douleurs thoraciques, embolie pulmonaire</td><td>Circulation coronaire, consommation en oxygène du myocarde</td></tr>
+<tr><td><b>8</b> · 5 février</td><td>Pathologies veineuses et artérielles, imagerie vasculaire</td><td>Retour veineux, imagerie : radiographie, écho-Doppler, scanner, IRM</td></tr>
+</tbody></table>
+<div class="bx or"><div class="h">Le réflexe à prendre dès maintenant</div><p>Chaque signe cardiologique s'explique par une <b>pression</b>, un <b>débit</b> ou un <b>temps électrique</b>. Avant d'apprendre une maladie, demandez-vous toujours : quelle cavité est en amont, quelle pression monte, et à quel moment du cycle.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 1 / 24</span></div></div><div class="pf" id="pf2"><div class="in"><h2>1. Anatomie et histologie du cœur et des vaisseaux</h2>
+<h3>1.1 Le cœur dans le thorax</h3>
+<ul><li>Situé dans le <b>médiastin antérieur et moyen</b>, entre les deux poumons, derrière le sternum, au-dessus du diaphragme ; son axe est oblique en bas, à gauche et en avant.</li>
+<li>Enveloppé du <b>péricarde</b> : feuillet fibreux externe et séreux interne (pariétal et viscéral), séparés par quelques millilitres de liquide. C'est le volume de cet espace qui explique la <b>tamponnade</b>.</li>
+<li>Trois tuniques : <b>endocarde</b> (endothélium continu avec celui des vaisseaux), <b>myocarde</b> (muscle strié cardiaque), <b>épicarde</b>.</li></ul>
+<h3>1.2 Les quatre cavités et les valves</h3>
+<table><thead><tr><th>Valve</th><th>Entre</th><th>S'ouvre</th><th>Bruit</th></tr></thead><tbody>
+<tr><td><b>Mitrale</b> (bicuspide)</td><td>oreillette et ventricule gauches</td><td>diastole</td><td>sa fermeture fait le <b>B1</b></td></tr>
+<tr><td><b>Tricuspide</b></td><td>oreillette et ventricule droits</td><td>diastole</td><td>B1</td></tr>
+<tr><td><b>Aortique</b></td><td>ventricule gauche et aorte</td><td>systole</td><td>sa fermeture fait le <b>B2</b></td></tr>
+<tr><td><b>Pulmonaire</b></td><td>ventricule droit et artère pulmonaire</td><td>systole</td><td>B2</td></tr>
+</tbody></table>
+<p>Le <b>ventricule gauche</b> a une paroi trois fois plus épaisse que le droit : il éjecte dans un circuit à haute pression. Le <b>ventricule droit</b>, lui, travaille contre une résistance basse — d'où sa mauvaise tolérance à une surcharge brutale, comme dans l'embolie pulmonaire.</p>
+<h3>1.3 La vascularisation du cœur</h3>
+<ul><li>Deux artères coronaires naissent de la racine de l'aorte, juste au-dessus des sigmoïdes : <b>coronaire gauche</b> (tronc commun → interventriculaire antérieure et circonflexe) et <b>coronaire droite</b>.</li>
+<li>Particularité capitale : la perfusion coronaire se fait pendant la <b>diastole</b>, car en systole le muscle écrase ses propres vaisseaux. Une tachycardie raccourcit la diastole, donc la perfusion.</li>
+<li>L'extraction myocardique d'oxygène est déjà <b>maximale au repos</b> (≈ 70 %) : le seul moyen d'augmenter l'apport est d'augmenter le <b>débit</b> — c'est toute la physiopathologie de l'angor.</li></ul>
+<h3>1.4 Deux circulations en série</h3>
+<p>Circulation <b>systémique</b> : ventricule gauche → aorte → artères → artérioles (résistances) → capillaires → veines → oreillette droite. Circulation <b>pulmonaire</b> : ventricule droit → artère pulmonaire → capillaires pulmonaires → veines pulmonaires → oreillette gauche. Les deux ventricules éjectent <b>le même débit</b>, mais pas à la même pression.</p>
+<div class="bx rose"><div class="h">Les chiffres à connaître avant le premier cours</div><p>Pression artérielle systémique ≈ <b>120/80 mmHg</b> · pression artérielle pulmonaire moyenne ≈ <b>15 mmHg</b> · pression capillaire pulmonaire ≈ <b>8 à 12 mmHg</b> · débit cardiaque ≈ <b>5 L/min</b> · fraction d'éjection normale <b>≥ 50 %</b>.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 2 / 24</span></div></div><div class="pf" id="pf3"><div class="in"><h2>2. Physiologie : le cycle cardiaque et l'hémodynamique</h2>
+<h3>2.1 Les temps du cycle</h3>
+<ol><li><b>Systole auriculaire</b> : complète le remplissage ventriculaire (environ 20 % du volume).</li>
+<li><b>Contraction isovolumétrique</b> : toutes les valves sont fermées, la pression monte sans que le volume change.</li>
+<li><b>Éjection</b> : la pression ventriculaire dépasse la pression aortique, la valve s'ouvre.</li>
+<li><b>Relaxation isovolumétrique</b> : les valves sigmoïdes se ferment (B2), la pression chute.</li>
+<li><b>Remplissage</b> : la mitrale s'ouvre, le sang passe passivement.</li></ol>
+<h3>2.2 Les quatre déterminants de la fonction</h3>
+<table><thead><tr><th>Déterminant</th><th>Définition</th><th>Ce qui le modifie</th></tr></thead><tbody>
+<tr><td><b>Précharge</b></td><td>étirement des fibres en fin de diastole, approché par le volume télédiastolique</td><td>volémie, retour veineux, position, pression intrathoracique</td></tr>
+<tr><td><b>Postcharge</b></td><td>la force contre laquelle le ventricule éjecte</td><td>pression artérielle, résistances, rétrécissement aortique</td></tr>
+<tr><td><b>Inotropisme</b></td><td>force intrinsèque de contraction</td><td>sympathique, calcium, digitaliques, ischémie</td></tr>
+<tr><td><b>Fréquence</b></td><td>nombre de cycles par minute</td><td>balance sympathique / parasympathique</td></tr>
+</tbody></table>
+<p><b>Débit cardiaque = volume d'éjection systolique × fréquence cardiaque.</b> Et la <b>loi de Frank-Starling</b> : plus la fibre est étirée en diastole, plus la contraction est forte — jusqu'à un point au-delà duquel la courbe s'effondre. C'est le socle de tout le séminaire sur l'insuffisance cardiaque.</p>
+<h3>2.3 Pression, résistance, débit</h3>
+<ul><li><b>PAM ≈ PAD + (PAS − PAD)/3</b>, parce que la diastole dure plus longtemps que la systole.</li>
+<li><b>PAM = débit cardiaque × résistances périphériques</b> : l'équivalent circulatoire de la loi d'Ohm. Deux leviers, donc deux familles de traitements.</li>
+<li><b>Loi de Poiseuille</b> : la résistance varie comme l'inverse du <b>rayon à la puissance 4</b>. Diviser le rayon par deux multiplie la résistance par seize — d'où le rôle des artérioles, vrais robinets du système.</li>
+<li><b>Loi de Laplace</b> : tension pariétale = pression × rayon / (2 × épaisseur). Elle explique pourquoi un ventricule dilaté consomme plus d'oxygène, et pourquoi un anévrysme grossit de plus en plus vite.</li></ul>
+<h3>2.4 Les échanges capillaires</h3>
+<p>Selon <b>Starling</b>, le sens du mouvement de l'eau dépend de la balance entre la <b>pression hydrostatique</b>, qui pousse l'eau hors du capillaire, et la <b>pression oncotique</b> des protéines, qui la retient. À l'extrémité artériolaire l'eau sort, à l'extrémité veinulaire elle rentre en partie ; le reste part par les <b>lymphatiques</b>. Un œdème apparaît donc si la pression hydrostatique monte (insuffisance cardiaque), si l'albumine baisse (dénutrition, syndrome néphrotique), si la perméabilité augmente (inflammation) ou si le drainage lymphatique est bloqué.</p>
+<div class="bx or"><div class="h">Le lien à faire d'emblée</div><p>L'insuffisance cardiaque <b>gauche</b> fait monter la pression en amont dans les capillaires <b>pulmonaires</b> : c'est la dyspnée et l'œdème aigu du poumon. L'insuffisance cardiaque <b>droite</b> fait monter la pression dans le territoire <b>cave</b> : œdèmes des membres inférieurs, turgescence jugulaire, reflux hépato-jugulaire.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 3 / 24</span></div></div><div class="pf" id="pf4"><div class="in"><h2>3. Électrophysiologie : du potentiel d'action à l'ECG</h2>
+<h3>3.1 Le potentiel de repos et le potentiel d'action</h3>
+<ul><li>Potentiel de repos du myocarde contractile ≈ <b>−90 mV</b>, maintenu par la <b>pompe Na⁺/K⁺ ATPase</b> et la perméabilité au potassium.</li>
+<li>Les cinq phases : <b>0</b> dépolarisation rapide (entrée de Na⁺) · <b>1</b> repolarisation initiale · <b>2</b> plateau (entrée de Ca²⁺ par les canaux lents, sortie de K⁺) — c'est lui qui rend la contraction longue et interdit le tétanos · <b>3</b> repolarisation (sortie de K⁺) · <b>4</b> retour au repos.</li>
+<li>Les cellules du <b>nœud sinusal</b> n'ont pas de vrai repos : leur phase 4 remonte spontanément — c'est l'<b>automatisme</b>, porté par le courant <i>I<sub>f</sub></i>.</li>
+<li><b>Période réfractaire</b> : absolue puis relative ; elle protège le cœur d'une nouvelle stimulation trop précoce, et son raccourcissement favorise les arythmies.</li></ul>
+<h3>3.2 Le tissu nodal, dans l'ordre</h3>
+<p><b>Nœud sinusal</b> (60-100/min) → voies internodales → <b>nœud auriculo-ventriculaire</b>, seul passage électrique entre oreillettes et ventricules, où la conduction est volontairement <b>lente</b> (40-60/min s'il prend le relais) → <b>faisceau de His</b> → branches droite et gauche → <b>réseau de Purkinje</b> (20-40/min). Chaque étage peut devenir pacemaker si celui du dessus défaille : c'est la hiérarchie des échappements.</p>
+<h3>3.3 Lire les bases de l'ECG</h3>
+<table><thead><tr><th>Onde ou intervalle</th><th>Ce qu'il traduit</th><th>Norme</th></tr></thead><tbody>
+<tr><td><b>P</b></td><td>dépolarisation auriculaire</td><td>&lt; 120 ms</td></tr>
+<tr><td><b>PR</b></td><td>conduction auriculo-ventriculaire</td><td>120 à 200 ms</td></tr>
+<tr><td><b>QRS</b></td><td>dépolarisation ventriculaire</td><td>&lt; 120 ms</td></tr>
+<tr><td><b>ST et T</b></td><td>repolarisation ventriculaire</td><td>ST isoélectrique</td></tr>
+<tr><td><b>QT</b></td><td>durée totale dépolarisation + repolarisation</td><td>corrigé à la fréquence (QTc)</td></tr>
+</tbody></table>
+<p>Papier standard : vitesse <b>25 mm/s</b> — un petit carreau vaut <b>0,04 s</b>, un grand <b>0,20 s</b> — et amplitude <b>10 mm = 1 mV</b>. Fréquence ≈ <b>300 divisé par le nombre de grands carreaux</b> entre deux QRS.</p>
+<p>Douze dérivations : six <b>frontales</b> (DI, DII, DIII, aVR, aVL, aVF) et six <b>précordiales</b> (V1 à V6). Territoires : <b>V1-V4</b> antérieur, <b>DI-aVL-V5-V6</b> latéral, <b>DII-DIII-aVF</b> inférieur.</p>
+<h3>3.4 Le couplage excitation-contraction</h3>
+<p>L'entrée de calcium par les canaux L déclenche la <b>libération de calcium par le réticulum sarcoplasmique</b> (récepteurs à la ryanodine) : le calcium se fixe sur la troponine C, la tropomyosine libère le site d'interaction, actine et myosine glissent. La relaxation demande de l'<b>ATP</b> pour repomper le calcium — une cellule ischémique relaxe donc mal avant même de ne plus se contracter.</p>
+<div class="bx rose"><div class="h">Ce que le cours exploitera immédiatement</div><p>Les <b>antiarythmiques</b> se classent par le canal qu'ils bloquent, les <b>inhibiteurs calciques</b> agissent sur la phase 2 et sur le muscle lisse vasculaire, les <b>bêtabloquants</b> ralentissent la pente de phase 4 et la conduction nodale, et une <b>hyperkaliémie</b> modifie le potentiel de repos — d'où ses signes ECG.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 4 / 24</span></div></div><div class="pf" id="pf5"><div class="in"><h2>4. Biochimie, hémostase et inflammation de la paroi</h2>
+<h3>4.1 Lipoprotéines : le vocabulaire du séminaire 2</h3>
+<table><thead><tr><th>Lipoprotéine</th><th>Rôle</th><th>À retenir</th></tr></thead><tbody>
+<tr><td><b>Chylomicrons</b></td><td>transportent les lipides alimentaires depuis l'intestin</td><td>riches en triglycérides</td></tr>
+<tr><td><b>VLDL</b></td><td>exportent les triglycérides du foie</td><td>précurseurs des LDL</td></tr>
+<tr><td><b>LDL</b></td><td>portent le cholestérol du foie vers les tissus</td><td>c'est le <b>LDLc</b> que l'on cherche à abaisser</td></tr>
+<tr><td><b>HDL</b></td><td>transport inverse, des tissus vers le foie</td><td>le « bon » cholestérol</td></tr>
+</tbody></table>
+<p>Deux enzymes à savoir nommer : la <b>lipoprotéine lipase</b> de l'endothélium, qui libère les acides gras des triglycérides, et l'<b>HMG-CoA réductase</b>, étape limitante de la synthèse hépatique du cholestérol — la cible des statines. Le récepteur <b>LDL</b> et son régulateur <b>PCSK9</b> expliquent à la fois l'hypercholestérolémie familiale et les biothérapies récentes.</p>
+<h3>4.2 L'endothélium, organe à part entière</h3>
+<p>Il produit le <b>monoxyde d'azote</b> (vasodilatateur, antiagrégant), la <b>prostacycline</b> et l'<b>endothéline</b> (vasoconstricteur). Sa <b>dysfonction</b> — tabac, diabète, hypertension, LDL oxydées — est le premier temps de l'athérosclérose, avant même la plaque.</p>
+<h3>4.3 Hémostase primaire</h3>
+<ol><li><b>Temps vasculaire</b> : vasoconstriction réflexe.</li>
+<li><b>Adhésion</b> des plaquettes au sous-endothélium exposé, via le <b>facteur von Willebrand</b> et la glycoprotéine <b>Ib</b>.</li>
+<li><b>Activation</b> et sécrétion des granules (ADP, thromboxane A2).</li>
+<li><b>Agrégation</b> par le <b>fibrinogène</b>, qui ponte deux récepteurs <b>GPIIb/IIIa</b> : c'est le clou plaquettaire.</li></ol>
+<h3>4.4 Coagulation</h3>
+<ul><li>Voie <b>extrinsèque</b> (facteur tissulaire + VII), explorée par le <b>TP / INR</b> ; voie <b>intrinsèque</b> (XII, XI, IX, VIII), explorée par le <b>TCA</b> ; voie commune à partir du <b>facteur X</b> : prothrombine → thrombine → fibrinogène → fibrine.</li>
+<li>Facteurs <b>vitamine K-dépendants</b> : <b>II, VII, IX, X</b>, plus protéines C et S. Le <b>facteur V</b> n'en dépend pas — c'est pourquoi il mesure la seule fonction hépatique.</li>
+<li>Inhibiteurs physiologiques : <b>antithrombine</b> (potentialisée par l'héparine), système <b>protéine C-protéine S</b>, TFPI. Fibrinolyse : plasminogène → <b>plasmine</b>, produits de dégradation dont les <b>D-dimères</b>.</li></ul>
+<div class="bx or"><div class="h">Le piège classique</div><p><b>Hémostase primaire</b> = plaquettes et von Willebrand → saignement <b>cutanéo-muqueux</b> immédiat (purpura, épistaxis). <b>Coagulation</b> = facteurs → saignement <b>profond et retardé</b> (hématomes, hémarthroses). Les antiagrégants visent la première, les anticoagulants la seconde.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 5 / 24</span></div></div><div class="pf" id="pf6"><div class="in"><h2>6. Anatomie détaillée : cavités, appareil valvulaire, innervation</h2>
+<h3>6.1 Les oreillettes</h3>
+<ul><li>L'<b>oreillette droite</b> reçoit la veine cave supérieure, la veine cave inférieure et le sinus coronaire. Sa paroi porte le <b>nœud sinusal</b>, à la jonction avec la cave supérieure, et le <b>nœud auriculo-ventriculaire</b>, dans le triangle de Koch.</li>
+<li>L'<b>oreillette gauche</b> reçoit les quatre veines pulmonaires. Son <b>auricule</b> est le siège privilégié des thrombus en fibrillation atriale : c'est là que naissent la plupart des embolies cérébrales d'origine cardiaque.</li>
+<li>Le <b>septum interauriculaire</b> porte la fosse ovale, vestige du foramen ovale fœtal. Sa persistance, fréquente, explique les embolies dites paradoxales.</li></ul>
+<h3>6.2 Les ventricules</h3>
+<p>Le <b>ventricule gauche</b> est conique, à paroi épaisse (10 à 12 mm), avec des piliers puissants. Le <b>ventricule droit</b> est en croissant, appliqué contre le gauche, à paroi fine (3 à 5 mm) : il s'adapte bien à une surcharge de volume, mal à une surcharge de pression — d'où le cœur pulmonaire aigu de l'embolie pulmonaire massive.</p>
+<p>Le <b>septum interventriculaire</b> comporte une portion musculaire et une petite portion membraneuse, siège électif des communications interventriculaires congénitales.</p>
+<h3>6.3 L'appareil valvulaire mitral, un ensemble</h3>
+<p>Il ne se résume pas aux feuillets : <b>anneau</b>, <b>feuillets antérieur et postérieur</b>, <b>cordages</b>, <b>piliers</b> et <b>myocarde</b> sous-jacent forment un appareil solidaire. Une insuffisance mitrale peut donc venir d'une dilatation de l'anneau, d'un prolapsus, d'une rupture de cordage, d'une nécrose de pilier après infarctus ou d'une dilatation du ventricule. Ce raisonnement en cinq possibilités est celui que le séminaire 6 appliquera.</p>
+<h3>6.4 Innervation et contrôle nerveux</h3>
+<table><thead><tr><th>Système</th><th>Médiateur et récepteur</th><th>Effets</th></tr></thead><tbody>
+<tr><td><b>Sympathique</b></td><td>noradrénaline sur <b>β1</b></td><td>chronotrope +, inotrope +, dromotrope + (conduction), bathmotrope + (excitabilité), lusitrope + (relaxation)</td></tr>
+<tr><td><b>Parasympathique</b> (vague)</td><td>acétylcholine sur <b>M2</b></td><td>chronotrope −, dromotrope − ; agit surtout sur les nœuds sinusal et AV, peu sur le ventricule</td></tr>
+</tbody></table>
+<p>Au repos, c'est le <b>tonus vagal</b> qui domine : la fréquence intrinsèque du nœud sinusal dénervé est d'environ 100/min, et nous battons à 70. Une manœuvre vagale ralentit donc la conduction nodale — principe des manœuvres utilisées devant une tachycardie.</p>
+<div class="bx or"><div class="h">Pourquoi la douleur cardiaque irradie</div><p>Les afférences sensitives du cœur rejoignent la moelle en <b>T1-T4</b>, au même étage que celles du bras gauche, de la mâchoire et de l'épigastre. Le cerveau, incapable de distinguer l'origine, projette la douleur sur ces territoires : c'est la <b>douleur projetée</b> de l'angor.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 6 / 24</span></div></div><div class="pf" id="pf7"><div class="in"><h2>7. Histologie du cœur et des vaisseaux</h2>
+<h3>7.1 Le cardiomyocyte</h3>
+<ul><li>Cellule <b>striée</b>, mononucléée le plus souvent, riche en <b>mitochondries</b> (jusqu'à 35 % du volume) : le myocarde est un muscle d'endurance, incapable de dette d'oxygène.</li>
+<li>Les cellules sont reliées par les <b>disques intercalaires</b>, qui associent trois types de jonctions : <b>desmosomes</b> (ancrage mécanique), <b>fascia adherens</b> (transmission de la force) et <b>jonctions communicantes</b> ou gap, faites de <b>connexines</b>, qui laissent passer les ions.</li>
+<li>Conséquence majeure : le myocarde se comporte comme un <b>syncytium fonctionnel</b>. Une dépolarisation se propage de proche en proche, sans besoin de synapse — et une cicatrice d'infarctus, qui ne conduit pas, crée les conditions d'une réentrée.</li></ul>
+<h3>7.2 Les cellules du tissu nodal</h3>
+<p>Plus petites, pauvres en myofibrilles, riches en glycogène, elles ne servent pas à contracter mais à <b>engendrer et conduire</b>. Leur potentiel de repos est instable : c'est l'automatisme. Les cellules de <b>Purkinje</b>, au contraire, sont volumineuses et conduisent très vite (jusqu'à 4 m/s), ce qui permet une contraction ventriculaire quasi simultanée.</p>
+<h3>7.3 La paroi vasculaire</h3>
+<table><thead><tr><th>Tunique</th><th>Composition</th><th>Rôle</th></tr></thead><tbody>
+<tr><td><b>Intima</b></td><td>endothélium + sous-endothélium</td><td>surface non thrombogène, barrière, sécrétion (NO, endothéline)</td></tr>
+<tr><td><b>Média</b></td><td>cellules musculaires lisses, élastine, collagène</td><td>tonus et élasticité ; c'est elle qui fait la différence entre artères élastiques et musculaires</td></tr>
+<tr><td><b>Adventice</b></td><td>tissu conjonctif, <i>vasa vasorum</i>, nerfs</td><td>nourrit la paroi et l'ancre</td></tr>
+</tbody></table>
+<p>Les <b>artères élastiques</b> proches du cœur (aorte) amortissent l'onde systolique : c'est l'<b>effet Windkessel</b>, qui transforme un débit saccadé en flux continu. Leur rigidification avec l'âge explique l'<b>hypertension systolique isolée</b> du sujet âgé et l'élargissement de la pression pulsée.</p>
+<p>Les <b>capillaires</b> n'ont qu'un endothélium et une lame basale : continus (muscle, cerveau), fenêtrés (rein, intestin) ou discontinus (foie, rate). Les <b>veines</b> ont une paroi fine et des <b>valvules</b>, et contiennent au repos près de <b>70 %</b> du volume sanguin : ce sont les vrais réservoirs.</p>
+<div class="bx rose"><div class="h">À relier au séminaire 8</div><p>Une insuffisance veineuse chronique est d'abord une maladie des <b>valvules</b> et de la <b>pompe musculaire du mollet</b> ; une artériopathie est une maladie de l'<b>intima et de la média</b>. Deux parois, deux maladies, deux examens — écho-Doppler veineux ou artériel.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 7 / 24</span></div></div><div class="pf" id="pf8"><div class="in"><h2>8. Rappels d'embryologie utiles au séminaire 6</h2>
+<h3>8.1 Du tube cardiaque au cœur à quatre cavités</h3>
+<p>Le cœur naît d'un <b>tube cardiaque primitif</b> qui se plisse (boucle cardiaque) vers la droite, puis se cloisonne entre la 4<sup>e</sup> et la 8<sup>e</sup> semaine. Trois cloisonnements se font en parallèle : <b>interauriculaire</b> (septum primum puis secundum, laissant le foramen ovale), <b>interventriculaire</b> (portion musculaire puis membraneuse) et <b>tronco-conal</b>, qui sépare l'aorte de l'artère pulmonaire en spirale.</p>
+<h3>8.2 La circulation fœtale et ses trois raccourcis</h3>
+<table><thead><tr><th>Structure</th><th>Rôle in utero</th><th>Devenir</th></tr></thead><tbody>
+<tr><td><b>Foramen ovale</b></td><td>fait passer le sang de l'oreillette droite à la gauche</td><td>fosse ovale ; persistance perméable chez 25 % des adultes</td></tr>
+<tr><td><b>Canal artériel</b></td><td>court-circuite le poumon, de l'artère pulmonaire vers l'aorte</td><td>ligament artériel ; s'il persiste, souffle continu et shunt gauche-droit</td></tr>
+<tr><td><b>Canal d'Arantius</b></td><td>court-circuite le foie</td><td>ligament veineux</td></tr>
+</tbody></table>
+<p>Le poumon fœtal n'est pas ventilé : ses résistances sont très élevées, d'où ces dérivations. À la naissance, la première inspiration les effondre, la pression gauche dépasse la droite, le foramen ovale se ferme, et la chute des prostaglandines ferme le canal artériel.</p>
+<h3>8.3 Les quatre cardiopathies à reconnaître de nom</h3>
+<ul><li><b>Communication interventriculaire</b> : shunt gauche-droit, souffle systolique intense en rayon de roue.</li>
+<li><b>Communication interauriculaire</b> : shunt gauche-droit à bas régime, dédoublement fixe du B2.</li>
+<li><b>Persistance du canal artériel</b> : souffle <b>continu</b>, systolo-diastolique, sous-claviculaire gauche.</li>
+<li><b>Tétralogie de Fallot</b> : quatre éléments — sténose pulmonaire, communication interventriculaire, aorte à cheval, hypertrophie du ventricule droit — et cyanose par shunt droit-gauche.</li></ul>
+<div class="bx or"><div class="h">La logique à retenir</div><p>Un shunt <b>gauche-droit</b> ne donne pas de cyanose mais surcharge le poumon ; un shunt <b>droit-gauche</b> donne une <b>cyanose</b> parce que du sang non oxygéné rejoint la circulation systémique. C'est la question que posera le cours du Pr Godart devant tout souffle de l'enfant.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 8 / 24</span></div></div><div class="pf" id="pf9"><div class="in"><h2>9. La relation pression-volume et le travail du cœur</h2>
+<h3>9.1 La boucle pression-volume</h3>
+<p>Portée en abscisse le volume ventriculaire, en ordonnée la pression, la boucle décrit un cycle complet : remplissage (la boucle s'allonge vers la droite), contraction isovolumétrique (montée verticale), éjection (la boucle revient vers la gauche), relaxation isovolumétrique (descente verticale).</p>
+<ul><li><b>Volume télédiastolique</b> ≈ 120 mL · <b>volume télésystolique</b> ≈ 50 mL · <b>volume d'éjection</b> ≈ 70 mL · <b>fraction d'éjection</b> ≈ 60 %.</li>
+<li>L'<b>aire de la boucle</b> représente le travail externe du ventricule.</li>
+<li>La pente de la relation télésystolique mesure la <b>contractilité</b>, indépendamment des conditions de charge : c'est l'indice de référence.</li></ul>
+<h3>9.2 Comment chaque déterminant déforme la boucle</h3>
+<table><thead><tr><th>Modification</th><th>Effet sur la boucle</th><th>Exemple clinique</th></tr></thead><tbody>
+<tr><td>Précharge augmentée</td><td>boucle plus large, volume d'éjection accru</td><td>remplissage vasculaire, décubitus</td></tr>
+<tr><td>Postcharge augmentée</td><td>boucle plus haute et plus étroite, volume d'éjection diminué</td><td>poussée hypertensive, rétrécissement aortique</td></tr>
+<tr><td>Inotropisme augmenté</td><td>la boucle se décale à gauche, volume télésystolique plus bas</td><td>effort, dobutamine</td></tr>
+<tr><td>Défaillance systolique</td><td>boucle aplatie et déplacée à droite</td><td>cardiomyopathie dilatée</td></tr>
+</tbody></table>
+<h3>9.3 Le coût en oxygène</h3>
+<p>La consommation myocardique en oxygène dépend surtout de trois facteurs : la <b>fréquence cardiaque</b>, la <b>contractilité</b> et la <b>tension pariétale</b> — donc, par la loi de Laplace, de la pression et du rayon. D'où deux conséquences thérapeutiques majeures, que le cours réutilisera sans les réexpliquer : ralentir le cœur (bêtabloquants) et baisser la postcharge (vasodilatateurs) soulagent l'angor, tandis que la tachycardie et l'hypertension l'aggravent.</p>
+<p>Le <b>produit fréquence × pression systolique</b> est un bon indice clinique de cette consommation : c'est lui qui est suivi pendant une épreuve d'effort.</p>
+<div class="bx syn"><div class="h">Le raisonnement en une ligne</div><p>Apport = <b>débit coronaire</b> (en diastole) ; besoin = <b>fréquence × tension pariétale × contractilité</b>. Tout angor est un déséquilibre entre ces deux membres.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 9 / 24</span></div></div><div class="pf" id="pf10"><div class="in"><h2>10. La régulation de la pression artérielle</h2>
+<h3>10.1 Les régulations immédiates, en secondes</h3>
+<ul><li><b>Baroréflexe</b> : les barorécepteurs du sinus carotidien et de la crosse aortique détectent l'étirement de la paroi. Une chute de pression diminue leur décharge, lève l'inhibition du sympathique et donne tachycardie et vasoconstriction. Une pression élevée fait l'inverse.</li>
+<li><b>Chémorécepteurs</b> : sensibles à l'hypoxie, à l'hypercapnie et à l'acidose, ils renforcent la réponse en situation extrême.</li>
+<li>Réflexes de volume des oreillettes et réponse ischémique centrale complètent le dispositif.</li></ul>
+<h3>10.2 Les régulations intermédiaires et lentes</h3>
+<table><thead><tr><th>Système</th><th>Déclencheur</th><th>Effet</th></tr></thead><tbody>
+<tr><td><b>Rénine-angiotensine-aldostérone</b></td><td>baisse de perfusion rénale, sympathique, hyponatrémie</td><td>vasoconstriction par l'angiotensine II, rétention d'eau et de sodium par l'aldostérone</td></tr>
+<tr><td><b>ADH (vasopressine)</b></td><td>osmolarité élevée, hypovolémie</td><td>réabsorption d'eau, vasoconstriction à forte dose</td></tr>
+<tr><td><b>Peptides natriurétiques</b> (BNP, ANP)</td><td>étirement des parois cardiaques</td><td>natriurèse, vasodilatation : le frein naturel du SRAA</td></tr>
+<tr><td><b>Mécanisme rénal pression-natriurèse</b></td><td>pression artérielle élevée</td><td>excrétion accrue de sodium et d'eau : le réglage à long terme</td></tr>
+</tbody></table>
+<h3>10.3 Pourquoi cela commande la pharmacologie</h3>
+<p>Chaque étage a son médicament : <b>bêtabloquants</b> sur le sympathique, <b>IEC et ARA II</b> sur l'angiotensine, <b>antialdostérones</b> sur le dernier maillon, <b>diurétiques</b> sur la volémie, <b>inhibiteurs calciques</b> sur le muscle lisse vasculaire. Le dosage du <b>BNP</b>, lui, deviendra un marqueur diagnostique d'insuffisance cardiaque.</p>
+<div class="bx rose"><div class="h">Les chiffres de la mesure, à connaître avant le cours du 20 janvier</div><p>Hypertension artérielle : <b>≥ 140/90 mmHg</b> au cabinet, confirmée ; <b>≥ 135/85</b> en automesure ; <b>≥ 130/80</b> en moyenne sur 24 heures. Mesure au repos, après 5 minutes, aux deux bras, avec un brassard adapté — un brassard trop petit surestime la pression.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 10 / 24</span></div></div><div class="pf" id="pf11"><div class="in"><h2>11. Retour veineux, circulation veineuse et lymphatique</h2>
+<h3>11.1 Ce qui ramène le sang au cœur</h3>
+<ul><li>La <b>pression résiduelle</b> post-capillaire, faible mais réelle (environ 15 mmHg).</li>
+<li>La <b>pompe musculaire du mollet</b> : chaque contraction chasse le sang vers le haut, les <b>valvules</b> empêchant le reflux. C'est le « cœur périphérique ».</li>
+<li>La <b>pompe respiratoire</b> : l'inspiration abaisse la pression intrathoracique et aspire le sang vers l'oreillette droite.</li>
+<li>La <b>pesanteur</b> aide en position couchée et gêne en position debout prolongée.</li></ul>
+<h3>11.2 Les conséquences cliniques</h3>
+<p>Une incontinence valvulaire crée un <b>reflux</b> et une hyperpression veineuse permanente : varices, œdème vespéral, dermite ocre, puis ulcère de jambe. Une obstruction, elle, définit la <b>thrombose veineuse profonde</b>, dont le risque majeur est l'<b>embolie pulmonaire</b>.</p>
+<p>La <b>triade de Virchow</b> — stase, lésion endothéliale, hypercoagulabilité — reste la grille d'analyse de tout événement thrombotique veineux : immobilisation ou plâtre, chirurgie ou cathéter, cancer ou thrombophilie.</p>
+<h3>11.3 La pression veineuse centrale</h3>
+<p>Normale entre <b>2 et 8 mmHg</b>, elle s'apprécie cliniquement par la <b>turgescence jugulaire</b> et le <b>reflux hépato-jugulaire</b>. Elle monte dans l'insuffisance cardiaque droite, la tamponnade, l'embolie pulmonaire grave et l'hypervolémie ; elle baisse dans l'hypovolémie.</p>
+<h3>11.4 La circulation lymphatique</h3>
+<p>Elle draine chaque jour deux à trois litres de liquide interstitiel et les protéines qui ont fui, les ramène par le <b>canal thoracique</b> à la veine sous-clavière gauche, et assure au passage le transport des lipides alimentaires par les chylomicrons. Son obstruction — curage ganglionnaire, filariose — donne un <b>lymphœdème</b> dur, qui ne prend pas le godet : c'est le signe qui le distingue de l'œdème cardiaque.</p>
+<div class="bx syn"><div class="h">Trois œdèmes, trois mécanismes</div><ul>
+<li><b>Cardiaque</b> : bilatéral, déclive, mou, prenant le godet, blanc et indolore ; pression hydrostatique élevée.</li>
+<li><b>Veineux</b> : souvent unilatéral, avec varices ou antécédent de thrombose ; obstacle ou reflux.</li>
+<li><b>Lymphatique</b> : dur, sans godet, prenant le dos du pied ; drainage bloqué.</li></ul></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 11 / 24</span></div></div><div class="pf" id="pf12"><div class="in"><h2>12. Électrophysiologie approfondie</h2>
+<h3>12.1 Les courants qui font le potentiel d'action</h3>
+<table><thead><tr><th>Phase</th><th>Courant principal</th><th>Conséquence</th></tr></thead><tbody>
+<tr><td><b>0</b></td><td>entrée rapide de <b>Na⁺</b> (canaux voltage-dépendants)</td><td>dépolarisation brutale, −90 → +20 mV</td></tr>
+<tr><td><b>1</b></td><td>sortie transitoire de K⁺ (<i>I<sub>to</sub></i>)</td><td>petite encoche de repolarisation</td></tr>
+<tr><td><b>2</b></td><td>entrée de <b>Ca²⁺</b> par les canaux L, équilibrée par la sortie de K⁺</td><td><b>plateau</b> : il rend la contraction longue et interdit la tétanisation</td></tr>
+<tr><td><b>3</b></td><td>sortie de K⁺ (<i>I<sub>Kr</sub></i>, <i>I<sub>Ks</sub></i>)</td><td>repolarisation ; c'est elle que les médicaments allongeant le QT ralentissent</td></tr>
+<tr><td><b>4</b></td><td>pompe Na⁺/K⁺ ATPase, échangeur Na⁺/Ca²⁺</td><td>retour et maintien du potentiel de repos</td></tr>
+</tbody></table>
+<h3>12.2 Les cellules automatiques</h3>
+<p>Dans le nœud sinusal, il n'y a pas de phase 1 ni de plateau : la phase 4 remonte spontanément grâce au courant <b><i>I<sub>f</sub></i></b> (« funny current »), et la dépolarisation de phase 0 est portée par le <b>calcium</b>, non par le sodium — d'où une montée lente, et une sensibilité particulière aux inhibiteurs calciques bradycardisants. La <b>pente de la phase 4</b> est accélérée par le sympathique, aplatie par le vague : c'est le réglage de la fréquence.</p>
+<h3>12.3 Vitesse de conduction et période réfractaire</h3>
+<ul><li>Vitesses : oreillettes ≈ 1 m/s · <b>nœud AV ≈ 0,05 m/s</b>, le goulot d'étranglement voulu, qui laisse aux ventricules le temps de se remplir · His-Purkinje ≈ 2 à 4 m/s · myocarde ventriculaire ≈ 0,4 m/s.</li>
+<li><b>Période réfractaire absolue</b> : aucune stimulation ne peut rallumer la cellule, quels que soient son intensité. <b>Période réfractaire relative</b> : une stimulation forte peut déclencher une réponse, anormale et lente — c'est la fenêtre des extrasystoles dangereuses, le fameux phénomène R/T.</li>
+<li>Une <b>réentrée</b> demande trois conditions : deux voies de conduction, un <b>bloc unidirectionnel</b> sur l'une, et une conduction assez lente sur l'autre pour que le tissu soit redevenu excitable au retour. C'est le mécanisme de la majorité des tachycardies.</li></ul>
+<h3>12.4 Ce que les ions font à l'ECG</h3>
+<table><thead><tr><th>Trouble</th><th>Signes électriques</th></tr></thead><tbody>
+<tr><td><b>Hyperkaliémie</b></td><td>ondes T amples et pointues, puis élargissement du QRS, puis aspect sinusoïdal : urgence vitale</td></tr>
+<tr><td><b>Hypokaliémie</b></td><td>aplatissement de T, apparition d'une onde U, risque de torsades de pointes</td></tr>
+<tr><td><b>Hypercalcémie</b></td><td>raccourcissement du QT</td></tr>
+<tr><td><b>Hypocalcémie</b></td><td>allongement du QT</td></tr>
+</tbody></table>
+<div class="bx or"><div class="h">Pourquoi cela sera réutilisé tel quel</div><p>Le séminaire 1 termine sur la <b>physiopathologie des troubles du rythme</b> : automatisme anormal, activité déclenchée et réentrée. Les trois mécanismes se déduisent directement des phases ci-dessus — et les antiarythmiques se classent précisément par le courant qu'ils bloquent.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 12 / 24</span></div></div><div class="pf" id="pf13"><div class="in"><h2>13. Lire un électrocardiogramme : la méthode</h2>
+<h3>13.1 D'où viennent les douze dérivations</h3>
+<p>Un ECG mesure la projection d'un <b>vecteur électrique</b> sur des axes. Les six dérivations <b>frontales</b> explorent le plan vertical : DI (0°), DII (+60°), aVF (+90°), DIII (+120°), aVR (−150°), aVL (−30°). Les six <b>précordiales</b> explorent le plan horizontal, de V1 (4<sup>e</sup> espace intercostal droit) à V6 (ligne axillaire moyenne). Une dérivation voit une onde <b>positive</b> si le courant vient vers elle, négative s'il s'en éloigne.</p>
+<h3>13.2 La lecture systématique, dans l'ordre</h3>
+<ol><li><b>Rythme</b> : chaque QRS est-il précédé d'une onde P, et chaque P suivie d'un QRS ? Si oui, rythme sinusal.</li>
+<li><b>Fréquence</b> : 300 divisé par le nombre de grands carreaux entre deux QRS. Bradycardie sous 60, tachycardie au-dessus de 100.</li>
+<li><b>Axe</b> : regarder DI et aVF. Les deux positifs : axe normal. DI positif et aVF négatif : déviation gauche. DI négatif et aVF positif : déviation droite.</li>
+<li><b>Onde P</b> : durée et amplitude ; une P large et bifide signe une dilatation auriculaire gauche, une P ample et pointue une dilatation droite.</li>
+<li><b>Intervalle PR</b> : allongé au-delà de 200 ms, c'est un bloc auriculo-ventriculaire du premier degré.</li>
+<li><b>QRS</b> : largeur (au-delà de 120 ms, bloc de branche), amplitude (indices d'hypertrophie), présence d'ondes Q de nécrose.</li>
+<li><b>Segment ST</b> : sus-décalage, sous-décalage, et dans quel <b>territoire</b>.</li>
+<li><b>Onde T et QT</b> : ondes T négatives, QT corrigé.</li></ol>
+<h3>13.3 Les territoires, à savoir réciter</h3>
+<table><thead><tr><th>Territoire</th><th>Dérivations</th><th>Artère le plus souvent en cause</th></tr></thead><tbody>
+<tr><td><b>Antéro-septal</b></td><td>V1 à V3</td><td>interventriculaire antérieure</td></tr>
+<tr><td><b>Apical et antérieur étendu</b></td><td>V3 à V5, voire V1-V6</td><td>interventriculaire antérieure proximale</td></tr>
+<tr><td><b>Latéral</b></td><td>DI, aVL, V5, V6</td><td>circonflexe</td></tr>
+<tr><td><b>Inférieur</b></td><td>DII, DIII, aVF</td><td>coronaire droite</td></tr>
+</tbody></table>
+<h3>13.4 Quelques tracés à reconnaître dès maintenant</h3>
+<ul><li><b>Fibrillation atriale</b> : pas d'onde P, trémulation de la ligne de base, QRS <b>irréguliers</b>.</li>
+<li><b>Flutter</b> : ondes en dents de scie, souvent à 300/min, conduites une fois sur deux.</li>
+<li><b>Bloc de branche</b> : QRS large ; droit avec aspect RSR' en V1, gauche avec QRS négatif large en V1 et crochetage en V6.</li>
+<li><b>Sus-décalage de ST</b> systématisé à un territoire, avec miroir : infarctus en cours.</li></ul>
+<div class="bx rose"><div class="h">Les deux réflexes de sécurité</div><p>Un ECG ne s'interprète jamais sans la <b>clinique</b> ni sans un <b>tracé de comparaison</b> quand il existe. Et devant toute douleur thoracique, l'ECG doit être fait et lu <b>dans les dix minutes</b> : c'est lui qui déclenche la filière d'urgence.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 13 / 24</span></div></div><div class="pf" id="pf14"><div class="in"><h2>14. Du calcium à la contraction : la mécanique cardiaque</h2>
+<h3>14.1 Le sarcomère</h3>
+<p>Unité contractile comprise entre deux stries Z, il associe des filaments <b>fins</b> (actine, tropomyosine, troponines C, I et T) et <b>épais</b> (myosine). La contraction n'est pas un raccourcissement des filaments mais leur <b>glissement</b> l'un sur l'autre.</p>
+<h3>14.2 Le couplage, étape par étape</h3>
+<ol><li>Le potentiel d'action gagne les <b>tubules T</b>.</li>
+<li>Les canaux calciques <b>L</b> laissent entrer un peu de calcium.</li>
+<li>Ce calcium ouvre les <b>récepteurs à la ryanodine</b> du réticulum sarcoplasmique : c'est la <b>libération de calcium induite par le calcium</b>, qui amplifie le signal.</li>
+<li>Le calcium se fixe sur la <b>troponine C</b> ; la tropomyosine se déplace et libère les sites de l'actine.</li>
+<li>Les têtes de myosine s'y fixent et pivotent : le sarcomère raccourcit, en consommant de l'<b>ATP</b>.</li>
+<li>La relaxation demande de <b>retirer</b> le calcium : pompe <b>SERCA</b> vers le réticulum et échangeur Na⁺/Ca²⁺ vers l'extérieur — opérations <b>actives</b>, donc coûteuses en énergie.</li></ol>
+<h3>14.3 Pourquoi la relaxation souffre avant la contraction</h3>
+<p>La relaxation étant un processus actif, elle est la <b>première</b> à se dégrader quand l'énergie manque : ischémie, hypertrophie, vieillissement. C'est la base de l'<b>insuffisance cardiaque à fraction d'éjection préservée</b> — le ventricule se contracte encore bien, mais se remplit mal, à pression élevée. Le cours du 27 janvier distinguera précisément dysfonction <b>systolique</b> et <b>diastolique</b>.</p>
+<h3>14.4 Les trois effets d'un médicament sur cette chaîne</h3>
+<table><thead><tr><th>Effet</th><th>Mécanisme</th><th>Exemple</th></tr></thead><tbody>
+<tr><td><b>Inotrope positif</b></td><td>plus de calcium disponible</td><td>dobutamine (β1), digitaliques (inhibition de la pompe Na⁺/K⁺)</td></tr>
+<tr><td><b>Inotrope négatif</b></td><td>moins de calcium ou moins de stimulation β</td><td>bêtabloquants, vérapamil, diltiazem</td></tr>
+<tr><td><b>Lusitrope</b></td><td>action sur la recapture du calcium</td><td>stimulation β1, qui accélère la relaxation</td></tr>
+</tbody></table>
+<div class="bx syn"><div class="h">La phrase à retenir</div><p>Contracter coûte de l'ATP, mais <b>relâcher aussi</b> : c'est pourquoi un cœur ischémique devient raide avant de devenir faible.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 14 / 24</span></div></div><div class="pf" id="pf15"><div class="in"><h2>15. Le métabolisme du myocarde et la cascade ischémique</h2>
+<h3>15.1 Quels substrats brûle le cœur</h3>
+<ul><li>À jeun et au repos : surtout les <b>acides gras libres</b> (60 à 70 % de l'énergie), par bêta-oxydation.</li>
+<li>Après un repas ou à l'effort : davantage de <b>glucose</b> et de <b>lactate</b>, que le cœur sait consommer — il est même un consommateur net de lactate à l'exercice.</li>
+<li>Le myocarde est un tissu strictement <b>aérobie</b> : il ne tolère aucune dette d'oxygène, d'où une densité mitochondriale considérable et une dépendance absolue au débit coronaire.</li></ul>
+<h3>15.2 La cascade ischémique, dans l'ordre d'apparition</h3>
+<ol><li><b>Anomalie métabolique</b> : bascule vers la glycolyse anaérobie, production de lactate.</li>
+<li><b>Trouble de la relaxation</b> : dysfonction diastolique, la première visible en échographie.</li>
+<li><b>Trouble de la contraction</b> : hypokinésie segmentaire.</li>
+<li><b>Modifications ECG</b> : sous-décalage de ST, inversion de T.</li>
+<li><b>Douleur</b> : l'angor, qui arrive en <b>dernier</b>.</li></ol>
+<p>Cette hiérarchie explique l'<b>ischémie silencieuse</b> du diabétique et l'intérêt des tests d'imagerie, capables de détecter les étages précoces bien avant la douleur.</p>
+<h3>15.3 Trois états du myocarde ischémique</h3>
+<table><thead><tr><th>État</th><th>Définition</th><th>Réversible ?</th></tr></thead><tbody>
+<tr><td><b>Sidération</b></td><td>dysfonction persistante après une ischémie brève, alors que le flux est rétabli</td><td>oui, en heures ou jours</td></tr>
+<tr><td><b>Hibernation</b></td><td>mise au repos d'un territoire chroniquement hypoperfusé</td><td>oui, après revascularisation</td></tr>
+<tr><td><b>Nécrose</b></td><td>mort cellulaire, au-delà de 20 à 30 minutes d'occlusion complète</td><td>non : d'où « <b>le temps, c'est du muscle</b> »</td></tr>
+</tbody></table>
+<h3>15.4 Les marqueurs biologiques</h3>
+<p>La <b>troponine</b> ultrasensible (T ou I) est le marqueur de référence de la souffrance myocardique : elle s'élève en deux à trois heures et son <b>cinétique</b> compte autant que sa valeur. Elle n'est pas spécifique de l'infarctus — embolie pulmonaire, myocardite, insuffisance rénale, sepsis l'élèvent aussi. Le <b>BNP</b> ou <b>NT-proBNP</b>, lui, traduit l'étirement des parois et sert au diagnostic d'insuffisance cardiaque.</p>
+<div class="bx or"><div class="h">Ce qui sera supposé acquis le 3 février</div><p>Le séminaire sur la maladie coronaire part de ce déséquilibre apports-besoins, puis distingue l'angor <b>stable</b> (sténose fixe, douleur à l'effort, cédant au repos) du <b>syndrome coronaire aigu</b> (rupture de plaque et thrombose, douleur de repos prolongée).</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 15 / 24</span></div></div><div class="pf" id="pf16"><div class="in"><h2>16. Hémostase primaire : le détail</h2>
+<h3>16.1 La plaquette</h3>
+<p>Fragment anucléé issu du mégacaryocyte, elle vit 7 à 10 jours ; numération normale <b>150 à 400 G/L</b>. Sa membrane porte les glycoprotéines d'adhésion et d'agrégation, et ses granules contiennent les molécules du recrutement : granules <b>denses</b> (ADP, sérotonine, calcium) et granules <b>alpha</b> (facteur von Willebrand, fibrinogène, facteurs de croissance).</p>
+<h3>16.2 Les quatre temps, et leurs acteurs</h3>
+<table><thead><tr><th>Temps</th><th>Acteurs</th><th>Ce qui se passe</th></tr></thead><tbody>
+<tr><td><b>Vasculaire</b></td><td>muscle lisse, endothéline</td><td>vasoconstriction réflexe, qui réduit le débit local</td></tr>
+<tr><td><b>Adhésion</b></td><td><b>GPIb</b> et facteur <b>von Willebrand</b>, collagène sous-endothélial</td><td>la plaquette se fixe à la brèche, surtout là où le flux est rapide</td></tr>
+<tr><td><b>Activation</b></td><td>thrombine, ADP (récepteur <b>P2Y12</b>), thromboxane A2</td><td>changement de forme, sécrétion des granules, recrutement d'autres plaquettes</td></tr>
+<tr><td><b>Agrégation</b></td><td><b>GPIIb/IIIa</b> et <b>fibrinogène</b></td><td>le fibrinogène ponte deux plaquettes : clou plaquettaire</td></tr>
+</tbody></table>
+<h3>16.3 Les médicaments, placés sur ce schéma</h3>
+<ul><li><b>Aspirine</b> : inhibe irréversiblement la <b>cyclo-oxygénase 1</b>, donc la synthèse de thromboxane A2 — effet pour toute la vie de la plaquette, d'où un arrêt 7 jours avant une chirurgie à risque.</li>
+<li><b>Clopidogrel, prasugrel, ticagrelor</b> : bloquent le récepteur <b>P2Y12</b> de l'ADP.</li>
+<li><b>Anti-GPIIb/IIIa</b> : bloquent la dernière étape, en milieu hospitalier.</li></ul>
+<h3>16.4 Explorer l'hémostase primaire</h3>
+<p><b>Numération plaquettaire</b> d'abord ; <b>temps d'occlusion</b> sur automate (le temps de saignement est abandonné) ; dosage du <b>facteur von Willebrand</b> et de son activité. Le tableau clinique est évocateur : purpura pétéchial, épistaxis, gingivorragies, ménorragies — saignements <b>cutanéo-muqueux immédiats</b>.</p>
+<div class="bx rose"><div class="h">Le piège d'énoncé</div><p>La <b>maladie de Willebrand</b> touche l'hémostase primaire <b>et</b> la coagulation : le facteur von Willebrand transporte le <b>facteur VIII</b>. Elle allonge donc aussi le TCA — c'est l'exception qui déroute en QCM.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 16 / 24</span></div></div><div class="pf" id="pf17"><div class="in"><h2>17. Coagulation, fibrinolyse et exploration</h2>
+<h3>17.1 La cascade, comme on l'explore</h3>
+<table><thead><tr><th>Voie</th><th>Facteurs</th><th>Test</th><th>Médicament suivi</th></tr></thead><tbody>
+<tr><td><b>Extrinsèque</b></td><td>facteur tissulaire + <b>VII</b></td><td><b>TP / INR</b></td><td>AVK</td></tr>
+<tr><td><b>Intrinsèque</b></td><td>XII, XI, IX, <b>VIII</b></td><td><b>TCA</b></td><td>héparine non fractionnée</td></tr>
+<tr><td><b>Commune</b></td><td>X, V, II (prothrombine), fibrinogène</td><td>les deux</td><td>—</td></tr>
+</tbody></table>
+<p>La <b>thrombine</b> est l'enzyme centrale : elle transforme le fibrinogène en fibrine, active les facteurs V, VIII, XI et XIII, et active aussi les plaquettes — hémostase primaire et coagulation ne sont pas deux mondes séparés mais deux temps d'un même phénomène.</p>
+<h3>17.2 Les freins physiologiques</h3>
+<ul><li><b>Antithrombine</b> : inhibe la thrombine et le facteur Xa ; c'est elle que l'<b>héparine</b> potentialise d'un facteur mille.</li>
+<li><b>Protéine C</b> et <b>protéine S</b>, vitamine K-dépendantes : dégradent les facteurs Va et VIIIa.</li>
+<li><b>TFPI</b> : inhibe le complexe facteur tissulaire-VIIa.</li></ul>
+<h3>17.3 La fibrinolyse</h3>
+<p>Le <b>plasminogène</b>, activé par le <b>t-PA</b> endothélial, devient <b>plasmine</b> et digère la fibrine. Les fragments produits sont les <b>D-dimères</b> : très sensibles mais peu spécifiques, ils servent à <b>éliminer</b> une thrombose veineuse ou une embolie pulmonaire lorsque la probabilité clinique est faible, jamais à l'affirmer. Les <b>thrombolytiques</b> reproduisent ce mécanisme à grande échelle.</p>
+<h3>17.4 Les anticoagulants, replacés sur la cascade</h3>
+<table><thead><tr><th>Famille</th><th>Cible</th><th>Surveillance</th></tr></thead><tbody>
+<tr><td><b>Héparine non fractionnée</b></td><td>antithrombine → IIa et Xa</td><td>TCA ou activité anti-Xa ; risque de <b>thrombopénie induite</b></td></tr>
+<tr><td><b>HBPM</b></td><td>surtout Xa</td><td>anti-Xa si besoin ; fonction rénale</td></tr>
+<tr><td><b>AVK</b></td><td>synthèse des facteurs <b>II, VII, IX, X</b></td><td><b>INR</b>, cible selon l'indication ; nombreuses interactions</td></tr>
+<tr><td><b>AOD</b></td><td>IIa (dabigatran) ou Xa (-xabans)</td><td>pas de surveillance de routine ; fonction rénale</td></tr>
+</tbody></table>
+<div class="bx syn"><div class="h">Les trois phrases qui résument</div><ul><li>Hémostase primaire = <b>plaquettes</b> ; coagulation = <b>facteurs</b> ; les deux se rejoignent par la <b>thrombine</b>.</li><li>TP pour la voie <b>extrinsèque</b> et les AVK ; TCA pour la voie <b>intrinsèque</b> et l'héparine.</li><li>Les <b>D-dimères</b> servent à exclure, pas à affirmer.</li></ul></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 17 / 24</span></div></div><div class="pf" id="pf18"><div class="in"><h2>18. Lipides, lipoprotéines et athérogenèse</h2>
+<h3>18.1 Le transport des lipides, en deux voies</h3>
+<p><b>Voie exogène</b> : les lipides alimentaires sont emballés en <b>chylomicrons</b>, dont la lipoprotéine lipase libère les acides gras ; les résidus rejoignent le foie. <b>Voie endogène</b> : le foie exporte des <b>VLDL</b>, qui deviennent IDL puis <b>LDL</b>, captées par le <b>récepteur LDL</b>. <b>Voie de retour</b> : les <b>HDL</b> récupèrent le cholestérol des tissus et le ramènent au foie.</p>
+<h3>18.2 Les molécules à nommer</h3>
+<table><thead><tr><th>Nom</th><th>Rôle</th><th>Pourquoi il compte</th></tr></thead><tbody>
+<tr><td><b>Lipoprotéine lipase</b></td><td>hydrolyse les triglycérides des chylomicrons et VLDL</td><td>son déficit donne des hypertriglycéridémies majeures</td></tr>
+<tr><td><b>HMG-CoA réductase</b></td><td>étape limitante de la synthèse du cholestérol</td><td>cible des <b>statines</b></td></tr>
+<tr><td><b>Récepteur LDL</b></td><td>capte les LDL circulantes</td><td>son anomalie donne l'<b>hypercholestérolémie familiale</b></td></tr>
+<tr><td><b>PCSK9</b></td><td>dégrade le récepteur LDL</td><td>cible des anticorps monoclonaux récents</td></tr>
+<tr><td><b>Apo B</b></td><td>unique sur chaque particule athérogène</td><td>bon reflet du nombre de particules</td></tr>
+</tbody></table>
+<h3>18.3 L'athérogenèse, étape par étape</h3>
+<ol><li><b>Dysfonction endothéliale</b> : tabac, hypertension, hyperglycémie, LDL élevées. Moins de monoxyde d'azote, plus de molécules d'adhésion.</li>
+<li><b>Infiltration et oxydation des LDL</b> dans l'intima.</li>
+<li><b>Recrutement des monocytes</b>, qui deviennent macrophages puis <b>cellules spumeuses</b> en gorgeant de LDL oxydées : c'est la <b>strie lipidique</b>, présente dès l'adolescence.</li>
+<li><b>Formation de la plaque</b> : migration des cellules musculaires lisses, synthèse d'une <b>chape fibreuse</b> au-dessus d'un <b>centre lipidique</b>.</li>
+<li><b>Évolution</b> : soit la sténose s'aggrave lentement — angor <b>stable</b> —, soit la plaque se <b>rompt</b>.</li>
+<li><b>Rupture et thrombose</b> : le centre lipidique, très thrombogène, est exposé ; le thrombus se forme en quelques minutes : <b>syndrome coronaire aigu</b>.</li></ol>
+<h3>18.4 Plaque stable ou vulnérable</h3>
+<p>Ce n'est pas le degré de sténose qui prédit l'accident, mais la <b>composition</b> : une plaque à <b>chape fine</b>, à gros centre lipidique et riche en cellules inflammatoires est vulnérable, même si elle rétrécit peu la lumière. À l'inverse, une plaque calcifiée, à chape épaisse, serre davantage mais se rompt rarement. C'est pourquoi la moitié des infarctus survient sur des lésions qui n'étaient pas serrées.</p>
+<div class="bx rose"><div class="h">La conséquence thérapeutique</div><p>Les <b>statines</b> ne se contentent pas de baisser le LDL : elles <b>stabilisent</b> la plaque. C'est l'argument que le séminaire du 14 janvier développera, et qui explique qu'on les prescrive même quand le LDL paraît acceptable, après un syndrome coronaire.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 18 / 24</span></div></div><div class="pf" id="pf19"><div class="in"><h2>19. Les grandes classes thérapeutiques cardiovasculaires</h2>
+<table><thead><tr><th>Classe</th><th>Mécanisme</th><th>Indications principales</th><th>À surveiller</th></tr></thead><tbody>
+<tr><td><b>Bêtabloquants</b></td><td>antagonisme β1 : fréquence, contractilité et conduction abaissées</td><td>insuffisance cardiaque, post-infarctus, angor, troubles du rythme, hypertension</td><td>bradycardie, blocs, asthme, arrêt jamais brutal (effet rebond)</td></tr>
+<tr><td><b>IEC</b></td><td>blocage de l'enzyme de conversion</td><td>insuffisance cardiaque, post-infarctus, hypertension, néphroprotection</td><td><b>toux</b> (bradykinine), kaliémie, créatinine, angio-œdème, grossesse</td></tr>
+<tr><td><b>ARA II</b></td><td>blocage du récepteur AT1</td><td>mêmes indications, en cas de toux sous IEC</td><td>kaliémie, créatinine, grossesse</td></tr>
+<tr><td><b>Inhibiteurs calciques</b></td><td>blocage des canaux L : vasculaires (dihydropyridines) ou cardiaques (vérapamil, diltiazem)</td><td>hypertension, angor, ralentissement en fibrillation atriale</td><td>œdèmes des chevilles, bradycardie et blocs pour les bradycardisants</td></tr>
+<tr><td><b>Diurétiques</b></td><td>anse, thiazidiques, antialdostérones</td><td>congestion, hypertension, insuffisance cardiaque</td><td>natrémie, kaliémie, fonction rénale, déshydratation</td></tr>
+<tr><td><b>Statines</b></td><td>inhibition de l'HMG-CoA réductase</td><td>prévention primaire à risque élevé et toute prévention secondaire</td><td>myalgies, CPK, transaminases</td></tr>
+<tr><td><b>Antiagrégants</b></td><td>COX-1 ou P2Y12</td><td>maladie coronaire, artériopathie, post-stent</td><td>saignements, interactions</td></tr>
+<tr><td><b>Anticoagulants</b></td><td>antithrombine, facteurs vitamine K-dépendants, IIa ou Xa</td><td>fibrillation atriale, maladie veineuse thromboembolique, valves</td><td>INR pour les AVK, fonction rénale pour les AOD, hémorragies</td></tr>
+<tr><td><b>Dérivés nitrés</b></td><td>donneurs de monoxyde d'azote, veinodilatation</td><td>crise d'angor, œdème aigu pulmonaire</td><td>céphalées, hypotension, interdiction absolue avec les inhibiteurs de PDE5</td></tr>
+</tbody></table>
+<h3>19.1 Trois associations interdites ou dangereuses</h3>
+<ul><li><b>Dérivés nitrés et sildénafil</b> : hypotension profonde.</li>
+<li><b>Bêtabloquant et vérapamil</b> intraveineux : risque de bloc complet et d'asystolie.</li>
+<li><b>IEC, antialdostérone et sels de potassium</b> : hyperkaliémie.</li></ul>
+<h3>19.2 Ce que le mot « cardioprotecteur » recouvre</h3>
+<p>Quatre familles ont montré qu'elles <b>prolongent la vie</b> dans l'insuffisance cardiaque à fraction d'éjection réduite : bêtabloquants, bloqueurs du système rénine-angiotensine, antialdostérones et inhibiteurs du SGLT2. Les diurétiques de l'anse, eux, <b>soulagent</b> sans allonger la survie. Cette distinction entre traitement <b>symptomatique</b> et traitement <b>de fond</b> est au cœur du séminaire 4.</p>
+<div class="bx or"><div class="h">Le réflexe pharmacologique du semestre</div><p>Pour chaque médicament, posez-vous trois questions : <b>quelle cible moléculaire</b>, <b>quel effet hémodynamique</b> (fréquence, précharge, postcharge, contractilité), <b>quelle surveillance</b>. Les trois réponses suffisent à reconstruire indications et effets indésirables.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 19 / 24</span></div></div><div class="pf" id="pf20"><div class="in"><h2>20. Épidémiologie, risque et prévention</h2>
+<h3>20.1 Les mesures d'association</h3>
+<table><thead><tr><th>Mesure</th><th>Calcul</th><th>Usage</th></tr></thead><tbody>
+<tr><td><b>Risque relatif</b></td><td>risque chez les exposés / risque chez les non-exposés</td><td>études de cohorte</td></tr>
+<tr><td><b>Odds ratio</b></td><td>rapport des cotes</td><td>études cas-témoins, bonne approximation du RR si la maladie est rare</td></tr>
+<tr><td><b>Différence de risque</b></td><td>risque exposés − risque non-exposés</td><td>mesure l'impact absolu</td></tr>
+<tr><td><b>NNT</b></td><td>1 / différence de risque</td><td>nombre de patients à traiter pour éviter un événement</td></tr>
+</tbody></table>
+<h3>20.2 Les types d'études, du plus faible au plus fort</h3>
+<p>Série de cas → étude transversale → cas-témoins → cohorte → <b>essai contrôlé randomisé</b> → méta-analyse. Les deux menaces constantes sont les <b>biais</b> (sélection, classement, mémorisation) et les <b>facteurs de confusion</b>, qu'on contrôle par la randomisation ou par l'ajustement.</p>
+<h3>20.3 Les facteurs de risque cardiovasculaire</h3>
+<ul><li><b>Non modifiables</b> : âge, sexe masculin, hérédité coronaire précoce (infarctus avant 55 ans chez le père, 65 ans chez la mère).</li>
+<li><b>Modifiables majeurs</b> : <b>tabac</b>, <b>hypertension</b>, <b>diabète</b>, <b>dyslipidémie</b>.</li>
+<li><b>Autres</b> : obésité abdominale, sédentarité, alimentation, consommation d'alcool, stress et facteurs psychosociaux, insuffisance rénale chronique.</li></ul>
+<p>Le risque n'est pas additif mais <b>multiplicatif</b> : c'est pourquoi on estime un <b>risque global</b> par des scores, et non facteur par facteur.</p>
+<h3>20.4 Dépistage et prévention</h3>
+<table><thead><tr><th>Niveau</th><th>Cible</th><th>Exemple cardiovasculaire</th></tr></thead><tbody>
+<tr><td><b>Primaire</b></td><td>éviter l'apparition de la maladie</td><td>sevrage tabagique, traitement d'une hypertension</td></tr>
+<tr><td><b>Secondaire</b></td><td>éviter la récidive après un premier événement</td><td>statine et antiagrégant après un infarctus</td></tr>
+<tr><td><b>Tertiaire</b></td><td>limiter les séquelles et le handicap</td><td>réadaptation cardiaque</td></tr>
+</tbody></table>
+<p>Un test de dépistage se juge sur sa <b>sensibilité</b> et sa <b>spécificité</b>, mais la valeur qui compte au lit du malade est la <b>valeur prédictive</b>, qui dépend de la <b>prévalence</b> — un test très spécifique appliqué à une population à faible risque produit surtout des faux positifs.</p>
+<div class="bx syn"><div class="h">Les quatre phrases du séminaire 2</div><ul><li>Facteur de <b>risque</b> suppose un lien causal plausible ; <b>marqueur</b> ne suppose qu'une association.</li><li>Le risque se calcule <b>globalement</b>, pas facteur par facteur.</li><li>Le <b>tabac</b> est le facteur le plus évitable, et son arrêt fait baisser le risque dès les premiers mois.</li><li>La prévention <b>secondaire</b> est la plus rentable : le risque de récidive est élevé.</li></ul></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 20 / 24</span></div></div><div class="pf" id="pf21"><div class="in"><h2>21. Sémiologie cardiovasculaire de base</h2>
+<h3>21.1 L'interrogatoire, cinq questions qui classent la douleur</h3>
+<p><b>Siège</b> et irradiations · <b>type</b> (constrictive, en étau, brûlure) · <b>circonstances</b> (effort, repos, position) · <b>durée</b> · <b>facteurs de soulagement</b>. Trois profils à opposer dès maintenant : l'<b>angor stable</b> (à l'effort, quelques minutes, cède au repos ou aux nitrés), le <b>syndrome coronaire aigu</b> (de repos, prolongé, résistant), la <b>péricardite</b> (douleur prolongée, majorée en décubitus et à l'inspiration, soulagée penché en avant).</p>
+<h3>21.2 Les signes fonctionnels à connaître</h3>
+<ul><li><b>Dyspnée</b>, cotée par la <b>NYHA</b> : I sans gêne, II à l'effort important, III à l'effort modéré, IV au repos.</li>
+<li><b>Orthopnée</b> et <b>dyspnée paroxystique nocturne</b> : congestion pulmonaire.</li>
+<li><b>Palpitations</b>, <b>lipothymie</b> et <b>syncope</b> — dont il faudra distinguer les causes réflexes, orthostatiques et cardiaques.</li>
+<li><b>Claudication intermittente</b> : douleur de mollet à la marche, cédant à l'arrêt, chiffrée par le périmètre.</li></ul>
+<h3>21.3 L'examen physique</h3>
+<table><thead><tr><th>Temps</th><th>Ce qu'on cherche</th></tr></thead><tbody>
+<tr><td><b>Pouls</b></td><td>fréquence, régularité, symétrie ; tous les pouls périphériques, y compris fémoraux et pédieux</td></tr>
+<tr><td><b>Pression artérielle</b></td><td>aux deux bras, couché puis debout (hypotension orthostatique : chute ≥ 20 de systolique ou ≥ 10 de diastolique)</td></tr>
+<tr><td><b>Auscultation</b></td><td>B1, B2, souffles : temps, siège, irradiation, intensité sur six ; frottement péricardique ; galop B3 ou B4</td></tr>
+<tr><td><b>Signes droits</b></td><td>œdèmes des membres inférieurs, turgescence jugulaire, reflux hépato-jugulaire, hépatomégalie</td></tr>
+<tr><td><b>Signes gauches</b></td><td>crépitants des bases, dyspnée, tachycardie</td></tr>
+</tbody></table>
+<h3>21.4 Les souffles, lus simplement</h3>
+<p>Un souffle <b>systolique</b> au foyer aortique irradiant aux carotides évoque un <b>rétrécissement aortique</b> ; un souffle systolique à la pointe irradiant à l'aisselle, une <b>insuffisance mitrale</b>. Un souffle <b>diastolique</b> est toujours pathologique : insuffisance aortique au bord gauche du sternum, rétrécissement mitral à la pointe. Un souffle <b>continu</b> évoque une communication anormale, dont la persistance du canal artériel.</p>
+<div class="bx or"><div class="h">Ce que vous saurez faire après le séminaire 6</div><p>Replacer un souffle dans le cycle, le localiser, et en déduire la valve et le sens du flux. Les quatre foyers : <b>aortique</b> (2<sup>e</sup> espace intercostal droit), <b>pulmonaire</b> (2<sup>e</sup> gauche), <b>tricuspide</b> (bord gauche du sternum bas), <b>mitral</b> (pointe, 5<sup>e</sup> espace intercostal gauche).</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 21 / 24</span></div></div><div class="pf" id="pf22"><div class="in"><h2>22. L'imagerie et les explorations, en avant-première</h2>
+<table><thead><tr><th>Examen</th><th>Ce qu'il montre</th><th>Quand on le demande</th></tr></thead><tbody>
+<tr><td><b>Radiographie thoracique</b></td><td>silhouette cardiaque (index cardiothoracique &gt; 0,5 = cardiomégalie), redistribution vasculaire, épanchements</td><td>dyspnée, insuffisance cardiaque</td></tr>
+<tr><td><b>ECG</b></td><td>rythme, conduction, ischémie, hypertrophie</td><td>partout, et dans les 10 minutes devant une douleur thoracique</td></tr>
+<tr><td><b>Échocardiographie</b></td><td>fonction systolique et diastolique, valves, péricarde, pressions pulmonaires</td><td>examen de première intention non invasif</td></tr>
+<tr><td><b>Épreuve d'effort</b></td><td>ischémie provoquée, adaptation tensionnelle</td><td>angor stable, aptitude</td></tr>
+<tr><td><b>Scintigraphie myocardique</b></td><td>perfusion au repos et au stress</td><td>recherche d'ischémie et de viabilité</td></tr>
+<tr><td><b>Scanner coronaire</b></td><td>anatomie des coronaires, calcifications</td><td>probabilité faible à intermédiaire : excellente valeur prédictive négative</td></tr>
+<tr><td><b>IRM cardiaque</b></td><td>fonction, inflammation, fibrose (rehaussement tardif)</td><td>myocardite, cardiomyopathies, viabilité</td></tr>
+<tr><td><b>Coronarographie</b></td><td>lumière artérielle, avec possibilité de traiter dans le même temps</td><td>syndrome coronaire aigu, ischémie documentée</td></tr>
+<tr><td><b>Écho-Doppler vasculaire</b></td><td>flux et parois, thrombose veineuse, sténoses artérielles</td><td>séminaire 8</td></tr>
+</tbody></table>
+<h3>22.1 Les trois mots d'imagerie à ne pas confondre</h3>
+<ul><li><b>Densité</b> : c'est le scanner, en unités Hounsfield.</li><li><b>Intensité</b> ou <b>signal</b> : c'est l'IRM.</li><li><b>Échogénicité</b> : c'est l'échographie ; on parle de structures hypo-, iso- ou hyperéchogènes, et le <b>Doppler</b> code le sens du flux en couleur.</li></ul>
+<h3>22.2 Ce que l'imagerie ne dit pas</h3>
+<p>Une sténose anatomique n'équivaut pas à une ischémie : c'est pourquoi on mesure parfois la <b>réserve de flux</b> pendant la coronarographie. De même, une fraction d'éjection normale n'exclut pas une insuffisance cardiaque — celle à fraction préservée est diastolique, et c'est l'échographie qui la met en évidence.</p>
+<div class="bx rose"><div class="h">Lien avec le premier semestre</div><p>Vous avez déjà vu en imagerie les principes du scanner, de l'IRM et de la médecine nucléaire. Ce semestre les applique : mêmes séquences, mêmes traceurs, mais au cœur et aux vaisseaux.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 22 / 24</span></div></div><div class="pf" id="pf23"><div class="in"><h2>23. Les pièges et les confusions classiques</h2>
+<table><thead><tr><th>On confond</th><th>Alors que</th></tr></thead><tbody>
+<tr><td>B2 = ouverture des sigmoïdes</td><td>B2 = leur <b>fermeture</b> ; les bruits naissent toujours d'une fermeture</td></tr>
+<tr><td>Perfusion coronaire en systole</td><td>elle se fait en <b>diastole</b> : le muscle écrase ses vaisseaux en se contractant</td></tr>
+<tr><td>Précharge = pression artérielle</td><td>la précharge est l'<b>étirement en fin de diastole</b> ; la pression artérielle est la <b>postcharge</b></td></tr>
+<tr><td>Résistance proportionnelle au rayon</td><td>elle varie comme l'<b>inverse du rayon⁴</b></td></tr>
+<tr><td>Facteur V dépendant de la vitamine K</td><td>non : ce sont <b>II, VII, IX, X</b>, plus protéines C et S</td></tr>
+<tr><td>D-dimères élevés = embolie pulmonaire</td><td>ils servent à <b>exclure</b>, pas à affirmer</td></tr>
+<tr><td>Troponine élevée = infarctus</td><td>elle signe une <b>souffrance myocardique</b>, de causes multiples ; c'est la cinétique et le contexte qui tranchent</td></tr>
+<tr><td>Fraction d'éjection normale = cœur normal</td><td>l'insuffisance cardiaque <b>à fraction préservée</b> existe : le problème est le remplissage</td></tr>
+<tr><td>Sténose serrée = plaque dangereuse</td><td>c'est la <b>composition</b> de la plaque, chape fine et centre lipidique, qui fait le risque de rupture</td></tr>
+<tr><td>Œdème unilatéral = insuffisance cardiaque</td><td>l'œdème cardiaque est <b>bilatéral</b> et déclive ; unilatéral, on pense veineux ou lymphatique</td></tr>
+<tr><td>Toux sous IEC = allergie</td><td>c'est l'accumulation de <b>bradykinine</b> ; on passe alors à un ARA II</td></tr>
+<tr><td>Hyperkaliémie = aucun signe</td><td>elle donne des <b>ondes T amples et pointues</b> puis un élargissement du QRS : urgence</td></tr>
+</tbody></table>
+<div class="bx or"><div class="h">Comment réviser cette fiche</div><p>Relisez-la une fois avant le 12 janvier, puis <b>une page par jour</b> pendant le module, en regard du séminaire du jour. Faites les 30 QCM après la première lecture, puis à J+7 : ce sont eux qui révèlent les confusions ci-dessus.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 23 / 24</span></div></div><div class="pf" id="pf24"><div class="in"><h2>24. Mémo final : trente phrases à savoir avant le premier cours</h2>
+<h3>Anatomie et circulation</h3>
+<ul><li>Le cœur est dans le médiastin antérieur et moyen, entouré d'un péricarde peu extensible.</li>
+<li>B1 = fermeture mitrale et tricuspide ; B2 = fermeture aortique et pulmonaire.</li>
+<li>Les coronaires naissent de la racine de l'aorte et se perfusent en diastole.</li>
+<li>L'extraction myocardique d'oxygène est déjà maximale au repos : seul le débit s'adapte.</li>
+<li>Les deux ventricules éjectent le même débit, à des pressions très différentes.</li></ul>
+<h3>Physiologie</h3>
+<ul><li>Débit cardiaque = volume d'éjection × fréquence.</li>
+<li>PAM = débit × résistances ; PAM ≈ PAD + (PAS − PAD)/3.</li>
+<li>Résistance ∝ 1/rayon⁴ : l'artériole commande la pression.</li>
+<li>Laplace : tension = pression × rayon / 2 × épaisseur.</li>
+<li>Frank-Starling : l'étirement augmente la force, jusqu'à un optimum.</li>
+<li>Fraction d'éjection normale ≥ 50 %.</li>
+<li>Œdème : hydrostatique haute, oncotique basse, perméabilité accrue ou lymphatique bloqué.</li></ul>
+<h3>Électrophysiologie</h3>
+<ul><li>Potentiel de repos ≈ −90 mV ; phase 2 calcique, qui interdit la tétanisation.</li>
+<li>Le nœud sinusal bat grâce au courant <i>I<sub>f</sub></i> ; le vague le freine en permanence.</li>
+<li>Le nœud AV est le seul passage électrique, volontairement lent.</li>
+<li>25 mm/s : petit carreau 0,04 s ; fréquence = 300 / grands carreaux.</li>
+<li>PR 120-200 ms ; QRS &lt; 120 ms.</li>
+<li>Territoires : V1-V4 antérieur, DI-aVL-V5-V6 latéral, DII-DIII-aVF inférieur.</li>
+<li>Hyperkaliémie : T amples et pointues puis QRS large.</li></ul>
+<h3>Hémostase et lipides</h3>
+<ul><li>Hémostase primaire : von Willebrand, GPIb, puis fibrinogène sur GPIIb/IIIa.</li>
+<li>Coagulation : TP pour l'extrinsèque, TCA pour l'intrinsèque, thrombine au centre.</li>
+<li>Vitamine K : II, VII, IX, X, protéines C et S.</li>
+<li>D-dimères : pour exclure.</li>
+<li>LDL vers les tissus, HDL vers le foie ; statines sur l'HMG-CoA réductase.</li>
+<li>L'accident coronaire vient de la <b>rupture</b> d'une plaque, pas seulement de son volume.</li></ul>
+<h3>Pharmacologie et risque</h3>
+<ul><li>β1 : fréquence, force, conduction ; M2 : frein nodal.</li>
+<li>Angiotensine II : vasoconstriction et aldostérone ; IEC et ARA II la bloquent.</li>
+<li>Les quatre traitements qui prolongent la vie dans l'insuffisance cardiaque systolique.</li>
+<li>Facteurs de risque : âge, sexe, hérédité, tabac, hypertension, diabète, dyslipidémie.</li>
+<li>Le risque est multiplicatif : on le calcule globalement.</li></ul>
+<div class="bx syn"><div class="h">Et une seule idée pour tout relier</div><p>En cardiologie, chaque symptôme répond à une question simple : <b>quelle pression monte, en amont de quoi, et à quel moment du cycle</b>. Gardez cette phrase : elle sert pour l'insuffisance cardiaque, pour les valvulopathies, pour l'embolie pulmonaire et pour les œdèmes.</p></div></div><div class="ft"><span>Prérequis · Cardiologie · S2 DFGSM2 Lille</span><span>page 24 / 24</span></div></div></div><script src="view.js"></script></body></html>

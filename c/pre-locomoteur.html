@@ -1,0 +1,447 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prérequis · appareil locomoteur</title><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;color:#23242e;font:13px/1.5 "DejaVu Sans","Segoe UI",system-ui,sans-serif}
+.pf{width:794px;height:1123px;position:relative;background:#fff;overflow:hidden}.in{position:absolute;left:60px;right:60px;top:46px;height:1016px;overflow:hidden}
+.ft{position:absolute;left:60px;right:60px;bottom:24px;border-top:1px solid #dcdfe6;padding-top:5px;font-size:10px;color:#5b6170;display:flex;justify-content:space-between}
+h1{font:700 27px/1.2 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:8px 0 8px}h2{font:700 16.5px/1.3 "DejaVu Serif",Georgia,serif;color:#fff;background:#3d3a8c;padding:9px 14px;margin:16px 0 9px}
+h3{font:700 14px/1.3 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:12px 0 5px}h4{font:700 12px/1.3 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:9px 0 4px}p{margin:0 0 7px}.sub{color:#5b6170;font-size:12px}
+ul{margin:0 0 7px;padding-left:17px}li{margin:0 0 3px}table{width:100%;border-collapse:collapse;font-size:11.6px;line-height:1.42;margin:0 0 9px}th{background:#eceaf8;color:#3d3a8c;text-align:left;padding:5px 7px;border:1px solid #d6d2ee}td{padding:5px 7px;border:1px solid #dfe1e8;vertical-align:top}
+.bx{padding:9px 13px;margin:9px 0;border-left:4px solid;font-size:12.3px}.bx .h{font-weight:700;font-size:10.5px;text-transform:uppercase;margin-bottom:2px}.bx p:last-child,.bx ul:last-child{margin-bottom:0}
+.train{background:#3d3a8c;color:#fff;border-color:#2c2a6b}.train .h{color:#ffd166}.train a{color:#ffd166;font-weight:700;overflow-wrap:anywhere}.fil{background:#e5f4ec;border-color:#1d7a52}.fil .h{color:#1d7a52}.def{background:#eceaf8;border-color:#3d3a8c}.def .h{color:#3d3a8c}.rose{background:#fce6ee;border-color:#c04a7a}.rose .h{color:#b03a6c}.or{background:#f7edcf;border-color:#b8892b}.or .h{color:#8a6514}.jaune{background:#fffbe3;border-color:#e2c044}.jaune .h{color:#8a6d10}.syn{background:#f4f3fc;border-color:#8c86e0}.syn .h{color:#3d3a8c}
+.hcx{background:#fff3b0;border-radius:3px;padding:0 3px}.rk{color:#a8761a;font-weight:700;background:#f7edcf;border-radius:3px;padding:0 4px}svg{display:block;margin:6px auto;max-width:100%}.cap{font-size:10.8px;color:#5b6170;text-align:center;margin:-2px 0 9px}.im{display:block;margin:10px auto 6px;max-width:calc(100% - 20px);max-height:330px;padding:6px;background:transparent;border:5px double #b8892b;outline:1px solid #8a6514;outline-offset:3px;box-shadow:inset 0 0 0 1px #e2c06a}a{color:#3d3a8c}/* thèmes de l'application (fiches de synthèse seulement) */
+html[data-theme=dark] body{color:#e6e4f0}html[data-theme=dark] .pf{background:#1c1b26}
+html[data-theme=dark] h1{color:#c9c3f7}html[data-theme=dark] h3,html[data-theme=dark] h4{color:#b9b3f5}
+html[data-theme=dark] .sub,html[data-theme=dark] .ft,html[data-theme=dark] .cap{color:#a9a6c6}html[data-theme=dark] .ft{border-color:#34324a}
+html[data-theme=dark] th{background:#2a2750;color:#d8d5f5;border-color:#3a3760}html[data-theme=dark] td{border-color:#34324a}
+html[data-theme=dark] .fil{background:#16302a}html[data-theme=dark] .fil .h{color:#7fd8a8}
+html[data-theme=dark] .def{background:#2a2750}html[data-theme=dark] .def .h,html[data-theme=dark] .syn .h{color:#c9c3f7}
+html[data-theme=dark] .rose{background:#3a1d28}html[data-theme=dark] .rose .h{color:#f29ab4}
+html[data-theme=dark] .or{background:#2e2716}html[data-theme=dark] .or .h{color:#f0d48a}
+html[data-theme=dark] .jaune{background:#2e2a12}html[data-theme=dark] .jaune .h{color:#f3dfae}
+html[data-theme=dark] .syn{background:#24223a}
+html[data-theme=dark] .hcx{background:#5a4a10;color:#fff3b0}html[data-theme=dark] .rk{background:#3a2f14;color:#f0d48a}html[data-theme=dark] a{color:#c9c3f7}
+html[data-theme=royal] body{color:#f6ead2}html[data-theme=royal] .pf{background:#2f0c15}
+html[data-theme=royal] h1{color:#f0d48a}html[data-theme=royal] h2{background:#5a0f1e;border-bottom:2px solid #d9b24c}html[data-theme=royal] h3,html[data-theme=royal] h4{color:#e7c873}
+html[data-theme=royal] .sub,html[data-theme=royal] .ft,html[data-theme=royal] .cap{color:#d9c3a3}html[data-theme=royal] .ft{border-color:#6b2a33}
+html[data-theme=royal] th{background:#521722;color:#f0d48a;border-color:#6b2a33}html[data-theme=royal] td{border-color:#5a2530}
+html[data-theme=royal] .train{background:#5a0f1e;border-color:#d9b24c}html[data-theme=royal] .train .h,html[data-theme=royal] .train a{color:#f0d48a}
+html[data-theme=royal] .fil{background:#1f2e22}html[data-theme=royal] .fil .h{color:#9fd8b0}
+html[data-theme=royal] .def{background:#4a1420;border-color:#d9b24c}html[data-theme=royal] .def .h,html[data-theme=royal] .syn .h{color:#f0d48a}
+html[data-theme=royal] .rose{background:#4a1426}html[data-theme=royal] .rose .h{color:#f2a0bd}
+html[data-theme=royal] .or{background:#3d2a10}html[data-theme=royal] .or .h{color:#f0d48a}
+html[data-theme=royal] .jaune{background:#3a3010}html[data-theme=royal] .jaune .h{color:#f3dfae}
+html[data-theme=royal] .syn{background:#3d1019;border-color:#d9b24c}
+html[data-theme=royal] .hcx{background:#6b5410;color:#fff3b0}html[data-theme=royal] .rk{background:#3d2a10;color:#f0d48a}html[data-theme=royal] a{color:#f0d48a}
+html[data-theme=dark] svg,html[data-theme=royal] svg{background:#fff;border-radius:6px;padding:4px}
+html[data-theme=dark] .pf::before,html[data-theme=dark] .pf::after{background:#1c1b26}html[data-theme=royal] .pf::before,html[data-theme=royal] .pf::after{background:#2f0c15}
+.bx .h{font:700 12.5px/1.35 "DejaVu Serif",Georgia,serif;text-transform:none;margin-bottom:3px}.bx{border-radius:5px}h2{border-radius:5px}th.sec{background:#3d3a8c;color:#fff;font-family:"DejaVu Serif",Georgia,serif}.lien{background:#f4f3fc;border:1.5px dashed #8c86e0}.lien .h{color:#5b54b8}.ret{border:1.6px solid #3d3a8c}.ret .h{color:#3d3a8c}.jaune .h{color:#6f5708}.bx table{margin-top:4px}.phs{display:flex;justify-content:center;gap:12px;align-items:flex-start}.phc img{display:block;margin:4px auto;max-width:100%;height:auto}.phs .cap,.phc .cap{margin:2px 0 8px}.phc img.tdark,.phc img.troyal,.phc img.tvert{display:none}.plan{columns:2;font-size:12.3px;margin:0 0 8px;padding:0;list-style:none}html[data-theme=dark] .phc img.tl{display:none}html[data-theme=dark] .phc img.tdark{display:block}html[data-theme=dark] th.sec{background:#4a45a8;color:#fff}html[data-theme=dark] .lien{background:#24223a;border-color:#b3adf5}html[data-theme=dark] .lien .h,html[data-theme=dark] .ret .h{color:#b3adf5}html[data-theme=dark] .ret{border-color:#b3adf5}html[data-theme=dark] .jaune .h{color:#f3dfae}html[data-theme=royal] .phc img.tl{display:none}html[data-theme=royal] .phc img.troyal{display:block}html[data-theme=royal] th.sec{background:#5a0f1e;color:#fff}html[data-theme=royal] .lien{background:#3a101b;border-color:#e7c873}html[data-theme=royal] .lien .h,html[data-theme=royal] .ret .h{color:#e7c873}html[data-theme=royal] .ret{border-color:#e7c873}html[data-theme=royal] .jaune .h{color:#f3dfae}html[data-theme=vert] .phc img.tl{display:none}html[data-theme=vert] .phc img.tvert{display:block}html[data-theme=vert] th.sec{background:#124934;color:#fff}html[data-theme=vert] .lien{background:#113225;border-color:#e7c873}html[data-theme=vert] .lien .h,html[data-theme=vert] .ret .h{color:#e7c873}html[data-theme=vert] .ret{border-color:#e7c873}html[data-theme=vert] .jaune .h{color:#f3dfae}</style><link rel="stylesheet" href="view.css"></head><body><div id="page-container"><div class="pf" id="pf1"><div class="in"><h2>Le module d'appareil locomoteur en un coup d'œil</h2>
+<p>Six séminaires du <b>24 février au 31 mars 2027</b>, sous la responsabilité du <b>Pr C. Chantelot</b> et du <b>Pr J. Paccou</b>. Le module est entièrement construit autour de la <b>sémiologie</b> : savoir interroger, examiner, demander la bonne imagerie et reconnaître les grands tableaux. Cette fiche donne les prérequis : l'os, le cartilage, l'articulation, le nerf, et le vocabulaire de l'examen.</p>
+<table><thead><tr><th>Séminaire</th><th>Contenu</th></tr></thead><tbody>
+<tr><td><b>1</b> — 24 et 26 février</td><td>sémiologie articulaire (épanchements, douleurs nociplastiques, sacro-iliaques) ; sémiologie radiologique articulaire ; pathologies rhumatologiques inflammatoires ; <b>histologie osseuse</b> ; <b>remodelage osseux</b> et maladies osseuses</td></tr>
+<tr><td><b>2</b> — 9 mars</td><td>sémiologie du <b>genou</b>, de la <b>cheville et du pied</b> ; traitements pharmacologiques de la douleur ; paralysie du <b>membre inférieur</b></td></tr>
+<tr><td><b>3</b> — 10 mars</td><td>sémiologie de l'<b>épaule</b>, de la <b>main et du coude</b> ; paralysie du <b>membre supérieur</b></td></tr>
+<tr><td><b>4</b> — 16 mars</td><td>urgence du <b>polytraumatisé</b> ; sémiologie ostéoarticulaire de l'<b>enfant</b> ; dossiers ; sémiologie radiologique de l'enfant</td></tr>
+<tr><td><b>5</b> — 17 mars</td><td>sémiologie radiologique du <b>rachis</b> ; histologie de la <b>consolidation osseuse</b> ; <b>explorations électrophysiologiques</b></td></tr>
+<tr><td><b>6</b> — 30 et 31 mars</td><td>sémiologie radiologique des <b>fractures</b> ; <b>panaris, phlegmon</b> et infections ; germes et traitement des <b>infections osseuses</b> ; affections mécaniques et inflammatoires ; <b>fracture d'os long</b></td></tr>
+</tbody></table>
+<div class="bx fil"><div class="h">Les trois questions de tout le module</div><p>1. La douleur est-elle <b>mécanique</b> ou <b>inflammatoire</b> ? 2. L'atteinte est-elle <b>articulaire</b>, <b>péri-articulaire</b> ou <b>osseuse</b> ? 3. S'agit-il d'une <b>urgence</b> — arthrite septique, fracture ouverte, syndrome des loges, compression nerveuse, luxation, polytraumatisme ? Toute observation d'appareil locomoteur se construit sur ces trois questions.</p></div>
+<h3>Pourquoi cette fiche</h3>
+<p>Le module suppose acquises l'anatomie du premier semestre et les bases d'histologie. Il suppose aussi un vocabulaire — valgus, varus, flessum, recurvatum, tuméfaction, laxité, instabilité, craquement — qu'il faut posséder avant la première séance. Cette fiche rassemble ce socle, puis parcourt région par région la sémiologie que le module détaillera.</p></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 1 / 21</span></div></div><div class="pf" id="pf2"><div class="in"><h2>1. L'os : composition et cellules</h2>
+<h3>1.1 Composition</h3>
+<table><thead><tr><th>Fraction</th><th>Part</th><th>Composants</th><th>Rôle</th></tr></thead><tbody>
+<tr><td><b>Minérale</b></td><td>≈ 65 %</td><td><b>hydroxyapatite</b> de calcium : Ca₁₀(PO₄)₆(OH)₂</td><td>rigidité, résistance à la compression ; <b>réservoir de calcium et de phosphate</b></td></tr>
+<tr><td><b>Organique</b> (ostéoïde)</td><td>≈ 25 %</td><td><b>collagène de type I</b> (90 %), protéines non collagéniques : ostéocalcine, ostéopontine, ostéonectine, protéoglycanes</td><td>élasticité, résistance à la traction</td></tr>
+<tr><td><b>Eau</b></td><td>≈ 10 %</td><td>—</td><td>—</td></tr>
+</tbody></table>
+<p>L'os est donc un <b>matériau composite</b> : le minéral apporte la rigidité, le collagène l'élasticité. Une anomalie du collagène donne une fragilité (ostéogenèse imparfaite), une anomalie de la minéralisation donne une déformabilité (ostéomalacie, rachitisme).</p>
+<h3>1.2 Les quatre cellules</h3>
+<table><thead><tr><th>Cellule</th><th>Origine</th><th>Rôle</th></tr></thead><tbody>
+<tr><td><b>Ostéoblaste</b></td><td><b>mésenchymateuse</b></td><td>synthétise la matrice ostéoïde puis la minéralise ; exprime la <b>phosphatase alcaline</b>, l'<b>ostéocalcine</b> et le <b>RANKL</b></td></tr>
+<tr><td><b>Ostéocyte</b></td><td>ostéoblaste emmuré dans sa matrice</td><td>cellule la plus nombreuse ; réseau de prolongements dans les canalicules : <b>mécanorécepteur</b> de l'os, il pilote le remodelage ; sécrète la <b>sclérostine</b>, inhibitrice de la formation</td></tr>
+<tr><td><b>Ostéoclaste</b></td><td><b>hématopoïétique</b>, lignée monocytaire ; cellule <b>géante plurinucléée</b></td><td><b>résorbe</b> l'os : bordure en brosse, lacune de Howship, acidification par la pompe à protons (dissout le minéral) et <b>cathepsine K</b> (digère le collagène)</td></tr>
+<tr><td><b>Cellule bordante</b></td><td>ostéoblaste au repos</td><td>tapisse les surfaces quiescentes</td></tr>
+</tbody></table>
+<div class="bx def"><div class="h">À retenir absolument</div><p>L'ostéoblaste est d'origine <b>mésenchymateuse</b>, l'ostéoclaste d'origine <b>hématopoïétique</b> : ils n'ont pas la même famille. L'ostéoclaste est un cousin du macrophage, ce qui explique qu'il réponde aux mêmes cytokines et que l'inflammation chronique détruise l'os.</p></div>
+<h3>1.3 Le périoste et l'endoste</h3>
+<p>Le <b>périoste</b> recouvre l'os sauf aux surfaces articulaires : il est richement innervé (d'où la douleur de la fracture et de l'hématome sous-périosté) et vascularisé, et sa couche profonde contient des cellules ostéogéniques essentielles à la <b>consolidation</b> et à la croissance en épaisseur. L'<b>endoste</b> tapisse les surfaces internes.</p></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 2 / 21</span></div></div><div class="pf" id="pf3"><div class="in"><h2>2. Histologie et architecture osseuse</h2>
+<h3>2.1 Les deux types d'os</h3>
+<table><thead><tr><th></th><th>Os <b>cortical</b> (compact)</th><th>Os <b>trabéculaire</b> (spongieux)</th></tr></thead><tbody>
+<tr><td><b>Part de la masse osseuse</b></td><td>80 %</td><td>20 %</td></tr>
+<tr><td><b>Surface d'échange</b></td><td>faible</td><td><b>très grande</b></td></tr>
+<tr><td><b>Localisation</b></td><td>diaphyses des os longs, corticale périphérique</td><td>épiphyses et métaphyses, <b>corps vertébraux</b>, bassin, calcanéus</td></tr>
+<tr><td><b>Unité</b></td><td>l'<b>ostéon</b> (système de Havers) : lamelles concentriques autour d'un canal de Havers contenant vaisseaux et nerfs ; canaux de Volkmann transversaux</td><td>réseau de <b>travées</b> orientées selon les lignes de contrainte</td></tr>
+<tr><td><b>Remodelage</b></td><td>lent</td><td><b>rapide</b> — c'est lui qui souffre en premier dans l'ostéoporose, d'où les fractures vertébrales</td></tr>
+</tbody></table>
+<h3>2.2 Os primaire et os lamellaire</h3>
+<p>L'<b>os tissé</b> (ou primaire, réticulaire) a des fibres de collagène désordonnées : il est produit vite, mais il est mécaniquement médiocre. On le trouve chez le fœtus, dans le <b>cal de fracture</b>, dans la maladie de Paget et autour des tumeurs. Il est ensuite remplacé par l'<b>os lamellaire</b> (secondaire), organisé en lamelles parallèles ou concentriques, solide.</p>
+<h3>2.3 Les deux ossifications</h3>
+<ul><li><b>Ossification endochondrale</b> : un modèle cartilagineux est remplacé par de l'os. C'est celle des os longs et de la croissance en <b>longueur</b>, au niveau du <b>cartilage de conjugaison</b> (physe). Elle se retrouve dans le cal de fracture.</li>
+<li><b>Ossification membranaire</b> (ou de membrane) : l'os se forme directement à partir du mésenchyme, sans modèle cartilagineux. C'est celle des os plats du crâne, de la clavicule, et de la croissance en <b>épaisseur</b> à partir du périoste.</li></ul>
+<h3>2.4 Anatomie d'un os long</h3>
+<p><b>Diaphyse</b> (corticale épaisse, canal médullaire), <b>métaphyse</b> (zone de transition, très vascularisée — d'où la localisation des ostéomyélites de l'enfant), <b>épiphyse</b> (spongieuse, recouverte de cartilage articulaire), et chez l'enfant la <b>physe</b> ou cartilage de croissance, entre métaphyse et épiphyse.</p>
+<div class="bx or"><div class="h">Pourquoi l'enfant n'est pas un adulte en miniature</div><p>La présence du <b>cartilage de croissance</b> explique trois particularités de la traumatologie pédiatrique : des fractures propres à l'enfant (décollements épiphysaires, fractures en bois vert, en motte de beurre), un remodelage spontané considérable qui tolère certaines déformations, et le risque d'<b>épiphysiodèse</b> — arrêt de croissance et inégalité de longueur — si la physe est lésée.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 3 / 21</span></div></div><div class="pf" id="pf4"><div class="in"><h2>3. Le remodelage osseux et sa régulation</h2>
+<h3>3.1 Le cycle</h3>
+<p>Le squelette est renouvelé en permanence par des <b>unités multicellulaires de base</b> : environ 10 % du squelette chaque année. Le cycle comporte cinq phases.</p>
+<ol><li><b>Activation</b> : recrutement des précurseurs d'ostéoclastes sur une surface marquée par les ostéocytes.</li>
+<li><b>Résorption</b> : les ostéoclastes creusent une lacune de Howship. Durée : 2 à 3 semaines.</li>
+<li><b>Inversion</b> : départ des ostéoclastes, arrivée des ostéoblastes.</li>
+<li><b>Formation</b> : dépôt de matrice ostéoïde. Durée : 3 à 4 mois — <b>bien plus longue que la résorption</b>.</li>
+<li><b>Minéralisation</b> puis quiescence.</li></ol>
+<div class="bx def"><div class="h">La conséquence capitale de cette asymétrie</div><p>Résorber prend trois semaines, reconstruire prend quatre mois. Toute <b>accélération du remodelage</b> (ménopause, hyperthyroïdie, hyperparathyroïdie, inflammation chronique, immobilisation) se solde donc par une <b>perte osseuse nette</b>, puisque le temps de reconstruction ne suit pas. C'est le mécanisme central de l'ostéoporose post-ménopausique.</p></div>
+<h3>3.2 Le trépied RANK / RANKL / ostéoprotégérine (+++)</h3>
+<ul><li><b>RANKL</b>, exprimé par l'<b>ostéoblaste</b> et l'ostéocyte, se lie à <b>RANK</b> sur le précurseur d'ostéoclaste : il déclenche sa différenciation et son activation. C'est le signal <b>pro-résorption</b>.</li>
+<li>L'<b>ostéoprotégérine (OPG)</b>, également produite par l'ostéoblaste, est un <b>récepteur leurre</b> du RANKL : elle le capte et bloque la résorption.</li>
+<li>C'est donc le <b>rapport RANKL / OPG</b> qui détermine l'activité ostéoclastique. Les œstrogènes augmentent l'OPG et diminuent le RANKL : leur chute à la ménopause fait basculer la balance vers la résorption.</li></ul>
+<p>Application : le <b>dénosumab</b> est un anticorps monoclonal anti-RANKL ; il mime l'ostéoprotégérine.</p>
+<h3>3.3 Les régulateurs systémiques</h3>
+<table><thead><tr><th>Hormone</th><th>Os</th><th>Rein</th><th>Intestin</th><th>Calcémie</th></tr></thead><tbody>
+<tr><td><b>PTH</b> (parathormone)</td><td>↑ résorption (de façon continue) ; effet <b>anabolique</b> si administrée de façon intermittente</td><td>↑ réabsorption du calcium, <b>↓ réabsorption du phosphate</b>, ↑ 1α-hydroxylase</td><td>indirect, via la vitamine D</td><td><b>↑</b></td></tr>
+<tr><td><b>Calcitriol</b> (1,25-OH₂-vitamine D)</td><td>↑ résorption à forte dose ; indispensable à la <b>minéralisation</b></td><td>↑ réabsorption</td><td><b>↑↑ absorption du calcium et du phosphate</b></td><td><b>↑</b></td></tr>
+<tr><td><b>Calcitonine</b></td><td>↓ résorption (effet faible chez l'homme)</td><td>—</td><td>—</td><td>↓</td></tr>
+<tr><td><b>Œstrogènes</b></td><td>↓ résorption (↑ OPG, ↓ RANKL), ↑ apoptose des ostéoclastes</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td><b>Glucocorticoïdes</b></td><td>↓ formation (apoptose des ostéoblastes), ↑ résorption</td><td>↑ fuite calcique</td><td>↓ absorption</td><td>—</td></tr>
+</tbody></table>
+<p>La <b>sclérostine</b>, sécrétée par l'ostéocyte, inhibe la voie Wnt et donc la formation ; la mise en charge mécanique la diminue — c'est pourquoi l'exercice construit l'os et l'alitement le détruit (loi de Wolff : l'os s'adapte aux contraintes qu'il subit).</p></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 4 / 21</span></div></div><div class="pf" id="pf5"><div class="in"><h2>4. Métabolisme phosphocalcique et marqueurs</h2>
+<h3>4.1 Les valeurs de référence</h3>
+<table><thead><tr><th>Paramètre</th><th>Valeur</th><th>Remarque</th></tr></thead><tbody>
+<tr><td><b>Calcémie totale</b></td><td>2,20 à 2,60 mmol/L</td><td>à <b>corriger selon l'albuminémie</b> : 40 % du calcium est lié à l'albumine. Calcémie corrigée = calcémie + 0,02 × (40 − albuminémie en g/L)</td></tr>
+<tr><td><b>Calcium ionisé</b></td><td>1,15 à 1,35 mmol/L</td><td>la fraction active ; indépendante de l'albumine</td></tr>
+<tr><td><b>Phosphatémie</b></td><td>0,8 à 1,45 mmol/L</td><td>abaissée par la PTH</td></tr>
+<tr><td><b>25-OH-vitamine D</b></td><td>&gt; 30 ng/mL souhaitable</td><td>c'est elle que l'on dose : reflet des réserves</td></tr>
+<tr><td><b>PTH</b></td><td>selon la technique</td><td>toujours interpréter <b>avec la calcémie</b></td></tr>
+</tbody></table>
+<h3>4.2 Les marqueurs du remodelage</h3>
+<ul><li><b>Formation</b> : phosphatases alcalines osseuses, <b>ostéocalcine</b>, P1NP (propeptide N-terminal du procollagène de type I).</li>
+<li><b>Résorption</b> : <b>CTX</b> (télopeptide C-terminal du collagène I, « crosslaps »), NTX.</li></ul>
+<p>Ces marqueurs ne servent pas au diagnostic d'ostéoporose mais au suivi de l'efficacité et de l'observance d'un traitement.</p>
+<h3>4.3 Lire un bilan phosphocalcique</h3>
+<table><thead><tr><th>Situation</th><th>Calcémie</th><th>Phosphatémie</th><th>PTH</th><th>Autres</th></tr></thead><tbody>
+<tr><td><b>Hyperparathyroïdie primaire</b></td><td>↑</td><td>↓</td><td>↑ ou inadaptée (non freinée)</td><td>hypercalciurie, ostéite fibrokystique si évoluée</td></tr>
+<tr><td><b>Carence en vitamine D</b> / ostéomalacie</td><td>normale ou ↓</td><td>↓</td><td>↑ (hyperparathyroïdie <b>secondaire</b>)</td><td>phosphatases alcalines ↑, 25-OH-D effondrée</td></tr>
+<tr><td><b>Hypercalcémie maligne</b></td><td>↑↑</td><td>variable</td><td><b>freinée</b></td><td>métastases, myélome, ou PTHrp</td></tr>
+<tr><td><b>Ostéoporose</b></td><td colspan="4"><b>bilan phosphocalcique normal</b> — c'est un critère diagnostique majeur</td></tr>
+<tr><td><b>Maladie de Paget</b></td><td>normale</td><td>normale</td><td>normale</td><td><b>phosphatases alcalines très élevées</b> et isolées</td></tr>
+</tbody></table>
+<div class="bx jaune"><div class="h">Le réflexe</div><p>Devant une anomalie osseuse, toujours demander ensemble : <b>calcémie, albuminémie, phosphatémie, créatinine, 25-OH-vitamine D, PTH, phosphatases alcalines</b>, et l'électrophorèse des protéines sériques si l'on craint un myélome. Un bilan normal avec une déminéralisation diffuse oriente vers l'ostéoporose ; un bilan anormal impose d'en chercher la cause.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 5 / 21</span></div></div><div class="pf" id="pf6"><div class="in"><h2>5. Les grandes maladies osseuses</h2>
+<h3>5.1 L'ostéoporose</h3>
+<div class="bx def"><div class="h">Définition</div><p>Maladie diffuse du squelette caractérisée par une <b>diminution de la masse osseuse</b> et une <b>altération de la microarchitecture</b>, responsables d'une fragilité osseuse et d'un risque accru de fracture. La minéralisation, elle, est <b>normale</b> — c'est ce qui la distingue de l'ostéomalacie : il y a <b>moins d'os, mais de l'os normal</b>.</p></div>
+<ul><li><b>Diagnostic densitométrique</b> (ostéodensitométrie par absorptiométrie biphotonique, DXA, au rachis lombaire et à la hanche), exprimé en <b>T-score</b>, nombre d'écarts-types par rapport à l'adulte jeune : <b>normal ≥ −1</b> ; <b>ostéopénie</b> entre −1 et −2,5 ; <b>ostéoporose ≤ −2,5</b> ; <b>ostéoporose sévère</b> si s'y ajoute une fracture. Le <b>Z-score</b> compare à la population de même âge et s'utilise chez le sujet jeune.</li>
+<li><b>Fractures caractéristiques</b> : <b>vertébrales</b> (os trabéculaire, souvent indolores et méconnues, responsables d'une perte de taille et d'une cyphose), <b>extrémité supérieure du fémur</b> (grave : mortalité à un an de 20 à 25 %), <b>poignet</b> (fracture de Pouteau-Colles, souvent la première).</li>
+<li><b>Fracture de fragilité</b> : survenue pour un traumatisme de faible énergie, c'est-à-dire une chute de sa hauteur ou moins. Sont exclus le crâne, le rachis cervical, les mains et les pieds.</li>
+<li><b>Facteurs de risque</b> : âge, <b>ménopause</b>, antécédent personnel ou familial de fracture, corticothérapie prolongée, tabac, alcool, faible IMC, immobilisation, carence en vitamine D, hyperthyroïdie, hypogonadisme.</li>
+<li><b>Traitements</b> : bisphosphonates (inhibiteurs des ostéoclastes), <b>dénosumab</b> (anti-RANKL), tériparatide (analogue de la PTH, anabolique), romosozumab (anti-sclérostine) ; avec calcium et vitamine D, activité physique, prévention des chutes.</li></ul>
+<h3>5.2 L'ostéomalacie</h3>
+<p><b>Défaut de minéralisation</b> de la matrice ostéoïde, par carence en vitamine D (ou hypophosphatémie). L'os est <b>mou</b> : douleurs osseuses diffuses, fatigabilité, myopathie proximale avec démarche dandinante, <b>fissures de Looser-Milkman</b> (stries radiotransparentes perpendiculaires à la corticale). Biologie : calcémie et phosphatémie basses, phosphatases alcalines élevées, PTH élevée, 25-OH-D effondrée. Chez l'enfant, la même carence donne le <b>rachitisme</b>, avec déformations des membres et élargissement des métaphyses.</p>
+<h3>5.3 La maladie de Paget</h3>
+<p>Maladie <b>focale</b> du remodelage : hyperactivité ostéoclastique anarchique suivie d'une formation désordonnée d'os tissé. L'os est <b>plus gros mais moins solide</b> : hypertrophie, déformation (tibia en lame de sabre, augmentation du périmètre crânien), douleurs, chaleur locale, complications (fractures, surdité, compressions, arthrose de voisinage, rare dégénérescence sarcomateuse). Biologie : <b>phosphatases alcalines très élevées, isolées</b>, bilan phosphocalcique normal. Radiographie et <b>scintigraphie osseuse</b> (qui localise toutes les atteintes).</p>
+<h3>5.4 Autres</h3>
+<p><b>Ostéogenèse imparfaite</b> (anomalie du collagène I : fractures itératives, sclérotiques bleues, surdité). <b>Ostéopétrose</b> (défaut de résorption : os dense mais cassant). <b>Métastases osseuses</b> : ostéolytiques (sein, poumon, rein, thyroïde, myélome) ou ostéocondensantes (<b>prostate</b>) ; rachis, bassin, fémur ; révélées par des douleurs, une fracture pathologique ou une hypercalcémie.</p></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 6 / 21</span></div></div><div class="pf" id="pf7"><div class="in"><h2>6. La consolidation d'une fracture</h2>
+<h3>6.1 La consolidation indirecte, dite secondaire</h3>
+<p>C'est le mode habituel, lorsqu'il existe une mobilité relative du foyer (traitement orthopédique, enclouage). Elle passe par un <b>cal</b> et comporte quatre phases.</p>
+<table><thead><tr><th>Phase</th><th>Délai</th><th>Contenu</th></tr></thead><tbody>
+<tr><td><b>1. Hématome et inflammation</b></td><td>0 à 7 jours</td><td>rupture vasculaire, hématome périfracturaire, afflux de polynucléaires puis de macrophages, libération de cytokines et de facteurs de croissance (BMP, VEGF, TGF-β) ; recrutement des cellules souches mésenchymateuses du périoste et de la moelle</td></tr>
+<tr><td><b>2. Cal mou</b> (fibrocartilagineux)</td><td>2 à 3 semaines</td><td>tissu de granulation puis cartilage ; le foyer devient moins mobile et moins douloureux</td></tr>
+<tr><td><b>3. Cal dur</b></td><td>4 à 12 semaines</td><td><b>ossification endochondrale</b> : le cartilage est remplacé par de l'<b>os tissé</b> ; consolidation radiologique</td></tr>
+<tr><td><b>4. Remodelage</b></td><td>mois à années</td><td>l'os tissé devient <b>os lamellaire</b>, les contraintes réorientent les travées, le canal médullaire se recreuse</td></tr>
+</tbody></table>
+<h3>6.2 La consolidation directe, dite primaire</h3>
+<p>Lorsque la réduction est anatomique et la fixation <b>rigide en compression</b> (plaque vissée), il n'y a pas de cal visible : les ostéons traversent directement le trait, par des cônes de résorption suivis d'apposition. Elle est plus lente et <b>fragile si la fixation échoue</b>.</p>
+<h3>6.3 Les conditions de la consolidation, et ses échecs</h3>
+<ul><li>Il faut : une <b>vascularisation</b> conservée, un <b>contact</b> entre les fragments, une <b>stabilité</b> suffisante, et l'absence d'infection.</li>
+<li><b>Retard de consolidation</b> : la consolidation n'est pas acquise dans le délai attendu, mais l'évolution reste possible.</li>
+<li><b>Pseudarthrose</b> : absence définitive de consolidation, avec persistance d'une mobilité anormale au-delà de six mois. On distingue la pseudarthrose <b>hypertrophique</b> (« en patte d'éléphant » : vascularisation bonne, stabilité insuffisante → il faut stabiliser) et <b>atrophique</b> (vascularisation insuffisante → il faut greffer).</li>
+<li><b>Cal vicieux</b> : consolidation obtenue, mais en mauvaise position (angulation, rotation, raccourcissement).</li>
+<li>Facteurs défavorables : <b>tabac</b> ++, diabète, corticoïdes, anti-inflammatoires non stéroïdiens, dénutrition, âge, infection, perte de substance osseuse, mobilité excessive.</li></ul>
+<div class="bx rose"><div class="h">Les sièges à risque</div><p>Certains os consolident mal parce qu'ils sont mal vascularisés ou baignés de liquide synovial : le <b>scaphoïde carpien</b>, le <b>col du fémur</b>, le <b>talus</b>, le quart inférieur du tibia. Ce sont aussi les sites classiques d'<b>ostéonécrose</b> post-traumatique, la vascularisation y étant à contre-courant.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 7 / 21</span></div></div><div class="pf" id="pf8"><div class="in"><h2>7. L'articulation : cartilage, synoviale, liquide</h2>
+<h3>7.1 Les types d'articulations</h3>
+<p><b>Synoviales</b> ou diarthroses (mobiles : genou, hanche, épaule) ; <b>cartilagineuses</b> ou amphiarthroses (semi-mobiles : disques intervertébraux, symphyse pubienne) ; <b>fibreuses</b> ou synarthroses (immobiles : sutures crâniennes, syndesmose tibio-fibulaire).</p>
+<h3>7.2 Le cartilage hyalin articulaire</h3>
+<ul><li><b>Avasculaire, non innervé, dépourvu de lymphatiques</b> : il se nourrit par imbibition à partir du liquide synovial, grâce aux cycles de charge et de décharge. Conséquences : il <b>ne fait pas mal par lui-même</b> (la douleur de l'arthrose vient de l'os sous-chondral, de la synoviale et des structures péri-articulaires) et sa <b>capacité de réparation est quasi nulle</b>.</li>
+<li>Une seule cellule : le <b>chondrocyte</b>, dans sa logette (chondroplaste).</li>
+<li>Matrice : <b>collagène de type II</b> (résistance à la traction) et <b>protéoglycanes</b> (agrécane, riche en glycosaminoglycanes très hydrophiles) qui retiennent l'eau et donnent la résistance à la compression. Teneur en eau : 70 à 80 %.</li></ul>
+<h3>7.3 La membrane synoviale et le liquide synovial</h3>
+<p>La <b>synoviale</b> tapisse l'intérieur de la capsule, sauf les surfaces cartilagineuses. Elle comporte des synoviocytes de type A (macrophagiques) et de type B (fibroblastiques, qui sécrètent l'<b>acide hyaluronique</b>). Le <b>liquide synovial</b> normal est un ultrafiltrat du plasma enrichi en acide hyaluronique : <b>jaune pâle, clair, visqueux</b>, en très faible quantité (moins de 4 mL au genou), avec <b>moins de 200 éléments/mm³</b>. Il lubrifie et nourrit le cartilage.</p>
+<h3>7.4 L'analyse du liquide articulaire : le tableau décisif (+++)</h3>
+<table><thead><tr><th></th><th><b>Mécanique</b></th><th><b>Inflammatoire</b></th><th><b>Septique</b></th><th><b>Hémarthrose</b></th></tr></thead><tbody>
+<tr><td><b>Aspect</b></td><td>clair, visqueux, citrin</td><td>trouble, peu visqueux</td><td><b>purulent</b></td><td>sanglant</td></tr>
+<tr><td><b>Éléments / mm³</b></td><td><b>&lt; 2 000</b></td><td><b>&gt; 2 000</b> (souvent 5 000 à 50 000)</td><td><b>&gt; 50 000</b></td><td>hématies ++</td></tr>
+<tr><td><b>Formule</b></td><td>mononucléée</td><td>polynucléaires &gt; 50 %</td><td><b>polynucléaires &gt; 90 %, altérés</b></td><td>—</td></tr>
+<tr><td><b>Cristaux</b></td><td>absents</td><td>présents si goutte ou chondrocalcinose</td><td>absents — mais une arthrite microcristalline n'exclut pas un sepsis</td><td>—</td></tr>
+<tr><td><b>Bactériologie</b></td><td>stérile</td><td>stérile</td><td><b>positive</b></td><td>stérile</td></tr>
+<tr><td><b>Causes</b></td><td>arthrose, lésion méniscale</td><td>polyarthrite rhumatoïde, spondyloarthrite, goutte, chondrocalcinose</td><td>arthrite septique</td><td>traumatisme, hémophilie, anticoagulants, synovite villonodulaire</td></tr>
+</tbody></table>
+<div class="bx rose"><div class="h">La règle d'or</div><p>Devant toute <b>monoarthrite aiguë fébrile</b>, la <b>ponction articulaire est urgente, avant toute antibiothérapie</b>. L'arthrite septique détruit le cartilage en quelques jours : c'est une urgence diagnostique et thérapeutique. Et un liquide riche en cristaux n'écarte jamais une infection associée.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 8 / 21</span></div></div><div class="pf" id="pf9"><div class="in"><h2>8. Muscle, tendon, ligament, nerf</h2>
+<h3>8.1 Le muscle strié squelettique</h3>
+<p>Fibre musculaire = syncytium plurinucléé, contenant des myofibrilles faites de <b>sarcomères</b> (de strie Z à strie Z : bande I d'actine, bande A de myosine). Contraction par <b>glissement des filaments</b>, déclenchée par le calcium libéré du réticulum sarcoplasmique après couplage excitation-contraction. Les <b>cellules satellites</b> assurent la régénération.</p>
+<p>Deux types de fibres : <b>type I</b> (lentes, oxydatives, rouges, résistantes à la fatigue, posture) et <b>type II</b> (rapides, glycolytiques, blanches, puissantes et fatigables). La jonction neuromusculaire utilise l'<b>acétylcholine</b> sur des récepteurs nicotiniques — cible du curare et siège de la myasthénie.</p>
+<h3>8.2 Tendons et ligaments</h3>
+<p>Tissu conjonctif dense régulier, fait de <b>collagène de type I</b> en faisceaux parallèles, peu vascularisé — d'où une cicatrisation lente. Le <b>tendon</b> relie le muscle à l'os (enthèse), le <b>ligament</b> relie deux os. Vocabulaire des lésions :</p>
+<table><thead><tr><th>Terme</th><th>Définition</th></tr></thead><tbody>
+<tr><td><b>Tendinopathie</b></td><td>souffrance du tendon par surmenage ; douleur à la palpation, à l'étirement et à la contraction contrariée — c'est le <b>triade</b> de l'examen</td></tr>
+<tr><td><b>Entorse</b></td><td>lésion ligamentaire sans perte de contact articulaire permanente ; bénigne (distension) ou grave (rupture)</td></tr>
+<tr><td><b>Luxation</b></td><td>perte de contact <b>permanente et complète</b> des surfaces articulaires ; <b>subluxation</b> si elle est partielle</td></tr>
+<tr><td><b>Enthésite</b></td><td>inflammation de l'insertion tendineuse sur l'os : signe caractéristique des <b>spondyloarthrites</b></td></tr>
+<tr><td><b>Bursite</b></td><td>inflammation d'une bourse séreuse (hygroma du coude, du genou)</td></tr>
+</tbody></table>
+<h3>8.3 Le nerf périphérique</h3>
+<p>Axones myélinisés ou non, groupés en fascicules par le <b>périnèvre</b>, l'ensemble entouré de l'<b>épinèvre</b>. La <b>myéline</b> des cellules de Schwann permet la conduction <b>saltatoire</b>, rapide.</p>
+<table><thead><tr><th>Classification de Seddon</th><th>Lésion</th><th>Récupération</th></tr></thead><tbody>
+<tr><td><b>Neurapraxie</b></td><td>bloc de conduction, démyélinisation locale, axone intact</td><td>complète en quelques semaines</td></tr>
+<tr><td><b>Axonotmésis</b></td><td>axone rompu, gaines conservées ; <b>dégénérescence wallérienne</b> en aval</td><td>repousse d'environ <b>1 mm par jour</b></td></tr>
+<tr><td><b>Neurotmésis</b></td><td>section complète, gaines comprises</td><td>nulle sans réparation chirurgicale</td></tr>
+</tbody></table>
+<h3>8.4 L'exploration électrophysiologique</h3>
+<ul><li><b>Électroneurographie</b> : vitesses de conduction motrice et sensitive, latences, amplitudes. Une <b>vitesse effondrée</b> signe une atteinte <b>myélinique</b> ; une <b>amplitude effondrée</b> à vitesse conservée signe une atteinte <b>axonale</b>.</li>
+<li><b>Électromyographie de détection</b> à l'aiguille : au repos, des <b>fibrillations</b> et des potentiels lents de dénervation apparaissent après 2 à 3 semaines ; à l'effort, le tracé est appauvri et accéléré dans l'atteinte neurogène, riche et de faible amplitude dans l'atteinte myogène.</li>
+<li>Elle répond à trois questions : l'atteinte est-elle <b>neurogène ou myogène</b> ? <b>Axonale ou démyélinisante</b> ? Quelle est sa <b>topographie</b> (tronc, plexus, racine) et son ancienneté ?</li>
+<li><b>Délai</b> : l'examen n'est contributif qu'après <b>trois semaines</b>, le temps que la dénervation s'installe.</li></ul></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 9 / 21</span></div></div><div class="pf" id="pf10"><div class="in"><h2>9. La sémiologie articulaire générale</h2>
+<h3>9.1 Les deux types de douleur, à distinguer d'emblée (+++)</h3>
+<table><thead><tr><th></th><th>Douleur <b>mécanique</b></th><th>Douleur <b>inflammatoire</b></th></tr></thead><tbody>
+<tr><td><b>Horaire</b></td><td>le jour, à l'effort</td><td>la <b>deuxième partie de la nuit</b>, réveille le patient</td></tr>
+<tr><td><b>Effet de l'activité</b></td><td><b>aggravée</b> par l'effort</td><td><b>améliorée</b> par l'activité</td></tr>
+<tr><td><b>Effet du repos</b></td><td><b>calmée</b></td><td>non calmée</td></tr>
+<tr><td><b>Dérouillage matinal</b></td><td>bref, &lt; 15 minutes</td><td><b>prolongé, &gt; 30 minutes</b></td></tr>
+<tr><td><b>Signes généraux</b></td><td>absents</td><td>possibles : fièvre, amaigrissement, asthénie</td></tr>
+<tr><td><b>Causes</b></td><td>arthrose, lésions méniscales, tendinopathies</td><td>arthrites : rhumatismes inflammatoires, infections, cristaux</td></tr>
+</tbody></table>
+<p>Une troisième catégorie existe : la <b>douleur nociplastique</b>, sans lésion tissulaire ni atteinte nerveuse identifiables, liée à une modification du traitement central de la douleur (fibromyalgie). Elle est diffuse, ancienne, associée à une fatigue, à des troubles du sommeil et à une hyperalgésie diffuse. Elle ne relève ni des anti-inflammatoires ni de la chirurgie.</p>
+<h3>9.2 Le vocabulaire de l'examen</h3>
+<table><thead><tr><th>Terme</th><th>Définition</th></tr></thead><tbody>
+<tr><td><b>Arthralgie / arthrite</b></td><td>douleur articulaire seule / douleur <b>avec</b> signes inflammatoires locaux (gonflement, chaleur, épanchement)</td></tr>
+<tr><td><b>Mono-, oligo-, polyarthrite</b></td><td>1 articulation / 2 à 3 / 4 et plus</td></tr>
+<tr><td><b>Valgus / varus</b></td><td>déviation du segment distal <b>en dehors</b> / <b>en dedans</b> de l'axe (genu valgum = genoux en X ; genu varum = jambes arquées)</td></tr>
+<tr><td><b>Flessum / recurvatum</b></td><td>déficit d'extension / hyperextension</td></tr>
+<tr><td><b>Laxité / instabilité</b></td><td>mobilité anormale constatée à l'examen / plainte fonctionnelle de dérobement</td></tr>
+<tr><td><b>Boiterie d'esquive</b></td><td>raccourcissement du temps d'appui du côté douloureux</td></tr>
+<tr><td><b>Amplitudes</b></td><td>mesurées en degrés à partir de la position anatomique, actives puis passives ; comparées au côté sain</td></tr>
+</tbody></table>
+<h3>9.3 Le plan d'examen, toujours le même</h3>
+<ol><li><b>Inspection</b>, debout et en marche puis couché : déformation, amyotrophie, gonflement, rougeur, cicatrices, axes des membres.</li>
+<li><b>Palpation</b> : chaleur, points douloureux précis, épanchement (choc rotulien au genou), pouls périphériques.</li>
+<li><b>Mobilité</b> : active puis passive, comparative ; une limitation <b>active mais non passive</b> oriente vers le tendon ou le nerf, une limitation <b>des deux</b> vers l'articulation.</li>
+<li><b>Tests spécifiques</b> de la région (ils seront détaillés séminaire par séminaire).</li>
+<li><b>Examen neurovasculaire</b> systématique en aval, surtout en traumatologie.</li>
+<li>Examen des <b>articulations sus- et sous-jacentes</b> et du <b>rachis</b> : une douleur du genou peut venir de la hanche, une douleur de l'épaule du rachis cervical.</li></ol></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 10 / 21</span></div></div><div class="pf" id="pf11"><div class="in"><h2>10. L'imagerie de l'appareil locomoteur</h2>
+<table><thead><tr><th>Examen</th><th>Ce qu'il montre</th><th>Indications</th></tr></thead><tbody>
+<tr><td><b>Radiographie standard</b></td><td>l'os et les calcifications ; les parties molles sont mal vues. <b>Au moins deux incidences orthogonales</b> (face et profil), avec les articulations sus- et sous-jacentes</td><td>examen de première intention : traumatisme, arthrose, arthrite évoluée</td></tr>
+<tr><td><b>Échographie</b></td><td>tendons, bourses, épanchements, muscles ; examen <b>dynamique</b>, non irradiant ; guide les ponctions et infiltrations</td><td>épaule, tendinopathies, épanchements</td></tr>
+<tr><td><b>Scanner</b></td><td>analyse fine de l'<b>os cortical</b> et des traits de fracture complexes ; reconstructions</td><td>fractures articulaires, rachis, bilan préopératoire</td></tr>
+<tr><td><b>IRM</b></td><td>les <b>parties molles</b> et l'<b>œdème osseux</b> : ménisques, ligaments, moelle osseuse, disques, tumeurs, infections précoces</td><td>examen de référence des lésions non visibles en radiographie</td></tr>
+<tr><td><b>Scintigraphie osseuse</b></td><td>hyperactivité du remodelage, sur tout le squelette</td><td>métastases, Paget, fractures de fatigue, algodystrophie</td></tr>
+<tr><td><b>DXA</b></td><td>densité minérale osseuse</td><td>ostéoporose</td></tr>
+<tr><td><b>Arthroscanner, arthro-IRM</b></td><td>opacification articulaire</td><td>lésions cartilagineuses et labrales fines</td></tr>
+</tbody></table>
+<div class="bx def"><div class="h">Les séquences d'IRM, en une ligne</div><p>En <b>T1</b>, la graisse est en hypersignal (blanc) et l'eau en hyposignal : c'est la séquence anatomique. En <b>T2</b> et surtout en séquences avec <b>saturation de la graisse</b> (STIR, T2 fat-sat), l'eau est en hypersignal : c'est la séquence des <b>lésions</b>, car toute souffrance tissulaire s'accompagne d'œdème. Devant un hypersignal T2 avec hyposignal T1 dans l'os, on parle d'<b>œdème médullaire</b> : fracture occulte, contusion, infection, algodystrophie, ostéonécrose débutante.</p></div>
+<h3>10.1 Les quatre signes radiologiques de l'arthrose</h3>
+<ol><li><b>Pincement de l'interligne articulaire</b>, localisé et <b>asymétrique</b> (dans la zone de charge).</li><li><b>Ostéophytose</b> marginale (becs osseux).</li><li><b>Ostéocondensation</b> sous-chondrale.</li><li><b>Géodes</b> sous-chondrales.</li></ol>
+<h3>10.2 Les signes de l'arthrite</h3>
+<ol><li>Pincement de l'interligne <b>global et symétrique</b>, intéressant toute l'articulation.</li><li><b>Érosions</b> et <b>géodes</b> en zone marginale, à la jonction os-cartilage.</li><li><b>Déminéralisation</b> épiphysaire en bande.</li><li>Tuméfaction des parties molles.</li><li>Pas d'ostéophytose au début — et, tardivement, destruction puis ankylose.</li></ol>
+<p>Dans l'<b>arthrite septique</b>, la radiographie est <b>normale les premiers jours</b> : elle ne doit jamais retarder la ponction. Dans la <b>chondrocalcinose</b>, on voit des <b>liserés calciques</b> dans les fibrocartilages (ménisques, ligament triangulaire du carpe, symphyse pubienne).</p></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 11 / 21</span></div></div><div class="pf" id="pf12"><div class="in"><h2>11. L'arthrose</h2>
+<div class="bx def"><div class="h">Définition</div><p>Maladie de l'<b>ensemble de l'articulation</b> — cartilage, os sous-chondral, synoviale, ligaments, muscles péri-articulaires — caractérisée par une dégradation du cartilage dépassant ses capacités de réparation. Ce n'est <b>pas</b> une simple usure passive : il s'agit d'un processus actif, avec une composante inflammatoire de bas grade.</p></div>
+<h3>11.1 Mécanisme</h3>
+<p>Le chondrocyte, agressé mécaniquement ou biochimiquement, change de programme : il produit des <b>métalloprotéases</b> (MMP, agrécanases) qui dégradent le collagène II et les protéoglycanes, et des cytokines (IL-1, TNF). Le cartilage se fissure, perd son eau, s'amincit. L'os sous-chondral, mis à nu et surchargé, se condense et se creuse de géodes ; les berges produisent des ostéophytes ; la synoviale s'enflamme par intermittence.</p>
+<h3>11.2 Facteurs de risque</h3>
+<p><b>Généraux</b> : âge, sexe féminin après la ménopause, surpoids (mécanique et métabolique), hérédité. <b>Locaux</b> : anomalie d'axe (genu varum pour l'arthrose fémoro-tibiale interne), dysplasie de hanche, antécédent de fracture articulaire, méniscectomie, instabilité chronique, microtraumatismes professionnels ou sportifs.</p>
+<h3>11.3 Les localisations</h3>
+<table><thead><tr><th>Localisation</th><th>Nom</th><th>Particularités</th></tr></thead><tbody>
+<tr><td><b>Hanche</b></td><td><b>coxarthrose</b></td><td>douleur <b>inguinale</b> irradiant à la face antérieure de la cuisse et parfois au genou ; limitation d'abord de la <b>rotation interne</b> ; boiterie</td></tr>
+<tr><td><b>Genou</b></td><td><b>gonarthrose</b></td><td>fémoro-tibiale interne (la plus fréquente, favorisée par le genu varum), externe, ou fémoro-patellaire (douleur à la descente des escaliers, au relever d'un siège)</td></tr>
+<tr><td><b>Mains</b></td><td>arthrose digitale</td><td><b>nodules d'Heberden</b> (interphalangiennes distales) et de <b>Bouchard</b> (proximales) ; <b>rhizarthrose</b> du pouce (trapézo-métacarpienne)</td></tr>
+<tr><td><b>Rachis</b></td><td>discarthrose, arthrose interapophysaire</td><td>cervicarthrose, lombarthrose ; peut rétrécir le canal ou les foramens</td></tr>
+</tbody></table>
+<h3>11.4 Diagnostic et traitement</h3>
+<p>Le diagnostic est <b>clinique et radiologique</b>. La biologie est <b>normale</b> : ni syndrome inflammatoire, ni anomalie immunologique. Le liquide articulaire, s'il existe, est <b>mécanique</b>.</p>
+<p>Traitement : <b>non pharmacologique d'abord</b> — perte de poids, exercice physique adapté, renforcement musculaire, kinésithérapie, économie articulaire, aides techniques (canne du côté opposé) ; puis antalgiques, anti-inflammatoires en cures courtes, infiltrations de corticoïdes lors des poussées ; enfin la <b>prothèse</b> lorsque le retentissement fonctionnel est majeur et le traitement médical épuisé.</p>
+<div class="bx jaune"><div class="h">Ne pas confondre douleur et radiographie</div><p>La corrélation entre l'importance des lésions radiologiques et la douleur est <b>médiocre</b> : on opère un patient, pas une radiographie. Inversement, une arthrose radiologique asymptomatique ne se traite pas.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 12 / 21</span></div></div><div class="pf" id="pf13"><div class="in"><h2>12. Les rhumatismes inflammatoires</h2>
+<h3>12.1 Les arthrites microcristallines</h3>
+<table><thead><tr><th></th><th><b>Goutte</b></th><th><b>Chondrocalcinose</b></th></tr></thead><tbody>
+<tr><td><b>Cristal</b></td><td><b>urate monosodique</b></td><td><b>pyrophosphate de calcium</b></td></tr>
+<tr><td><b>Microscopie en lumière polarisée</b></td><td>aiguilles, <b>fortement biréfringentes négatives</b></td><td>rhomboèdres, <b>faiblement biréfringents positifs</b></td></tr>
+<tr><td><b>Terrain</b></td><td>homme, syndrome métabolique, insuffisance rénale, diurétiques, alcool, purines ; hyperuricémie</td><td>sujet âgé ; formes secondaires : hyperparathyroïdie, hémochromatose, hypomagnésémie</td></tr>
+<tr><td><b>Siège typique</b></td><td><b>première métatarso-phalangienne</b> (podagre) ; cheville, genou</td><td><b>genou</b>, poignet</td></tr>
+<tr><td><b>Radiographie</b></td><td>tardivement : géodes en hallebarde, tophus</td><td><b>liserés calciques</b> des fibrocartilages : ménisques, ligament triangulaire du carpe, symphyse pubienne</td></tr>
+<tr><td><b>Crise</b></td><td>brutale, nocturne, articulation rouge, chaude, hyperalgique</td><td>pseudo-goutte, souvent déclenchée par une affection intercurrente ou une chirurgie</td></tr>
+</tbody></table>
+<p>Dans la goutte, l'uricémie peut être <b>normale pendant la crise</b> : elle ne permet ni de confirmer ni d'exclure. Le traitement de la crise repose sur la colchicine, les anti-inflammatoires ou les corticoïdes ; le traitement de fond (allopurinol, fébuxostat) abaisse l'uricémie au long cours et ne se débute jamais sans couverture anti-inflammatoire.</p>
+<h3>12.2 La polyarthrite rhumatoïde</h3>
+<ul><li>Rhumatisme inflammatoire chronique le plus fréquent ; femme de 40 à 60 ans ; auto-immun, avec une synovite proliférante (le <b>pannus</b>) qui détruit le cartilage et l'os.</li>
+<li>Tableau : <b>polyarthrite bilatérale, symétrique</b>, touchant les <b>métacarpo-phalangiennes et les interphalangiennes proximales</b>, les poignets et les avant-pieds, <b>épargnant les interphalangiennes distales</b> ; <b>raideur matinale prolongée</b> ; <b>squeeze test</b> douloureux.</li>
+<li>Évolution : déformations caractéristiques — <b>coup de vent cubital</b>, doigts en col de cygne, en boutonnière, pouce en Z ; nodules rhumatoïdes ; manifestations systémiques.</li>
+<li>Biologie : syndrome inflammatoire, <b>facteur rhumatoïde</b> (peu spécifique) et surtout <b>anticorps anti-protéines citrullinées (anti-CCP)</b>, très spécifiques.</li>
+<li>Radiographie : déminéralisation en bande, <b>érosions marginales</b>, pincement global.</li>
+<li>Traitement de fond : <b>méthotrexate</b> en première intention, puis biothérapies (anti-TNF, anti-IL-6, abatacept, rituximab) — d'où l'obligation de dépister une <b>tuberculose latente</b> avant un anti-TNF.</li></ul>
+<h3>12.3 Les spondyloarthrites</h3>
+<ul><li>Homme jeune ; association au <b>HLA-B27</b> ; atteinte <b>axiale</b> (rachis, <b>sacro-iliaques</b>), <b>périphérique</b> (oligoarthrite des grosses articulations des membres inférieurs, asymétrique) et <b>enthésitique</b> (talalgie par enthésite achilléenne ou plantaire, <b>orteil ou doigt en saucisse</b> = dactylite).</li>
+<li>Rachialgies inflammatoires du sujet jeune, fessalgies à bascule, réveil nocturne, dérouillage prolongé, amélioration par l'exercice et <b>excellente réponse aux anti-inflammatoires</b>.</li>
+<li>Formes : spondylarthrite ankylosante, rhumatisme psoriasique, arthrites réactionnelles, rhumatismes des maladies inflammatoires de l'intestin.</li>
+<li>Manifestations extra-articulaires : <b>uvéite antérieure</b>, psoriasis, MICI.</li>
+<li>Imagerie : <b>sacro-iliite</b> (IRM au début : œdème osseux sous-chondral ; radiographie plus tard : érosions, condensation, ankylose), syndesmophytes, rachis « bambou » au stade tardif.</li></ul>
+<div class="bx or"><div class="h">Le test d'orientation en trois questions</div><p>Rythme <b>inflammatoire</b> ? Atteinte <b>symétrique des petites articulations distales</b> → polyarthrite rhumatoïde. Atteinte <b>axiale et enthésitique chez un homme jeune</b> → spondyloarthrite. Atteinte <b>monoarticulaire brutale et hyperalgique</b> → cristaux ou infection, donc ponction.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 13 / 21</span></div></div><div class="pf" id="pf14"><div class="in"><h2>13. Les infections ostéo-articulaires</h2>
+<h3>13.1 L'arthrite septique</h3>
+<p><b>Urgence</b> : le cartilage est détruit en quelques jours. Tableau typique : <b>monoarthrite aiguë fébrile</b>, articulation chaude, rouge, très douloureuse, avec impotence majeure et position antalgique. Chez le sujet âgé ou immunodéprimé, la fièvre peut manquer.</p>
+<ul><li>Portes d'entrée : <b>hématogène</b> (la plus fréquente), inoculation directe (plaie, injection, chirurgie), contiguïté.</li>
+<li>Conduite : <b>ponction articulaire avant toute antibiothérapie</b> — cytologie, examen direct, culture, recherche de cristaux —, hémocultures, bilan inflammatoire, radiographie (normale au début), recherche de la porte d'entrée.</li>
+<li>Germes : <b><i>S. aureus</i></b> en tête ; streptocoques ; <b>gonocoque</b> chez le sujet jeune sexuellement actif ; bacilles à Gram négatif chez le sujet âgé ou après geste urologique.</li>
+<li>Traitement : antibiothérapie parentérale, lavage ou drainage articulaire, immobilisation courte puis rééducation précoce.</li></ul>
+<h3>13.2 L'ostéomyélite et l'ostéite</h3>
+<p><b>Ostéomyélite aiguë hématogène</b> de l'enfant : elle siège dans la <b>métaphyse</b> des os longs près du genou et loin du coude, région très vascularisée à circulation lente. Tableau : douleur métaphysaire intense, fièvre, impotence. La radiographie est normale les 10 à 15 premiers jours ; l'<b>IRM</b> fait le diagnostic précoce. Germe principal : <i>S. aureus</i>.</p>
+<p><b>Ostéite chronique</b> et <b>infection sur matériel</b> : évolution torpide, fistule, douleur mécanique persistante, descellement d'une prothèse. Germes : <i>S. aureus</i>, staphylocoques à coagulase négative, <b><i>Cutibacterium acnes</i></b> (épaule, croissance lente). Le <b>biofilm</b> impose presque toujours une reprise chirurgicale avec ablation ou changement du matériel, associée à une antibiothérapie prolongée de plusieurs semaines. Les prélèvements doivent être <b>multiples, profonds, peropératoires, avant antibiotiques</b> : un écouvillonnage de fistule n'a aucune valeur.</p>
+<h3>13.3 Les infections de la main</h3>
+<table><thead><tr><th></th><th><b>Panaris</b></th><th><b>Phlegmon des gaines</b></th></tr></thead><tbody>
+<tr><td><b>Siège</b></td><td>tissus mous d'un doigt, souvent péri-unguéal</td><td><b>gaine synoviale</b> des tendons fléchisseurs</td></tr>
+<tr><td><b>Signes</b></td><td>stade phlegmasique (inflammation réversible) puis collecté (douleur pulsatile, insomniante, fluctuation)</td><td>les trois signes de <b>Kanavel</b> : doigt en <b>crochet</b>, douleur à l'<b>extension passive</b>, douleur sur le <b>trajet de la gaine</b> jusqu'au cul-de-sac</td></tr>
+<tr><td><b>Traitement</b></td><td>soins locaux au stade phlegmasique ; <b>excision chirurgicale</b> au stade collecté — jamais d'antibiotiques seuls</td><td><b>urgence chirurgicale</b> : lavage de la gaine, antibiothérapie ; risque de raideur et de nécrose tendineuse</td></tr>
+</tbody></table>
+<p>Germes : <i>S. aureus</i>, streptocoques, et après morsure <b><i>Pasteurella multocida</i></b> et anaérobies. Vérifier systématiquement la <b>vaccination antitétanique</b>.</p>
+<div class="bx rose"><div class="h">Trois pièges à ne pas commettre</div><p>Prescrire des antibiotiques sans ponction devant une monoarthrite fébrile. Rassurer devant une radiographie normale au début d'une arthrite septique ou d'une ostéomyélite. Traiter un panaris collecté par des antibiotiques au lieu de l'exciser.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 14 / 21</span></div></div><div class="pf" id="pf15"><div class="in"><h2>14. Le membre inférieur : hanche, genou</h2>
+<h3>14.1 La hanche</h3>
+<p>Articulation coxo-fémorale : énarthrose très emboîtée, donc stable. Amplitudes : flexion 120°, extension 20°, abduction 45°, adduction 30°, rotations 40° environ.</p>
+<ul><li><b>Douleur de hanche</b> : typiquement <b>inguinale</b>, irradiant à la face antérieure de la cuisse, parfois jusqu'au genou. Une douleur de genou isolée chez l'enfant ou l'adolescent impose <b>toujours</b> d'examiner la hanche (épiphysiolyse fémorale supérieure).</li>
+<li><b>Signe de Trendelenburg</b> : en appui monopodal, bascule du bassin du côté opposé, par insuffisance des moyens fessiers.</li>
+<li>La limitation de la <b>rotation interne</b> est le signe le plus précoce de la coxarthrose.</li>
+<li>Causes de douleur : coxarthrose, <b>ostéonécrose aseptique de la tête fémorale</b> (corticoïdes, alcool, drépanocytose, traumatisme ; IRM précoce), conflit fémoro-acétabulaire du sujet jeune, tendinopathie des fessiers et bursite trochantérienne (douleur <b>latérale</b>, et non inguinale), coxite inflammatoire ou infectieuse, fracture.</li>
+<li><b>Fracture de l'extrémité supérieure du fémur</b> chez le sujet âgé : membre <b>raccourci, en rotation externe et adduction</b>, impotence totale. Distinguer les fractures <b>cervicales</b> (risque d'ostéonécrose : prothèse si déplacée) des fractures <b>trochantériennes</b> (extra-articulaires, bien vascularisées : ostéosynthèse).</li></ul>
+<h3>14.2 Le genou</h3>
+<p>Articulation complexe, peu emboîtée, donc stabilisée par ses ligaments et ses ménisques. Amplitudes : flexion 140°, extension 0°.</p>
+<table><thead><tr><th>Structure</th><th>Test</th><th>Lésion</th></tr></thead><tbody>
+<tr><td><b>Épanchement</b></td><td><b>choc rotulien</b> ; signe du flot pour les petits épanchements</td><td>hémarthrose immédiate (moins de 2 h) → ligament croisé antérieur, fracture ; épanchement retardé → ménisque</td></tr>
+<tr><td><b>Ligament croisé antérieur</b></td><td><b>Lachman</b> (le plus sensible), tiroir antérieur, <b>ressaut rotatoire</b> (pivot shift)</td><td>rupture : craquement, sensation de déboîtement, hémarthrose, puis <b>instabilité</b> en pivot</td></tr>
+<tr><td><b>Ligament croisé postérieur</b></td><td>tiroir postérieur, avalement de la tubérosité tibiale</td><td>traumatisme antéro-postérieur, « syndrome du tableau de bord »</td></tr>
+<tr><td><b>Ligaments collatéraux</b></td><td>bâillement en <b>valgus</b> (collatéral tibial) et en <b>varus</b> (collatéral fibulaire), en extension puis à 30° de flexion</td><td>entorse</td></tr>
+<tr><td><b>Ménisques</b></td><td><b>McMurray</b>, grinding test d'Apley, douleur à la palpation de l'interligne</td><td>douleur mécanique, <b>blocage</b> en flexion (anse de seau), dérobements</td></tr>
+<tr><td><b>Appareil extenseur</b></td><td>extension active contre pesanteur</td><td>rupture du tendon quadricipital ou rotulien, fracture de la rotule : <b>extension active impossible</b></td></tr>
+<tr><td><b>Fémoro-patellaire</b></td><td>signe du rabot, douleur à la percussion rotulienne, test d'appréhension</td><td>syndrome rotulien : douleur en descendant les escaliers, au relever d'un siège, après station assise prolongée</td></tr>
+</tbody></table>
+<div class="bx jaune"><div class="h">Les règles d'Ottawa</div><p>Après un traumatisme du genou, une radiographie n'est nécessaire que s'il existe l'un de ces critères : <b>âge supérieur à 55 ans</b>, douleur isolée de la rotule, douleur de la tête de la fibula, <b>flexion impossible à 90°</b>, ou <b>impossibilité de faire quatre pas</b> immédiatement et aux urgences. Des règles analogues existent pour la cheville.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 15 / 21</span></div></div><div class="pf" id="pf16"><div class="in"><h2>15. Cheville, pied, épaule</h2>
+<h3>15.1 La cheville et le pied</h3>
+<ul><li><b>Entorse de cheville</b> : la plus fréquente des lésions traumatiques. Mécanisme en <b>varus équin</b> (inversion), atteignant le <b>ligament collatéral latéral</b>, et d'abord son faisceau <b>talo-fibulaire antérieur</b>. Signes : douleur pré-malléolaire latérale, œdème, <b>ecchymose en œuf de pigeon</b>, boiterie. Rechercher une laxité par le tiroir antérieur et le varus forcé, après le délai antalgique.</li>
+<li><b>Règles d'Ottawa pour la cheville</b> : radiographie si douleur du bord postérieur ou de la pointe d'une malléole, douleur de la base du cinquième métatarsien ou du naviculaire, ou impossibilité de faire quatre pas.</li>
+<li><b>Tendon calcanéen</b> : la rupture donne une douleur en coup de fouet, une encoche palpable, un <b>signe de Thompson</b> (la pression du mollet ne provoque plus de flexion plantaire) et l'impossibilité de la montée sur la pointe du pied.</li>
+<li><b>Talalgies</b> : <b>plantaire</b> (aponévrosite plantaire : douleur au premier appui du matin, mécanique) ou <b>postérieure</b> ; une talalgie <b>inflammatoire</b> chez un sujet jeune fait évoquer une <b>enthésite de spondyloarthrite</b>.</li>
+<li><b>Morphotypes</b> : pied creux, pied plat, <b>hallux valgus</b>, orteils en griffe. <b>Pied diabétique</b> : neuropathie (mal perforant plantaire indolore), artériopathie, infection — à examiner pieds nus, systématiquement.</li></ul>
+<h3>15.2 L'épaule</h3>
+<p>Complexe de cinq articulations ; la gléno-humérale est très mobile et peu emboîtée, donc instable, stabilisée activement par la <b>coiffe des rotateurs</b>. Amplitudes : abduction 180°, antépulsion 180°, rotation externe 60 à 80°, rotation interne jusqu'à T7.</p>
+<table><thead><tr><th>Muscle de la coiffe</th><th>Fonction</th><th>Test</th></tr></thead><tbody>
+<tr><td><b>Supra-épineux</b></td><td>abduction initiale</td><td><b>Jobe</b> (bras à 90°, en rotation interne, résistance vers le bas)</td></tr>
+<tr><td><b>Infra-épineux</b> et petit rond</td><td>rotation externe</td><td><b>Patte</b>, rotation externe contrariée</td></tr>
+<tr><td><b>Subscapulaire</b></td><td>rotation interne</td><td><b>Gerber</b> (lift-off), belly-press</td></tr>
+<tr><td><b>Long biceps</b></td><td>—</td><td><b>Palm-up</b> (Speed)</td></tr>
+</tbody></table>
+<p><b>Conflit sous-acromial</b> : tests de <b>Neer</b> et de <b>Hawkins</b>. <b>Épaule douloureuse simple</b> (tendinopathie), <b>épaule aiguë hyperalgique</b> (migration calcique), <b>épaule pseudo-paralytique</b> (rupture de coiffe : mobilité passive conservée, active impossible), <b>épaule gelée</b> ou capsulite rétractile (limitation <b>passive</b> globale, surtout en rotation externe).</p>
+<p><b>Luxation gléno-humérale antéro-interne</b> : la plus fréquente de toutes les luxations ; bras en abduction-rotation externe, <b>signe de l'épaulette</b>, coup de hache externe, vide sous-acromial. Il faut <b>toujours</b> rechercher avant et après réduction une atteinte du <b>nerf axillaire</b> (sensibilité du moignon de l'épaule, contraction du deltoïde) et prendre une radiographie avant et après. Le risque à distance est la <b>récidive</b>, d'autant plus grande que le patient est jeune.</p>
+<div class="bx or"><div class="h">Le réflexe « actif contre passif »</div><p>Mobilité <b>passive conservée</b> mais active impossible : la cause est <b>tendineuse ou nerveuse</b> (rupture de coiffe, paralysie). Mobilité <b>passive limitée</b> elle aussi : la cause est <b>articulaire ou capsulaire</b> (arthrose, capsulite, arthrite, luxation). Ce seul test oriente la moitié des épaules douloureuses.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 16 / 21</span></div></div><div class="pf" id="pf17"><div class="in"><h2>16. Coude, main, et les paralysies du membre supérieur</h2>
+<h3>16.1 Le coude et la main</h3>
+<ul><li><b>Épicondylite latérale</b> (tennis elbow) : douleur à la palpation de l'épicondyle latéral et à l'extension contrariée du poignet. <b>Épitrochléite</b> : versant médial, flexion contrariée.</li>
+<li><b>Main</b> : examiner systématiquement la <b>mobilité</b> de chaque doigt, la <b>sensibilité</b> dans les trois territoires nerveux et la <b>vascularisation</b> (test d'Allen). Devant une plaie, toujours explorer : tendons, nerfs, artères — une plaie « simple » peut cacher une section tendineuse.</li>
+<li><b>Syndrome du canal carpien</b> : compression du <b>nerf médian</b> sous le rétinaculum des fléchisseurs. Paresthésies nocturnes des trois premiers doigts et de la moitié latérale du quatrième, réveillant le patient, soulagées en secouant la main ; puis déficit sensitif et <b>amyotrophie de l'éminence thénar</b> avec perte de l'opposition du pouce. Signes de <b>Tinel</b> (percussion) et de <b>Phalen</b> (flexion maintenue). Confirmation par <b>électroneuromyographie</b>.</li>
+<li><b>Maladie de Dupuytren</b> : rétraction de l'aponévrose palmaire, flessum irréductible des quatrième et cinquième doigts. <b>Doigt à ressaut</b> : ténosynovite sténosante des fléchisseurs.</li></ul>
+<h3>16.2 Les trois grandes paralysies du membre supérieur (+++)</h3>
+<table><thead><tr><th>Nerf</th><th>Racines</th><th>Siège de lésion</th><th>Déficit moteur</th><th>Déficit sensitif</th><th>Déformation</th></tr></thead><tbody>
+<tr><td><b>Radial</b></td><td>C5-T1</td><td>gouttière humérale (fracture de la diaphyse humérale, compression prolongée)</td><td><b>extension du poignet et des doigts</b>, extension et abduction du pouce, supination</td><td>première commissure dorsale</td><td><b>main tombante</b></td></tr>
+<tr><td><b>Médian</b></td><td>C6-T1</td><td>canal carpien, plaie du poignet, coude</td><td>opposition et abduction du pouce, flexion des deuxième et troisième doigts, pronation</td><td>face palmaire des trois premiers doigts et moitié du quatrième</td><td><b>main de prédicateur</b> ; <b>main de singe</b> si l'atteinte est basse, avec amyotrophie thénarienne</td></tr>
+<tr><td><b>Ulnaire</b></td><td>C8-T1</td><td>gouttière épitrochléo-olécrânienne, canal de Guyon</td><td>interosseux et lombricaux des quatrième et cinquième doigts, adducteur du pouce</td><td>cinquième doigt et moitié médiale du quatrième</td><td><b>griffe cubitale</b> ; <b>signe de Froment</b> (flexion de l'interphalangienne du pouce pour tenir une feuille)</td></tr>
+</tbody></table>
+<h3>16.3 Les atteintes du plexus brachial</h3>
+<ul><li><b>Paralysie supérieure (C5-C6, Duchenne-Erb)</b> : bras pendant le long du corps, en rotation interne et pronation — « position du pourboire ». Déficit de l'abduction et de la rotation externe de l'épaule et de la flexion du coude.</li>
+<li><b>Paralysie inférieure (C8-T1, Déjerine-Klumpke)</b> : atteinte de la main, avec griffe ; possible <b>syndrome de Claude Bernard-Horner</b> (myosis, ptôsis, énophtalmie) si l'atteinte est proximale, pré-ganglionnaire — signe de gravité.</li>
+<li>Étiologies : traumatisme à haute énergie, accident de moto, paralysie obstétricale.</li></ul>
+<div class="bx rose"><div class="h">Le réflexe traumatologique</div><p>Toute fracture ou luxation impose un <b>examen neurovasculaire en aval, noté dans le dossier, avant et après toute manœuvre</b>. Les associations à connaître : fracture de la diaphyse humérale et <b>nerf radial</b> ; luxation d'épaule et <b>nerf axillaire</b> ; fracture supracondylienne de l'enfant et <b>nerf médian</b> ou artère humérale ; luxation du genou et <b>artère poplitée</b> ; fracture du col de la fibula et <b>nerf fibulaire commun</b>.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 17 / 21</span></div></div><div class="pf" id="pf18"><div class="in"><h2>17. Le rachis et les paralysies du membre inférieur</h2>
+<h3>17.1 Anatomie fonctionnelle du rachis</h3>
+<p>7 vertèbres cervicales, 12 thoraciques, 5 lombaires, le sacrum et le coccyx. Courbures alternées : lordose cervicale, cyphose thoracique, lordose lombaire. L'unité fonctionnelle est le <b>segment mobile</b> : disque intervertébral en avant, deux articulations zygapophysaires en arrière. Le <b>disque</b> comporte un <b>nucleus pulposus</b> central, hydrophile, et un <b>anulus fibrosus</b> périphérique. La moelle épinière se termine en <b>L1-L2</b> ; en dessous se trouve la <b>queue de cheval</b>.</p>
+<h3>17.2 Les syndromes radiculaires du membre inférieur</h3>
+<table><thead><tr><th>Racine</th><th>Trajet de la douleur</th><th>Déficit moteur</th><th>Réflexe</th></tr></thead><tbody>
+<tr><td><b>L3</b></td><td>face antérieure de la cuisse</td><td>quadriceps</td><td>rotulien</td></tr>
+<tr><td><b>L4</b></td><td>face antéro-externe de la cuisse, face antérieure du genou, face interne de la jambe</td><td>quadriceps, tibial antérieur</td><td><b>rotulien</b></td></tr>
+<tr><td><b>L5</b></td><td>fesse, face externe de la cuisse et de la jambe, dos du pied, <b>gros orteil</b></td><td><b>relèvement du pied</b> et du gros orteil ; marche sur les talons impossible</td><td>aucun</td></tr>
+<tr><td><b>S1</b></td><td>fesse, face postérieure de la cuisse et de la jambe, talon, plante, <b>cinquième orteil</b></td><td>flexion plantaire ; <b>marche sur la pointe des pieds impossible</b></td><td><b>achilléen</b></td></tr>
+</tbody></table>
+<p>La <b>hernie discale</b> comprime classiquement la racine sous-jacente : L4-L5 comprime L5, L5-S1 comprime S1. Signes de tension : <b>Lasègue</b> (élévation du membre tendu, pour L5 et S1) et <b>Léri</b> (cruralgie, pour L3-L4). Une douleur <b>impulsive à la toux</b> oriente vers une origine discale.</p>
+<div class="bx rose"><div class="h">Les deux urgences du rachis lombaire</div><p><b>Syndrome de la queue de cheval</b> : anesthésie <b>en selle</b>, troubles sphinctériens (rétention puis incontinence), déficit moteur bilatéral, abolition des réflexes. <b>Imagerie et chirurgie en urgence.</b><br><b>Lombosciatique paralysante</b> : déficit moteur coté à 3 sur 5 ou moins — également une urgence chirurgicale.<br>À quoi s'ajoutent les <b>drapeaux rouges</b> de toute rachialgie : âge inférieur à 20 ou supérieur à 55 ans, traumatisme, fièvre, altération de l'état général, antécédent de cancer, corticothérapie, douleur non mécanique ou nocturne, déficit neurologique. Ils imposent une imagerie.</p></div>
+<h3>17.3 Les paralysies tronculaires du membre inférieur</h3>
+<table><thead><tr><th>Nerf</th><th>Siège</th><th>Déficit</th><th>Marche</th></tr></thead><tbody>
+<tr><td><b>Fibulaire commun</b></td><td><b>col de la fibula</b> : fracture, plâtre, position jambes croisées, amaigrissement</td><td>relèvement du pied, éversion ; anesthésie de la face externe de la jambe et du dos du pied</td><td><b>steppage</b> : le patient lève haut le genou car le pied tombe</td></tr>
+<tr><td><b>Tibial</b></td><td>creux poplité, tunnel tarsien</td><td>flexion plantaire, orteils ; plante du pied</td><td>talonnement : marche sur la pointe impossible</td></tr>
+<tr><td><b>Fémoral</b></td><td>bassin, hématome du psoas</td><td>quadriceps : extension du genou ; réflexe rotulien aboli</td><td>dérobement du genou</td></tr>
+<tr><td><b>Sciatique</b></td><td>fesse, cuisse ; luxation de hanche</td><td>tout ce qui est sous le genou</td><td>steppage complet</td></tr>
+</tbody></table>
+<p>Devant un déficit du relèvement du pied, la question est : <b>racine L5 ou nerf fibulaire commun</b> ? L'atteinte de L5 s'accompagne d'une douleur radiculaire et d'un déficit de l'<b>abduction de hanche</b> (moyen fessier, innervé par L5 en dehors du nerf fibulaire) ; l'atteinte tronculaire épargne la hanche. L'électromyographie tranche.</p></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 18 / 21</span></div></div><div class="pf" id="pf19"><div class="in"><h2>18. Les fractures : décrire, classer, surveiller</h2>
+<h3>18.1 Décrire une fracture</h3>
+<p>Une description complète comporte toujours : <b>l'os</b>, <b>le siège</b> (épiphysaire, métaphysaire, diaphysaire — tiers proximal, moyen, distal), le caractère <b>articulaire ou non</b>, <b>le trait</b>, <b>le déplacement</b>, le nombre de fragments, et l'état des parties molles.</p>
+<table><thead><tr><th>Trait</th><th>Mécanisme</th></tr></thead><tbody>
+<tr><td><b>Transversal</b></td><td>choc direct, flexion</td></tr>
+<tr><td><b>Oblique</b></td><td>compression</td></tr>
+<tr><td><b>Spiroïde</b></td><td><b>torsion</b> (mécanisme indirect)</td></tr>
+<tr><td><b>Comminutif</b></td><td>haute énergie, plus de deux fragments</td></tr>
+<tr><td><b>Avec troisième fragment</b> (en aile de papillon)</td><td>flexion</td></tr>
+<tr><td><b>Engrenée, tassement</b></td><td>compression axiale (vertèbre, calcanéus)</td></tr>
+</tbody></table>
+<p>Le <b>déplacement</b> se décrit en décrivant le fragment distal par rapport au proximal : translation, angulation, <b>rotation</b> (la plus mal tolérée et la moins bien corrigée par le remodelage), raccourcissement, chevauchement, bascule.</p>
+<h3>18.2 Les fractures particulières</h3>
+<ul><li><b>Fracture ouverte</b> : communication entre le foyer et l'extérieur. C'est une <b>urgence</b> : risque infectieux majeur. Classification de Gustilo selon la taille et la souillure de la plaie. Conduite : parage chirurgical, antibiothérapie, vaccination antitétanique, stabilisation.</li>
+<li><b>Fracture pathologique</b> : sur os fragilisé (tumeur, métastase, ostéoporose, kyste) pour un traumatisme minime.</li>
+<li><b>Fracture de fatigue (de contrainte)</b> : sur os sain, par microtraumatismes répétés (métatarsien du marcheur, tibia du coureur). Radiographie longtemps normale ; diagnostic par IRM ou scintigraphie.</li>
+<li>Chez l'enfant : <b>fracture en bois vert</b> (corticale rompue d'un seul côté), <b>en motte de beurre</b> (tassement métaphysaire), <b>déformation plastique</b>, et <b>décollements épiphysaires</b> classés par Salter et Harris de I à V — plus le chiffre est élevé, plus le risque d'épiphysiodèse est grand.</li></ul>
+<h3>18.3 Les complications</h3>
+<table><thead><tr><th>Délai</th><th>Complications</th></tr></thead><tbody>
+<tr><td><b>Immédiates</b></td><td>vasculaires, nerveuses, cutanées (ouverture), viscérales ; choc hémorragique (fémur, bassin)</td></tr>
+<tr><td><b>Précoces</b></td><td><b>syndrome des loges</b>, infection, <b>maladie thromboembolique</b>, embolie graisseuse, déplacement secondaire, escarres</td></tr>
+<tr><td><b>Tardives</b></td><td>pseudarthrose, cal vicieux, <b>ostéonécrose</b>, raideur articulaire, <b>algodystrophie</b> (syndrome douloureux régional complexe), arthrose post-traumatique, inégalité de longueur chez l'enfant</td></tr>
+</tbody></table>
+<div class="bx rose"><div class="h">Le syndrome des loges</div><p>Augmentation de la pression dans une loge musculaire inextensible, entraînant une ischémie. Signes : <b>douleur disproportionnée et croissante</b>, résistante aux antalgiques, <b>majorée par l'étirement passif</b> des muscles de la loge, tension de la loge, puis troubles sensitifs. <b>Les pouls restent longtemps perçus</b> : leur présence n'élimine en rien le diagnostic. Traitement : <b>aponévrotomie en urgence</b>. Le retard conduit à la rétraction ischémique de Volkmann.</p></div></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 19 / 21</span></div></div><div class="pf" id="pf20"><div class="in"><h2>19. Le polytraumatisé et la traumatologie de l'enfant</h2>
+<h3>19.1 Le polytraumatisé</h3>
+<div class="bx def"><div class="h">Définition</div><p>Blessé présentant <b>au moins deux lésions traumatiques</b> dont une au moins met en jeu le <b>pronostic vital</b>. En pratique, tout traumatisé à haute énergie est considéré comme polytraumatisé jusqu'à preuve du contraire.</p></div>
+<p>La prise en charge suit une séquence stricte, toujours la même, où l'on traite au fur et à mesure que l'on examine :</p>
+<ol><li><b>A — Airway</b> : liberté des voies aériennes avec <b>protection du rachis cervical</b> (collier).</li>
+<li><b>B — Breathing</b> : ventilation ; rechercher un <b>pneumothorax compressif</b>, un hémothorax, un volet costal.</li>
+<li><b>C — Circulation</b> : contrôle des hémorragies, deux voies veineuses, remplissage et transfusion. Les quatre grands réservoirs de saignement sont le <b>thorax, l'abdomen, le rétropéritoine et le bassin</b>, auxquels s'ajoutent les fractures de fémur et le scalp.</li>
+<li><b>D — Disability</b> : évaluation neurologique, score de Glasgow, pupilles.</li>
+<li><b>E — Exposure</b> : déshabillage complet, examen du dos en retournement monobloc, prévention de l'<b>hypothermie</b>.</li></ol>
+<p>Bilan lésionnel par <b>body scanner</b> dès que l'état hémodynamique le permet ; échographie <b>FAST</b> au lit en cas d'instabilité. La <b>triade létale</b> à prévenir : hypothermie, acidose, coagulopathie. Principe du <b>damage control</b> : stabiliser vite et de façon minimale (fixateur externe, ceinture pelvienne), réparer plus tard.</p>
+<h3>19.2 L'appareil locomoteur de l'enfant</h3>
+<ul><li><b>Boiterie fébrile de l'enfant</b> : éliminer en urgence une <b>arthrite septique</b> ou une <b>ostéomyélite</b>. Les autres causes sont le rhume de hanche (synovite aiguë transitoire, après un épisode viral, apyrétique ou peu fébrile), l'ostéochondrite primitive de hanche (<b>maladie de Legg-Perthes-Calvé</b>, entre 4 et 9 ans), l'<b>épiphysiolyse fémorale supérieure</b> (adolescent en surpoids, douleur de hanche ou <b>de genou</b>, membre en rotation externe — urgence chirurgicale).</li>
+<li><b>Fracture supracondylienne de l'humérus</b> : la plus fréquente du coude de l'enfant ; risque pour le <b>nerf médian</b> et l'<b>artère humérale</b> — examen vasculo-nerveux impératif.</li>
+<li>Toujours penser à la <b>maltraitance</b> devant : des fractures d'âges différents, une fracture avant l'âge de la marche, un décalage entre le mécanisme raconté et la lésion, un retard de consultation.</li>
+<li><b>Troubles de la statique</b> : genu varum physiologique jusqu'à 2 ans, genu valgum entre 3 et 6 ans, puis normalisation. Dépistage de la <b>scoliose</b> par le test d'Adams (gibbosité en antéflexion) — une scoliose est une déformation <b>tridimensionnelle</b> avec rotation vertébrale, à distinguer d'une simple attitude scoliotique, réductible.</li>
+<li><b>Dépistage de la luxation congénitale de hanche</b> à la naissance : manœuvres d'Ortolani et de Barlow, asymétrie des plis, limitation de l'abduction ; facteurs de risque : siège, antécédents familiaux, fille, premier-né.</li></ul>
+<h3>19.3 Les traitements de la douleur</h3>
+<p>Antalgiques des paliers 1 à 3 ; <b>anti-inflammatoires non stéroïdiens</b> (attention : risque digestif, rénal, cardiovasculaire ; ils peuvent retarder la consolidation et masquer une infection) ; <b>corticoïdes</b> par voie générale ou en infiltration ; antalgiques des douleurs <b>neuropathiques</b> (antiépileptiques, antidépresseurs) ; traitements non médicamenteux : kinésithérapie, orthèses, activité physique adaptée, éducation thérapeutique. Pour les douleurs <b>nociplastiques</b>, ni anti-inflammatoire ni chirurgie, mais réentraînement à l'effort et prise en charge globale.</p></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 20 / 21</span></div></div><div class="pf" id="pf21"><div class="in"><h2>20. Mémo de l'appareil locomoteur</h2>
+<ol style="font-size:11.9px;line-height:1.45">
+<li>L'os est un composite : minéral pour la rigidité, collagène I pour l'élasticité.</li>
+<li>Ostéoblaste = mésenchymateux ; ostéoclaste = hématopoïétique, plurinucléé, cousin du macrophage.</li>
+<li>L'ostéocyte est le mécanorécepteur de l'os et sécrète la sclérostine, qui freine la formation.</li>
+<li>RANKL (ostéoblaste) active l'ostéoclaste ; l'ostéoprotégérine est son leurre. Les œstrogènes augmentent l'OPG.</li>
+<li>Résorber prend 3 semaines, former 3 à 4 mois : toute accélération du remodelage fait perdre de l'os.</li>
+<li>La PTH monte la calcémie et baisse la phosphatémie ; la vitamine D monte les deux.</li>
+<li>Ostéoporose : moins d'os normal, bilan phosphocalcique normal, T-score ≤ −2,5.</li>
+<li>Ostéomalacie : os mou, défaut de minéralisation, calcémie et phosphatémie basses, PTH haute, fissures de Looser.</li>
+<li>Paget : phosphatases alcalines très élevées et isolées ; os plus gros mais moins solide.</li>
+<li>Consolidation secondaire : hématome, cal mou, cal dur (ossification endochondrale), remodelage.</li>
+<li>Pseudarthrose hypertrophique = stabiliser ; atrophique = greffer. Le tabac est le premier ennemi.</li>
+<li>Scaphoïde, col du fémur, talus : vascularisation précaire, risque de nécrose et de pseudarthrose.</li>
+<li>Le cartilage est avasculaire, non innervé : il ne fait pas mal et ne se répare pas.</li>
+<li>Liquide mécanique &lt; 2 000 éléments ; inflammatoire &gt; 2 000 ; septique &gt; 50 000 avec plus de 90 % de polynucléaires.</li>
+<li>Monoarthrite aiguë fébrile = ponction en urgence avant antibiotiques.</li>
+<li>Douleur mécanique : le jour, calmée par le repos, dérouillage bref. Inflammatoire : nuit, dérouillage &gt; 30 minutes.</li>
+<li>Arthrose radiologique : pincement localisé, ostéophytes, condensation, géodes. Arthrite : pincement global, érosions, déminéralisation.</li>
+<li>Goutte : urate, aiguilles, biréfringence négative, première métatarso-phalangienne. Chondrocalcinose : pyrophosphate, liserés calciques.</li>
+<li>Polyarthrite rhumatoïde : bilatérale, symétrique, métacarpo-phalangiennes et interphalangiennes proximales, épargne les distales, anti-CCP.</li>
+<li>Spondyloarthrite : homme jeune, HLA-B27, sacro-iliite, enthésites, dactylite, uvéite.</li>
+<li>Ostéomyélite de l'enfant : métaphysaire, près du genou et loin du coude, S. aureus, radiographie normale au début.</li>
+<li>Infection sur matériel : biofilm, prélèvements profonds multiples, ablation du matériel le plus souvent.</li>
+<li>Phlegmon des gaines : les trois signes de Kanavel, urgence chirurgicale.</li>
+<li>Coxarthrose : douleur inguinale, limitation précoce de la rotation interne.</li>
+<li>Fracture de l'extrémité supérieure du fémur : membre raccourci, en rotation externe et adduction.</li>
+<li>Hémarthrose immédiate du genou : rupture du ligament croisé antérieur jusqu'à preuve du contraire ; test de Lachman.</li>
+<li>Extension active impossible du genou : appareil extenseur rompu ou rotule fracturée.</li>
+<li>Épaule : Jobe pour le supra-épineux, Patte pour l'infra-épineux, Gerber pour le subscapulaire.</li>
+<li>Luxation d'épaule : chercher le nerf axillaire avant et après réduction.</li>
+<li>Radial = main tombante ; médian = main de prédicateur et amyotrophie thénarienne ; ulnaire = griffe et signe de Froment.</li>
+<li>L5 = relèvement du pied, pas de réflexe ; S1 = flexion plantaire, réflexe achilléen.</li>
+<li>Steppage : atteinte de L5 ou du nerf fibulaire commun ; l'abduction de hanche fait la différence.</li>
+<li>Syndrome de la queue de cheval : anesthésie en selle et troubles sphinctériens — urgence absolue.</li>
+<li>Syndrome des loges : douleur disproportionnée, majorée à l'étirement passif, pouls conservés ; aponévrotomie.</li>
+<li>Fracture ouverte : urgence, parage, antibiotiques, vaccination antitétanique.</li>
+<li>Salter-Harris I à V : plus le chiffre est élevé, plus le risque d'épiphysiodèse est grand.</li>
+<li>Boiterie fébrile de l'enfant : éliminer arthrite septique et ostéomyélite avant tout.</li>
+<li>Douleur de genou de l'adolescent : examiner la hanche (épiphysiolyse fémorale supérieure).</li>
+<li>Polytraumatisé : A, B, C, D, E ; triade létale hypothermie-acidose-coagulopathie ; damage control.</li>
+<li>Toute fracture ou luxation : examen neurovasculaire en aval, noté, avant et après toute manœuvre.</li>
+</ol></div><div class="ft"><span>Prérequis · appareil locomoteur — le socle du module</span><span>page 21 / 21</span></div></div></div><script src="view.js"></script></body></html>

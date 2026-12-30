@@ -1,0 +1,1474 @@
+[
+ {
+  "id": "pre-immuno",
+  "s": "immuno",
+  "t": "Prérequis · la synthèse d'immunologie fondamentale du S1",
+  "n": 32,
+  "w": 794,
+  "ph": [
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123
+  ],
+  "q": [
+   "q/pre-immuno.html#pre-immuno"
+  ],
+  "nq": 31,
+  "d": "à lire avant le 8 février 2027"
+ },
+ {
+  "id": "pre-bacterio",
+  "s": "bacterio",
+  "t": "Prérequis · la bactérie, le diagnostic et les antibiotiques",
+  "n": 20,
+  "w": 794,
+  "ph": [
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123
+  ],
+  "q": [
+   "q/pre-bacterio.html#pre-bacterio"
+  ],
+  "nq": 30,
+  "d": "à lire avant le 8 février 2027"
+ },
+ {
+  "id": "pre-locomoteur",
+  "s": "locomoteur",
+  "t": "Prérequis · os, articulation, nerf et sémiologie",
+  "n": 21,
+  "w": 794,
+  "ph": [
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123
+  ],
+  "q": [
+   "q/pre-locomoteur.html#pre-locomoteur"
+  ],
+  "nq": 30,
+  "d": "à lire avant le 24 février 2027"
+ },
+ {
+  "id": "pre-endocrino",
+  "s": "endocrino",
+  "t": "Prérequis · hormones, axes, glandes et nutrition",
+  "n": 20,
+  "w": 794,
+  "ph": [
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123
+  ],
+  "q": [
+   "q/pre-endocrino.html#pre-endocrino"
+  ],
+  "nq": 30,
+  "d": "à lire avant le 2 avril 2027"
+ },
+ {
+  "id": "pre-anat",
+  "s": "anat",
+  "t": "Prérequis · la boîte à outils d'anatomie générale et régionale",
+  "n": 20,
+  "w": 794,
+  "ph": [
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123
+  ],
+  "q": [
+   "q/pre-anat.html#pre-anat"
+  ],
+  "nq": 30,
+  "d": "à lire avant le 12 février 2027"
+ },
+ {
+  "id": "pre-neurosc",
+  "s": "neurosc",
+  "t": "Prérequis · neurone, synapse, neurotransmission et explorations",
+  "n": 20,
+  "w": 794,
+  "ph": [
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123
+  ],
+  "q": [
+   "q/pre-neurosc.html#pre-neurosc"
+  ],
+  "nq": 30,
+  "d": "à lire avant le début de l'EC"
+ },
+ {
+  "id": "pre-cardio",
+  "s": "cardio",
+  "t": "Prérequis · ce qu’il faut savoir avant le module",
+  "n": 24,
+  "w": 794,
+  "ph": [
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123,
+   1123
+  ],
+  "q": [
+   "q/pre-cardio.html#pre-cardio"
+  ],
+  "nq": 30,
+  "d": "à lire avant le 12 janvier 2027"
+ },
+ {
+  "id": "cardio-1",
+  "s": "cardio",
+  "t": "Séminaire 1 · Anatomie du cœur, cycle cardiaque, circulation et échanges capillaires",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 12 janvier 2027 · Pr G. Lemesle"
+ },
+ {
+  "id": "cardio-2",
+  "s": "cardio",
+  "t": "Séminaire 1 · Physiologie cellulaire, potentiel d’action et physiopathologie des troubles du rythme",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 12 janvier 2027 · Pr S. Ninni"
+ },
+ {
+  "id": "cardio-3",
+  "s": "cardio",
+  "t": "Séminaire 2 · Physiopathologie de la plaque d’athérosclérose",
+  "q": [],
+  "nq": 0,
+  "d": "jeudi 14 janvier 2027 · Pr G. Lemesle"
+ },
+ {
+  "id": "cardio-4",
+  "s": "cardio",
+  "t": "Séminaire 2 · Épidémiologie, facteurs de risque et risque cardiovasculaire global",
+  "q": [],
+  "nq": 0,
+  "d": "jeudi 14 janvier 2027 · Pr C. Bauters"
+ },
+ {
+  "id": "cardio-5",
+  "s": "cardio",
+  "t": "Séminaire 2 · Les dyslipidémies",
+  "q": [],
+  "nq": 0,
+  "d": "jeudi 14 janvier 2027 · Dr P. Benlian"
+ },
+ {
+  "id": "cardio-6",
+  "s": "cardio",
+  "t": "Séminaire 2 · Pharmacologie : traitements du LDLc et des triglycérides",
+  "q": [],
+  "nq": 0,
+  "d": "jeudi 14 janvier 2027 · Dr S. Gautier"
+ },
+ {
+  "id": "cardio-7",
+  "s": "cardio",
+  "t": "Séminaire 2 bis · Physiologie de la régulation de la pression artérielle",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 20 janvier 2027 · Dr G. Ledieu"
+ },
+ {
+  "id": "cardio-8",
+  "s": "cardio",
+  "t": "Séminaire 2 bis · Mesure de la pression artérielle, épidémiologie, diagnostic et stratégies thérapeutiques",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 20 janvier 2027 · Pr C. Mounier-Vehier"
+ },
+ {
+  "id": "cardio-9",
+  "s": "cardio",
+  "t": "Séminaire 3 · Hémostase primaire",
+  "q": [],
+  "nq": 0,
+  "d": "jeudi 21 janvier 2027 · Dr A. Rauch"
+ },
+ {
+  "id": "cardio-10",
+  "s": "cardio",
+  "t": "Séminaire 3 · Coagulation normale et ses explorations",
+  "q": [],
+  "nq": 0,
+  "d": "jeudi 21 janvier 2027 · Dr A. Rauch"
+ },
+ {
+  "id": "cardio-11",
+  "s": "cardio",
+  "t": "Séminaire 3 · Antiagrégants, anticoagulants (héparines, AVK, AOD) et thrombolytiques",
+  "q": [],
+  "nq": 0,
+  "d": "jeudi 21 janvier 2027 · Dr S. Gautier"
+ },
+ {
+  "id": "cardio-12",
+  "s": "cardio",
+  "t": "Séminaire 4 · Insuffisance cardiaque : physiopathologie, sémiologie, causes et traitement",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 27 janvier 2027 · Pr N. Lamblin"
+ },
+ {
+  "id": "cardio-13",
+  "s": "cardio",
+  "t": "Séminaire 4 · Séméiologie des états de choc",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 27 janvier 2027 · Pr S. Preau"
+ },
+ {
+  "id": "cardio-14",
+  "s": "cardio",
+  "t": "Séminaire 5 · Électrocardiogramme : enregistrement, ECG normal et pathologique",
+  "q": [],
+  "nq": 0,
+  "d": "jeudi 28 janvier 2027 · Pr S. Ninni"
+ },
+ {
+  "id": "cardio-15",
+  "s": "cardio",
+  "t": "Séminaire 5 · Séméiologie et exploration des syncopes et lipothymies",
+  "q": [],
+  "nq": 0,
+  "d": "jeudi 28 janvier 2027 · Pr D. Klug"
+ },
+ {
+  "id": "cardio-16",
+  "s": "cardio",
+  "t": "Séminaire 4 bis · Arrêt cardiaque",
+  "q": [],
+  "nq": 0,
+  "d": "jeudi 28 janvier 2027 · Pr E. Wiel"
+ },
+ {
+  "id": "cardio-17",
+  "s": "cardio",
+  "t": "Séminaire 6 · Séméiologie des valvulopathies et exploration des souffles de l’adulte",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 2 février 2027 · Pr E. Van Belle"
+ },
+ {
+  "id": "cardio-18",
+  "s": "cardio",
+  "t": "Séminaire 6 · Souffles cardiaques et pathologies cardiovasculaires de l’enfant",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 2 février 2027 · Pr F. Godart"
+ },
+ {
+  "id": "cardio-19",
+  "s": "cardio",
+  "t": "Séminaire 6 · Pathologies de la valve aortique : RAo et IAo",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 2 février 2027 · Pr A. Vincentelli"
+ },
+ {
+  "id": "cardio-20",
+  "s": "cardio",
+  "t": "Séminaire 6 · Pathologies des valves mitrale et tricuspide : RM, IM et IT",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 2 février 2027 · Pr A. Coisne"
+ },
+ {
+  "id": "cardio-21",
+  "s": "cardio",
+  "t": "Séminaire 7 · Séméiologie des douleurs thoraciques (angor, péricardite, dissection aortique)",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 3 février 2027 · Pr G. Lemesle"
+ },
+ {
+  "id": "cardio-22",
+  "s": "cardio",
+  "t": "Séminaire 7 · Examens complémentaires dans la maladie coronaire, dépistage de l’ischémie",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 3 février 2027 · Pr G. Lemesle"
+ },
+ {
+  "id": "cardio-23",
+  "s": "cardio",
+  "t": "Séminaire 7 · Séméiologie de l’embolie pulmonaire",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 3 février 2027 · Pr A. Scherpereel"
+ },
+ {
+  "id": "cardio-24",
+  "s": "cardio",
+  "t": "Séminaire 2 ter · Pharmacologie : IEC, ARA II, bêtabloquants et inhibiteurs calciques",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 3 février 2027 · Dr S. Gautier"
+ },
+ {
+  "id": "cardio-25",
+  "s": "cardio",
+  "t": "Séminaire 2 ter · Pharmacologie : bêtabloquants et diurétiques",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 3 février 2027 · Dr S. Gautier"
+ },
+ {
+  "id": "cardio-26",
+  "s": "cardio",
+  "t": "Séminaire 8 · Séméiologie des pathologies veineuses",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 5 février 2027 · Dr C. Yelnick"
+ },
+ {
+  "id": "cardio-27",
+  "s": "cardio",
+  "t": "Séminaire 8 · Séméiologie des pathologies artérielles : anévrysme de l’aorte, ischémies de membre",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 5 février 2027 · Dr T. Mesnard"
+ },
+ {
+  "id": "cardio-28",
+  "s": "cardio",
+  "t": "Séminaire 8 · Imagerie et explorations vasculaires",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 5 février 2027 · Dr B. Longère"
+ },
+ {
+  "id": "cardio-29",
+  "s": "cardio",
+  "t": "Séminaire 5 bis · Séméiologie et exploration des palpitations",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 5 février 2027 · Dr A. Tazibet"
+ },
+ {
+  "id": "loco-1",
+  "s": "locomoteur",
+  "t": "Séminaire 1 · Séméiologie articulaire : épanchements, douleurs nociplastiques, sacro-iliaques",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 24 février 2027 · Pr J. Paccou"
+ },
+ {
+  "id": "loco-2",
+  "s": "locomoteur",
+  "t": "Séminaire 1 · Sémiologie radiologique de la pathologie articulaire",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 24 février 2027 · Pr A. Cotten"
+ },
+ {
+  "id": "loco-3",
+  "s": "locomoteur",
+  "t": "Séminaire 1 · Séméiologie des rhumatismes inflammatoires (goutte, polyarthrite rhumatoïde)",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 26 février 2027 · Dr J. Letarouilly"
+ },
+ {
+  "id": "loco-4",
+  "s": "locomoteur",
+  "t": "Séminaire 1 · Histologie osseuse",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 26 février 2027 · Pr C.-A. Maurage"
+ },
+ {
+  "id": "loco-5",
+  "s": "locomoteur",
+  "t": "Séminaire 1 · Sémiologie osseuse, remodelage osseux et principales maladies osseuses",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 26 février 2027 · Pr B. Cortet"
+ },
+ {
+  "id": "loco-6",
+  "s": "locomoteur",
+  "t": "Séminaire 2 · Sémiologie du genou",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 mars 2027 · Pr G. Pasquier"
+ },
+ {
+  "id": "loco-7",
+  "s": "locomoteur",
+  "t": "Séminaire 2 · Sémiologie de la cheville et du pied",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 mars 2027 · Dr M. Amouyel"
+ },
+ {
+  "id": "loco-8",
+  "s": "locomoteur",
+  "t": "Séminaire 2 · Traitements pharmacologiques de la douleur en rhumatologie et orthopédie",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 mars 2027 · Dr T. Ouk"
+ },
+ {
+  "id": "loco-9",
+  "s": "locomoteur",
+  "t": "Séminaire 2 · Sémiologie de la paralysie du membre inférieur",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 mars 2027 · Dr Dartus"
+ },
+ {
+  "id": "loco-10",
+  "s": "locomoteur",
+  "t": "Séminaire 3 · Sémiologie de l’épaule",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 10 mars 2027 · Dr M. Amouyel"
+ },
+ {
+  "id": "loco-11",
+  "s": "locomoteur",
+  "t": "Séminaire 3 · Séméiologie de la main et du coude",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 10 mars 2027 · Dr Saab"
+ },
+ {
+  "id": "loco-12",
+  "s": "locomoteur",
+  "t": "Séminaire 3 · Sémiologie de la paralysie du membre supérieur",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 10 mars 2027 · Dr Saab"
+ },
+ {
+  "id": "loco-13",
+  "s": "locomoteur",
+  "t": "Séminaire 4 · Séméiologie de l’urgence du polytraumatisé",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 16 mars 2027 · Pr C. Chantelot"
+ },
+ {
+  "id": "loco-14",
+  "s": "locomoteur",
+  "t": "Séminaire 4 · Séméiologie ostéoarticulaire de l’enfant et de l’adolescent",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 16 mars 2027 · Dr Mainard"
+ },
+ {
+  "id": "loco-15",
+  "s": "locomoteur",
+  "t": "Séminaire 4 · Mises au point : dossiers",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 16 mars 2027 · Dr Mainard"
+ },
+ {
+  "id": "loco-16",
+  "s": "locomoteur",
+  "t": "Séminaire 4 · Sémiologie radiologique de l’enfant",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 16 mars 2027 · Pr N. Boutry"
+ },
+ {
+  "id": "loco-17",
+  "s": "locomoteur",
+  "t": "Séminaire 5 · Sémiologie radiologique du rachis (radiographie, scanner, IRM)",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 17 mars 2027 · Pr X. Demondion"
+ },
+ {
+  "id": "loco-18",
+  "s": "locomoteur",
+  "t": "Séminaire 5 · Histologie et pathologie de la consolidation osseuse",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 17 mars 2027 · Pr Aubert"
+ },
+ {
+  "id": "loco-19",
+  "s": "locomoteur",
+  "t": "Séminaire 5 · Explorations électrophysiologiques",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 17 mars 2027 · Dr H. Cassim"
+ },
+ {
+  "id": "loco-20",
+  "s": "locomoteur",
+  "t": "Séminaire 6 · Sémiologie radiologique des fractures",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 30 mars 2027 · Pr X. Demondion"
+ },
+ {
+  "id": "loco-21",
+  "s": "locomoteur",
+  "t": "Séminaire 6 · Séméiologie du panaris, du phlegmon et des autres infections de la main",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 30 mars 2027 · Pr H. Migaud"
+ },
+ {
+  "id": "loco-22",
+  "s": "locomoteur",
+  "t": "Séminaire 6 · Germes rencontrés et traitement médical des infections osseuses",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 30 mars 2027 · Dr S. Gautier"
+ },
+ {
+  "id": "loco-23",
+  "s": "locomoteur",
+  "t": "Séminaire 6 · Séméiologie articulaire : affections mécaniques et inflammatoires",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 30 mars 2027 · Dr C. Guillot"
+ },
+ {
+  "id": "loco-24",
+  "s": "locomoteur",
+  "t": "Séminaire 6 · Sémiologie de la fracture d’os long",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 30 mars 2027 · Pr Putman"
+ },
+ {
+  "id": "loco-25",
+  "s": "locomoteur",
+  "t": "Séminaire 7 · Anatomopathologie des principaux types de tumeurs osseuses",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 31 mars 2027 · Pr Aubert"
+ },
+ {
+  "id": "loco-26",
+  "s": "locomoteur",
+  "t": "Séminaire 7 · Sémiologie radiologique des tumeurs et pathologies osseuses",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 31 mars 2027 · Pr X. Demondion"
+ },
+ {
+  "id": "loco-27",
+  "s": "locomoteur",
+  "t": "Séminaire 7 · Pathologie osseuse en médecine nucléaire",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 31 mars 2027 · Dr Delaby"
+ },
+ {
+  "id": "loco-28",
+  "s": "locomoteur",
+  "t": "Séminaire 7 · Examen sémiologique des affections rachidiennes",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 31 mars 2027 · Dr J. Letarouilly"
+ },
+ {
+  "id": "loco-29",
+  "s": "locomoteur",
+  "t": "Séminaire 2 bis · Sémiologie de la hanche",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 31 mars 2027 · Pr J. Girard"
+ },
+ {
+  "id": "immuno-1",
+  "s": "immuno",
+  "t": "Mécanismes de la tolérance immunitaire",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 8 février 2027 · Dr A. Collet"
+ },
+ {
+  "id": "immuno-2",
+  "s": "immuno",
+  "t": "Physiopathologie des maladies auto-immunes ; stratégies d’exploration",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 8 février 2027 · Dr A. Collet"
+ },
+ {
+  "id": "immuno-3",
+  "s": "immuno",
+  "t": "Déficits immunitaires primitifs : immunité innée, humorale, cellulaire",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 10 février 2027 · Pr G. Lefèvre"
+ },
+ {
+  "id": "immuno-4",
+  "s": "immuno",
+  "t": "Immunologie de l’infection VIH",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 15 février 2027 · Pr G. Lefèvre"
+ },
+ {
+  "id": "immuno-5",
+  "s": "immuno",
+  "t": "Vieillissement et système immunitaire",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 15 février 2027 · Pr G. Lefèvre"
+ },
+ {
+  "id": "immuno-6",
+  "s": "immuno",
+  "t": "Immunologie de la vaccination",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 15 février 2027 · Pr G. Lefèvre"
+ },
+ {
+  "id": "immuno-7",
+  "s": "immuno",
+  "t": "Hypersensibilités",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 16 février 2027 · Pr S. Dubucquoi"
+ },
+ {
+  "id": "immuno-8",
+  "s": "immuno",
+  "t": "Mécanismes des rejets de greffe d’organe ; allogreffe de cellules souches hématopoïétiques",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 19 février 2027 · Pr S. Dubucquoi"
+ },
+ {
+  "id": "immuno-9",
+  "s": "immuno",
+  "t": "Immunosurveillance anti-tumorale et mécanismes d’échappement",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 19 février 2027 · Pr S. Dubucquoi"
+ },
+ {
+  "id": "immuno-10",
+  "s": "immuno",
+  "t": "Immunologie de la grossesse",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 19 février 2027 · Pr S. Dubucquoi"
+ },
+ {
+  "id": "immuno-11",
+  "s": "immuno",
+  "t": "Immuno-intervention : Ig polyvalentes, anticorps thérapeutiques, immunosuppresseurs",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 24 février 2027 · Pr G. Lefèvre"
+ },
+ {
+  "id": "immuno-12",
+  "s": "immuno",
+  "t": "Séance de révision",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 9 avril 2027 · Pr S. Dubucquoi, Pr G. Lefèvre, Dr A. Collet"
+ },
+ {
+  "id": "bact-1",
+  "s": "bacterio",
+  "t": "Bactérie, bactérie pathogène et leur identification",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 8 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-2",
+  "s": "bacterio",
+  "t": "Les bactéries clefs des infections cutanéomuqueuses communautaires",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 8 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-3",
+  "s": "bacterio",
+  "t": "Les bactéries clefs des infections respiratoires communautaires",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 8 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-4",
+  "s": "bacterio",
+  "t": "Les bactéries clefs des infections ORL communautaires",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 8 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-5",
+  "s": "bacterio",
+  "t": "La bactérie responsable de la tuberculose",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 8 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-6",
+  "s": "bacterio",
+  "t": "Les bactéries clefs des infections neuro-méningées communautaires",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 8 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-7",
+  "s": "bacterio",
+  "t": "Les bactéries clefs des infections materno-fœtales",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 8 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-8",
+  "s": "bacterio",
+  "t": "Les bactéries clefs des infections urinaires communautaires",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 8 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-9",
+  "s": "bacterio",
+  "t": "Les bactéries clefs des infections digestives communautaires",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 février 2027 · Dr R. Le Guern"
+ },
+ {
+  "id": "bact-10",
+  "s": "bacterio",
+  "t": "La bactérie clef de la diarrhée nosocomiale",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 février 2027 · Dr R. Le Guern"
+ },
+ {
+  "id": "bact-11",
+  "s": "bacterio",
+  "t": "Les bactéries clefs des bactériémies et endocardites",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 février 2027 · Dr R. Le Guern"
+ },
+ {
+  "id": "bact-12",
+  "s": "bacterio",
+  "t": "Les bactéries responsables d’infections sexuellement transmissibles",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 février 2027 · Dr R. Le Guern"
+ },
+ {
+  "id": "bact-13",
+  "s": "bacterio",
+  "t": "Les bactéries anaérobies et les suppurations",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 février 2027 · Dr M. Titecat"
+ },
+ {
+  "id": "bact-14",
+  "s": "bacterio",
+  "t": "Les bactéries clefs des infections ostéo-articulaires communautaires",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 février 2027 · Dr M. Titecat"
+ },
+ {
+  "id": "bact-15",
+  "s": "bacterio",
+  "t": "Les bactéries clefs responsables de zoonoses",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 9 février 2027 · Dr M. Titecat"
+ },
+ {
+  "id": "bact-16",
+  "s": "bacterio",
+  "t": "Microbiote et santé humaine",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 10 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-17",
+  "s": "bacterio",
+  "t": "Les antibiotiques et les bactéries multirésistantes",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 10 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-18",
+  "s": "bacterio",
+  "t": "Prévention des infections par l’hygiène",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 12 février 2027 · Dr R. Le Guern"
+ },
+ {
+  "id": "bact-19",
+  "s": "bacterio",
+  "t": "Prévention des infections par les vaccins",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 12 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-20",
+  "s": "bacterio",
+  "t": "Examen cytobactériologique des urines",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 17 février 2027 · Dr M. Titecat"
+ },
+ {
+  "id": "bact-21",
+  "s": "bacterio",
+  "t": "Examen cytobactériologique du liquide céphalorachidien",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 17 février 2027 · Dr M. Titecat"
+ },
+ {
+  "id": "bact-22",
+  "s": "bacterio",
+  "t": "Antibiogramme",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 19 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-23",
+  "s": "bacterio",
+  "t": "Hémocultures",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 19 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "bact-24",
+  "s": "bacterio",
+  "t": "Examen cytobactériologique des expectorations",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 19 février 2027 · Pr R. Dessein"
+ },
+ {
+  "id": "endo-1",
+  "s": "endocrino",
+  "t": "Séminaire 1 · Histo-embryologie de l’appareil hypothalamo-hypophysaire",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 2 avril 2027 · Dr A.-L. Barbotin"
+ },
+ {
+  "id": "endo-2",
+  "s": "endocrino",
+  "t": "Séminaire 1 · Physiologie des axes hypothalamo-hypophysaires et des rythmes",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 2 avril 2027 · Dr S. Demoulin"
+ },
+ {
+  "id": "endo-3",
+  "s": "endocrino",
+  "t": "Séminaire 1 · Biochimie des neurohormones et des hormones antéhypophysaires",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 2 avril 2027 · Pr P. Pigny"
+ },
+ {
+  "id": "endo-4",
+  "s": "endocrino",
+  "t": "Séminaire 1 · Séméiologie de l’hypophyse normale et pathologique",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 2 avril 2027 · Dr S. Espiard"
+ },
+ {
+  "id": "endo-5",
+  "s": "endocrino",
+  "t": "Séminaire 2 · Histo-embryologie de la surrénale",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 5 avril 2027 · Dr A.-L. Barbotin"
+ },
+ {
+  "id": "endo-6",
+  "s": "endocrino",
+  "t": "Séminaire 2 · Biochimie des hormones cortico- et médullo-surrénaliennes",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 5 avril 2027 · Pr P. Pigny"
+ },
+ {
+  "id": "endo-7",
+  "s": "endocrino",
+  "t": "Séminaire 2 · Séméiologie des surrénales normales et pathologiques",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 5 avril 2027 · Dr S. Espiard"
+ },
+ {
+  "id": "endo-8",
+  "s": "endocrino",
+  "t": "Séminaire 2 · Pharmacologie des corticoïdes",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 5 avril 2027 · Dr T. Ouk"
+ },
+ {
+  "id": "endo-9",
+  "s": "endocrino",
+  "t": "Séminaire 3 · Histo-embryologie du pancréas",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 6 avril 2027 · Dr A. Boursier"
+ },
+ {
+  "id": "endo-10",
+  "s": "endocrino",
+  "t": "Séminaire 3 · Physiologie du pancréas endocrine",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 6 avril 2027 · Dr S. Demoulin"
+ },
+ {
+  "id": "endo-11",
+  "s": "endocrino",
+  "t": "Séminaire 3 · Biochimie des hormones pancréatiques",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 6 avril 2027 · Pr P. Pigny"
+ },
+ {
+  "id": "endo-12",
+  "s": "endocrino",
+  "t": "Séminaire 3 · Séméiologie et dysfonctions du pancréas : l’exemple du diabète",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 6 avril 2027 · Dr E. Gnana"
+ },
+ {
+  "id": "endo-13",
+  "s": "endocrino",
+  "t": "Séminaire 3 · Pharmacologie des antidiabétiques oraux et des insulines",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 6 avril 2027 · Dr T. Ouk"
+ },
+ {
+  "id": "endo-14",
+  "s": "endocrino",
+  "t": "Séminaire 4 · Histo-embryologie de la thyroïde et des parathyroïdes",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 7 avril 2027 · Dr A. Boursier"
+ },
+ {
+  "id": "endo-15",
+  "s": "endocrino",
+  "t": "Séminaire 4 · Physiologie de la thyroïde",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 7 avril 2027 · Dr S. Demoulin"
+ },
+ {
+  "id": "endo-16",
+  "s": "endocrino",
+  "t": "Séminaire 4 · Biochimie des hormones thyroïdiennes",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 7 avril 2027 · Pr P. Pigny"
+ },
+ {
+  "id": "endo-17",
+  "s": "endocrino",
+  "t": "Séminaire 4 · Séméiologie et pathologie de la thyroïde",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 7 avril 2027 · Dr E. Kamand"
+ },
+ {
+  "id": "endo-18",
+  "s": "endocrino",
+  "t": "Séminaire 4 · Exploration radiologique de la thyroïde et des parathyroïdes",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 7 avril 2027 · Pr D. Huglo"
+ },
+ {
+  "id": "endo-19",
+  "s": "endocrino",
+  "t": "Séminaire 5 · Biochimie du métabolisme phosphocalcique",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 12 avril 2027 · Pr P. Pigny"
+ },
+ {
+  "id": "endo-20",
+  "s": "endocrino",
+  "t": "Séminaire 5 · Physiologie des parathyroïdes",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 12 avril 2027 · Dr S. Demoulin"
+ },
+ {
+  "id": "endo-21",
+  "s": "endocrino",
+  "t": "Séminaire 5 · Séméiologie et dysfonctions des parathyroïdes",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 12 avril 2027 · Dr A. Danais"
+ },
+ {
+  "id": "endo-22",
+  "s": "endocrino",
+  "t": "Séminaire 5 · Pharmacologie du métabolisme phosphocalcique, des hormones thyroïdiennes et de l’iode",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 12 avril 2027 · Dr T. Ouk"
+ },
+ {
+  "id": "endo-23",
+  "s": "endocrino",
+  "t": "Séminaire 6 · Embryologie et histologie de l’appareil génital féminin",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 14 avril 2027 · Dr A. Boursier"
+ },
+ {
+  "id": "endo-24",
+  "s": "endocrino",
+  "t": "Séminaire 6 · Biochimie de l’ovaire endocrine",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 14 avril 2027 · Pr P. Pigny"
+ },
+ {
+  "id": "endo-25",
+  "s": "endocrino",
+  "t": "Séminaire 6 · Physiologie de la reproduction féminine",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 14 avril 2027 · Pr S. Catteau-Jonard"
+ },
+ {
+  "id": "endo-26",
+  "s": "endocrino",
+  "t": "Séminaire 6 · Séméiologie de l’ovaire normal et pathologique",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 14 avril 2027 · Pr S. Catteau-Jonard"
+ },
+ {
+  "id": "endo-27",
+  "s": "endocrino",
+  "t": "Séminaire 6 · Pharmacologie des contraceptifs et du traitement de la ménopause",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 14 avril 2027 · Pr S. Catteau-Jonard"
+ },
+ {
+  "id": "endo-28",
+  "s": "endocrino",
+  "t": "Séminaire 6 · Séméiologie du développement staturo-pondéral",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 14 avril 2027 · Dr M. Aumar"
+ },
+ {
+  "id": "endo-29",
+  "s": "endocrino",
+  "t": "Séminaire 7 · Embryologie et histologie de l’appareil génital masculin",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 16 avril 2027 · Dr A.-L. Barbotin"
+ },
+ {
+  "id": "endo-30",
+  "s": "endocrino",
+  "t": "Séminaire 7 · Biochimie du testicule endocrine",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 16 avril 2027 · Pr P. Pigny"
+ },
+ {
+  "id": "endo-31",
+  "s": "endocrino",
+  "t": "Séminaire 7 · Physiologie de la reproduction masculine",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 16 avril 2027 · Dr G. Robin"
+ },
+ {
+  "id": "endo-32",
+  "s": "endocrino",
+  "t": "Séminaire 7 · Séméiologie du testicule normal et pathologique",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 16 avril 2027 · Dr G. Robin"
+ },
+ {
+  "id": "endo-33",
+  "s": "endocrino",
+  "t": "Séminaire 7 · Pharmacologie des androgènes",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 16 avril 2027 · Dr G. Robin"
+ },
+ {
+  "id": "endo-34",
+  "s": "endocrino",
+  "t": "Séminaire 8 · Physiologie et séméiologie de la sexualité féminine",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 19 avril 2027 · Dr C. Martin"
+ },
+ {
+  "id": "endo-35",
+  "s": "endocrino",
+  "t": "Séminaire 8 · Physiologie et séméiologie de la sexualité masculine",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 19 avril 2027 · Dr G. Robin"
+ },
+ {
+  "id": "endo-36",
+  "s": "endocrino",
+  "t": "Séminaire 8 · Physiologie de la puberté et de la croissance",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 19 avril 2027 · Dr S. Demoulin"
+ },
+ {
+  "id": "endo-37",
+  "s": "endocrino",
+  "t": "Séminaire 8 · Physiologie de la cortico- et de la médullo-surrénale",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 19 avril 2027 · Dr S. Demoulin"
+ },
+ {
+  "id": "endo-38",
+  "s": "endocrino",
+  "t": "Séminaire 8 · Imagerie du sein et du pelvis féminin",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 19 avril 2027 · Dr E. Roman"
+ },
+ {
+  "id": "endo-39",
+  "s": "endocrino",
+  "t": "Séminaire 9 · Physiologie et séméiologie de la grossesse et de l’accouchement",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 20 avril 2027 · Pr D. Subtil"
+ },
+ {
+  "id": "endo-40",
+  "s": "endocrino",
+  "t": "Séminaire 9 · Pharmacologie de la motricité utérine, déclenchement et tocolyse",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 20 avril 2027 · Pr S. Gautier"
+ },
+ {
+  "id": "endo-41",
+  "s": "endocrino",
+  "t": "Séminaire 9 · Physiologie et séméiologie du sein normal et pathologique",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 20 avril 2027 · Dr Y. Kerbage"
+ },
+ {
+  "id": "endo-42",
+  "s": "endocrino",
+  "t": "Séminaire 9 · Histologie du sein",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 20 avril 2027 · Dr A. Boursier"
+ },
+ {
+  "id": "endo-43",
+  "s": "endocrino",
+  "t": "Séminaire 10 · Séméiologie de l’obésité, physiologie de la nutrition et régulation du comportement alimentaire",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 21 avril 2027 · Dr F. Vandamme"
+ },
+ {
+  "id": "endo-44",
+  "s": "endocrino",
+  "t": "Séminaire 10 · Catégories d’aliments",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 21 avril 2027 · Pr F. Tessier"
+ },
+ {
+  "id": "endo-45",
+  "s": "endocrino",
+  "t": "Séminaire 10 · Apports recommandés chez l’enfant et chez l’adulte",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 21 avril 2027 · Pr F. Tessier"
+ },
+ {
+  "id": "endo-46",
+  "s": "endocrino",
+  "t": "Séminaire 10 · Utilisation des substrats énergétiques",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 21 avril 2027 · Pr F. Tessier"
+ },
+ {
+  "id": "endo-47",
+  "s": "endocrino",
+  "t": "Séminaire 11 · Dépense énergétique",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 23 avril 2027 · Pr D. Seguy"
+ },
+ {
+  "id": "endo-48",
+  "s": "endocrino",
+  "t": "Séminaire 11 · Activité physique et santé",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 23 avril 2027 · Pr D. Seguy"
+ },
+ {
+  "id": "endo-49",
+  "s": "endocrino",
+  "t": "Séminaire 11 · Composition corporelle",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 23 avril 2027 · Pr D. Seguy"
+ },
+ {
+  "id": "endo-50",
+  "s": "endocrino",
+  "t": "Séminaire 11 · Séméiologie de la dénutrition",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 23 avril 2027 · Pr D. Seguy"
+ },
+ {
+  "id": "anat-1",
+  "s": "anat",
+  "t": "Séance 1 · Anatomie 2 (8h – 10h)",
+  "q": [],
+  "nq": 0,
+  "d": "vendredi 12 février 2027 · Dr M. Herteleer"
+ },
+ {
+  "id": "anat-2",
+  "s": "anat",
+  "t": "Séance 2 · Anatomie 2 (11h – 13h)",
+  "q": [],
+  "nq": 0,
+  "d": "lundi 15 février 2027 · Dr M. Herteleer"
+ },
+ {
+  "id": "anat-3",
+  "s": "anat",
+  "t": "Séance 3 · Anatomie 2 (10h – 12h)",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 16 février 2027 · Dr M. Herteleer"
+ },
+ {
+  "id": "anat-4",
+  "s": "anat",
+  "t": "Séance 4 · Anatomie 2 (8h – 10h)",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 17 février 2027 · Dr M. Herteleer"
+ },
+ {
+  "id": "anat-5",
+  "s": "anat",
+  "t": "Séance 5 · Anatomie 2 (10h30 – 12h30)",
+  "q": [],
+  "nq": 0,
+  "d": "mercredi 17 mars 2027 · Dr M. Herteleer"
+ },
+ {
+  "id": "anat-6",
+  "s": "anat",
+  "t": "Séance 6 · Anatomie 2 (8h – 10h)",
+  "q": [],
+  "nq": 0,
+  "d": "mardi 13 avril 2027 · Dr M. Herteleer"
+ },
+ {
+  "id": "neuro-1",
+  "s": "neurosc",
+  "t": "Généralités sur l’organisation et la communication des cellules nerveuses",
+  "q": [],
+  "nq": 0,
+  "d": "semestre 2 · EC15 · M1 Biologie-Santé"
+ },
+ {
+  "id": "neuro-2",
+  "s": "neurosc",
+  "t": "Techniques d’exploration : électrophysiologie, imagerie et comportement",
+  "q": [],
+  "nq": 0,
+  "d": "semestre 2 · EC15 · M1 Biologie-Santé"
+ },
+ {
+  "id": "neuro-3",
+  "s": "neurosc",
+  "t": "Principaux systèmes de neurotransmission et pathologies neurologiques",
+  "q": [],
+  "nq": 0,
+  "d": "semestre 2 · EC15 · M1 Biologie-Santé"
+ }
+]

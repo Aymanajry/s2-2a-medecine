@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S2 2A médecine 2026/2027</title>
+<meta name="claude:search" content="Application de révision qui regroupe des fiches de cours de deuxième année de médecine par matière (biochimie, biologie cellulaire, SSH, imagerie, neurosciences, génétique, parasitologie-mycologie, virologie) avec leurs pages de QCM, une banque de QCM commune pour des examens blancs notés au barème EDN, la liste des questions ratées et un planning de relecture à J+1, J+7 et J+30 synchronisé entre appareils. On choisit une matière, on lit la fiche page par page, on ouvre ses QCM intégrés et on coche sa progression. Fond blanc, titres dorés et touches de noir, cartes de matières, recherche plein texte dans tous les cours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root{color-scheme:light;--bg:#fff;--card:#fff;--ink:#141414;--mute:#5b564c;--line:#e6dfcf;
+--gold:#b8892b;--gold2:#8a6514;--goldl:#f6efdd;--black:#111;
+--serif:"DejaVu Serif","Source Serif 4",Georgia,serif;--sans:"DejaVu Sans","Source Sans 3",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+header.top{background:var(--black);color:#fff;border-bottom:3px solid var(--gold)}
+header.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap;padding-block:8px}
+.brand{font:700 21px/1.1 var(--serif);text-decoration:none;margin-right:auto;color:#d9b45a}
+.brand small{display:block;font:400 13px var(--sans);color:#cfc8b8}
+.sbox{flex:1 1 260px;max-width:420px}
+.sbox input{width:100%;font:16px var(--sans);padding:10px 14px;border-radius:10px;border:1px solid #d9b45a66;background:#ffffff12;color:#fff}
+.sbox input::placeholder{color:#ffffffa0}
+/* accueil */
+.hero{padding:26px 0 30px;border-bottom:1px solid var(--line)}
+.hero h1{font:700 clamp(30px,5vw,48px)/1.05 var(--serif);margin:6px 0 10px;color:var(--gold)}
+.hero p{margin:0;max-width:62ch;color:var(--ink)}
+.stats{display:flex;gap:30px;flex-wrap:wrap;margin-top:22px}
+.stats b{display:block;font:700 32px/1 var(--serif);color:var(--black)}
+.stats span{font-size:14px;color:var(--gold2)}
+.resume{margin-top:22px;display:inline-flex;gap:10px;align-items:center;background:var(--black);color:#d9b45a;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin:26px auto 40px}
+.subj{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;overflow:hidden}
+.subj:hover{border-color:var(--gold)}
+.subj .band{padding:16px 18px 6px}
+.subj h2{font:700 24px/1.15 var(--serif);margin:0;color:var(--gold)}
+.subj .band span{font-size:14px;color:var(--mute)}
+.subj ul{margin:0;padding:8px 18px 6px;list-style:none;font-size:14.5px;color:var(--ink)}
+.subj li{padding:3px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar{height:8px;background:var(--goldl);border-radius:6px;overflow:hidden;margin:8px 18px 16px}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:6px}
+.legend{font-size:13px;color:var(--mute);padding:0 18px 14px;margin-top:-8px}
+/* matière */
+.shead{padding:20px 0 22px;border-bottom:1px solid var(--line)}
+.crumb{font-size:14px;color:var(--gold2);font-weight:700;text-decoration:none}
+.shead h1{font:700 clamp(28px,4.5vw,42px)/1.05 var(--serif);margin:8px 0 4px;color:var(--gold)}
+.shead span{color:var(--mute)}
+.list{margin:18px auto 40px;display:grid;gap:10px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:12px 14px}
+.num{font:700 20px var(--serif);color:var(--gold);text-align:center}
+.row h3{font:700 17.5px/1.25 var(--serif);margin:0}
+.row h3 a{text-decoration:none}
+.row h3 a:hover{color:var(--gold2)}
+.meta{font-size:13.5px;color:var(--mute);margin-top:2px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--gold);background:#fff;color:var(--gold2);text-decoration:none;font-weight:700;font-size:15px}
+.btn.q{background:var(--black);color:#d9b45a;border-color:var(--black)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{font-size:12.5px;padding:2px 9px;border-radius:20px;background:var(--goldl);color:var(--mute)}
+.chip.on{background:var(--gold);color:#fff}
+.chip.rv{background:var(--black);color:#d9b45a}
+@media(max-width:700px){.cbar{position:static!important}.cbar h1{font-size:17px}}
+@media(max-width:640px){.row{grid-template-columns:30px minmax(0,1fr)}.acts{grid-column:1/-1;justify-content:flex-start}}
+/* cours */
+.cbar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:2px solid var(--gold)}
+.cbar .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-block:8px}
+.cbar .ttl{flex:1 1 280px}
+.lexp{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:12px 14px;margin:12px 0}
+.lexp h2{font:700 15px/1.3 var(--serif);color:var(--gold);margin:0 0 2px}
+.lexp .sub{font-size:12px;color:var(--mute);margin:0 0 8px}
+.lexp dl{margin:0;display:grid;gap:7px}
+.lexp dt{font-weight:700;font-size:13.5px}
+.lexp dd{margin:1px 0 0;font-size:13.5px;line-height:1.45;color:var(--ink)}
+.cbar .ttl a{font-size:13.5px;color:var(--gold2);font-weight:700;text-decoration:none}
+.cbar h1{font:700 19px/1.2 var(--serif);margin:2px 0 0;color:var(--gold)}
+.tabs{display:flex;border:1px solid var(--gold);border-radius:11px;padding:3px}
+.tabs a{min-height:40px;display:flex;align-items:center;padding:0 16px;border-radius:8px;text-decoration:none;font-weight:700;color:var(--gold2)}
+.tabs a.on{background:var(--black);color:#d9b45a}
+.status{display:flex;gap:6px;flex-wrap:wrap}
+.tg{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--mute);font-size:14px;font-weight:600}
+.tg[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tg.rv[aria-pressed=true]{background:var(--black);border-color:var(--black);color:#d9b45a}
+.pages{max-width:900px;margin:18px auto 30px;padding:0 10px;display:grid;gap:14px}
+.chunk{position:relative;box-shadow:0 1px 8px #0002;border-radius:4px;overflow:hidden;background:#fff}
+.chunk img{width:100%;height:auto;display:block}.chunk.hv{box-shadow:none;background:none;overflow:visible}.fiche{display:block;width:100%;height:90vh;border:0}
+.pm{position:absolute;left:0;right:0;pointer-events:none;scroll-margin-top:84px}
+.pgn{position:fixed;right:14px;bottom:14px;z-index:6;background:var(--black);color:#d9b45a;border-radius:22px;padding:8px 14px;font-size:14px;font-weight:700;display:flex;gap:8px;align-items:center;border:1px solid var(--gold)}
+.pgn input{width:3.4em;font:16px var(--sans);border-radius:8px;border:0;padding:3px 6px;text-align:center}
+.qzone{max-width:1000px;margin:18px auto 40px;padding:0 10px;display:grid;gap:18px}
+.qzone h2{font:700 18px var(--serif);margin:0 0 -8px;color:var(--gold)}
+.vid{max-width:1280px;margin:18px auto;padding:0 14px}.vid h2{margin:22px 0 10px}.vid video{display:block;width:100%;aspect-ratio:16/9;background:#12121a;border-radius:12px}.vctl{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.vctl button{min-height:44px;padding:0 14px;border:1px solid var(--gold);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}.vctl button.on{background:var(--black);color:#d9b45a;font-weight:700}.eph{display:block;width:100%;aspect-ratio:16/11;border:0;border-radius:12px;background:#071529}.eph.large{position:fixed;inset:0;height:100%!important;aspect-ratio:auto;border-radius:0;z-index:9999}.vmsg{color:var(--mute);font-size:14px}.embed{min-height:200px}.qframe{display:block;width:100%;height:80vh;border:0;border-radius:12px;background:#12121a}html[data-theme=light] .qframe{background:#f7f6fb}html[data-theme=royal] .qframe{background:#2b0a12}
+.embed a{display:inline-block;padding:14px 0;font-weight:700;color:var(--gold2)}
+/* recherche */
+.res{margin:18px auto 40px;display:grid;gap:10px}
+.res h1{color:var(--gold)}
+.hit{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:12px 14px}
+.hit p{margin:4px 0 0;font-size:14.5px;color:var(--mute)}
+.hit mark{background:#f3dfa6;color:#141414;border-radius:3px;padding:0 2px}
+.empty{color:var(--mute);padding:30px 0}
+/* navigation */
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{white-space:nowrap;color:#e9e2cf;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:8px;min-height:40px;display:flex;align-items:center}
+.nav a.on,.nav a:hover{background:#ffffff18;color:#d9b45a}
+.inst{background:#d9b45a;color:#111;border:0;border-radius:10px;font-weight:700;padding:0 14px;min-height:40px}
+/* outils accueil */
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin-top:22px}
+.tool{display:grid;text-decoration:none;background:var(--black);color:#e9e2cf;border-radius:12px;padding:16px 18px;border:1px solid var(--black)}
+.tool b{font:700 34px/1 var(--serif);color:#d9b45a}
+.tool span{font-size:14.5px;margin-top:4px}
+.tool em{font-style:normal;font-weight:700;color:#d9b45a;margin-top:10px;font-size:14.5px}
+.tool.hot{border-color:#d9b45a}
+.sec{font:700 21px var(--serif);color:var(--gold);margin:18px 0 0}
+.tg.pdfl{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}.tg.due{background:var(--goldl);border-color:var(--gold);color:var(--gold2)}
+.qbank{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--goldl);border:1px solid var(--gold);border-radius:12px;padding:14px 16px}
+.qbank b{display:block;font:700 17px var(--serif);color:var(--gold2)}
+.qbank span{font-size:14.5px;color:var(--ink)}
+.angr{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:14px}.angr a{display:block;border:1px solid var(--gold);border-radius:10px;padding:11px 13px;color:var(--ink);text-decoration:none}.angr b{display:block;color:var(--gold2)}.angr span{font-size:13px;color:var(--mute)}
+/* réglages banque */
+.setup{margin:18px auto 40px;display:grid;gap:16px}
+.setup fieldset{border:1px solid var(--line);border-radius:12px;padding:12px 16px 14px;margin:0}
+.setup legend{font:700 16px var(--serif);color:var(--gold2);padding:0 6px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer;font-size:15px}
+.opt:has(input:checked){border-color:var(--gold);background:var(--goldl)}
+.opt input{accent-color:var(--gold2);width:18px;height:18px;margin:0}
+.opt small{color:var(--mute)}
+.go{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.btn.big{min-height:52px;padding:0 26px;font-size:17px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.hist{width:100%;border-collapse:collapse;font-size:14.5px}
+.hist th{background:var(--goldl);color:var(--gold2);text-align:left;padding:8px 10px}
+.hist td{border-bottom:1px solid var(--line);padding:8px 10px}
+/* session de QCM : thème sombre */
+.dark{background:#15141c;color:#ece9f5;min-height:calc(100vh - 63px);padding:18px 0 50px}
+.qwrap{max-width:900px;display:grid;gap:14px}
+.qtop{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.qtop b{display:block;font:700 19px var(--serif);color:#d9b45a}
+.qtop span{font-size:14px;color:#b9b4cc}
+.prog{height:6px;background:#2c2a3a;border-radius:4px;overflow:hidden}.prog i{display:block;height:100%;background:#d9b45a}
+.qcard{background:#1f1e29;border:1px solid #34324a;border-radius:14px;padding:16px 18px}
+.qhead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:#b9b4cc;font-weight:600}
+.qpart{display:inline-block;margin-top:10px;background:#3d3a8c;color:#fff;font:700 13px var(--sans);padding:3px 10px;border-radius:6px}
+.qq{font:700 18px/1.4 var(--serif);margin:10px 0 12px;color:#fff}
+.rapc{border:1px solid #b8892b;border-radius:10px;padding:8px 14px;margin-top:12px;font-size:14.5px;line-height:1.55;overflow-wrap:anywhere}.rapc summary{cursor:pointer;font-weight:700}.rapc ul{padding-left:18px;margin:6px 0}.rapc li{margin:4px 0}.rapc .ch{border-left:3px solid #b8892b;padding:4px 10px}.rapc .pg{font-weight:600}
+.qdef{background:#26243a;border-radius:10px;padding:8px 12px;margin-bottom:12px;font-size:14.5px}
+.qdef summary{cursor:pointer;color:#c9c3f2;font-weight:700}
+.items{display:grid;gap:8px}
+.ib{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:#272636;border:1px solid #3a3850;color:#ece9f5;border-radius:10px;padding:10px 12px;min-height:48px;font-size:15.5px;line-height:1.45}
+.ib[aria-pressed=true]{background:#3d3a8c;border-color:#8c86e0}
+.ib:disabled{cursor:default}
+.lt{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#ffffff14;font-weight:700;font-size:14px}
+.ib[aria-pressed=true] .lt{background:#d9b45a;color:#111}
+.it{flex:1}
+.vf{flex:none;font-size:12px;font-weight:700;padding:3px 8px;border-radius:6px;align-self:center}
+.vf.v{background:#1d7a52;color:#fff}.vf.f{background:#7a2e2e;color:#fff}
+.item.bad .ib{outline:3px solid #ffd166;outline-offset:1px}
+.corr{font-size:14.5px;padding:8px 4px 4px 38px;display:grid;gap:8px;color:#dcd8ea}
+.corr p{margin:0}
+.miss{color:#ffd166;font-weight:700}
+.crs{background:#eceaf8;color:#23214a;border-left:4px solid #3d3a8c;border-radius:8px;padding:8px 12px}
+.hc{background:#fff4d6;color:#4a3a10;border-left:4px solid #d9b45a;border-radius:8px;padding:8px 12px}
+.score{margin-top:12px;padding:10px 14px;border-radius:10px;background:#2c2a3a;font-size:15px}
+.score.s1{background:#1d4d38}.score.s0{background:#4d2323}
+.qnav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.dbtn{min-height:48px;padding:0 22px;border-radius:10px;border:1px solid #d9b45a;background:#d9b45a;color:#111;font-weight:700;font-size:16px}
+.dbtn.ghost{background:transparent;color:#d9b45a}
+.grid-q{display:flex;flex-wrap:wrap;gap:6px}
+.grid-q button{width:40px;height:40px;border-radius:8px;border:1px solid #3a3850;background:#1f1e29;color:#b9b4cc;font-weight:700}
+.grid-q button.ok{background:#3d3a8c;color:#fff}
+.grid-q button.cur{border-color:#d9b45a;border-width:2px}
+.res-head{text-align:center;padding:10px 0}
+.res-head span{color:#b9b4cc;font-size:14.5px}
+.res-head .big{font:700 64px/1 var(--serif);color:#d9b45a;margin-top:8px}
+.res-head .big small{font-size:28px;color:#b9b4cc}
+.note{font-size:17px;margin-top:4px}
+.hist.dk th{background:#2c2a3a;color:#d9b45a}.hist.dk td{border-color:#34324a}
+.dsec{font:700 21px var(--serif);color:#d9b45a;margin:12px 0 0}
+@media(max-width:700px){.nav{order:3;width:100%}.nav a{flex:1;justify-content:center;padding:6px;font-size:14px}.corr{padding-left:4px}.res-head .big{font-size:48px}}
+footer{color:var(--mute);font-size:13px;padding:10px 0 30px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* mode sombre de l'application (les pages de cours restent blanches, comme du papier) */
+html[data-theme=dark]{color-scheme:dark;--bg:#15141c;--card:#1f1e29;--ink:#ece9f5;--mute:#b9b4cc;--line:#34324a;--gold:#d9b45a;--gold2:#e7c873;--goldl:#2c2a3a;--black:#0d0c12}
+html[data-theme=dark] .btn,html[data-theme=dark] .tg,html[data-theme=dark] .hit{background:var(--card)}
+html[data-theme=dark] .cbar{background:#1a1922}
+html[data-theme=dark] .stats b{color:var(--ink)}
+html[data-theme=dark] .tool{border-color:#34324a}
+html[data-theme=dark] .chip.on,html[data-theme=dark] .tg[aria-pressed=true]{color:#111}
+html[data-theme=dark] .hit mark{background:#d9b45a;color:#111}
+html[data-theme=dark] .chunk{box-shadow:0 1px 10px #0008}
+html[data-theme=royal]{color-scheme:dark;--bg:#2b0a12;--card:#3d1019;--ink:#f6ead2;--mute:#d9c3a3;--line:#6b2a33;--gold:#d9b24c;--gold2:#f0d48a;--goldl:#521722;--black:#1c050b}
+html[data-theme=royal] body{background:radial-gradient(ellipse at top,#3a0f19,#2b0a12 60%)}
+html[data-theme=royal] header.top{background:linear-gradient(#5a0f1e,#3d0913);border-bottom:3px double #d9b24c}
+html[data-theme=royal] .btn,html[data-theme=royal] .tg,html[data-theme=royal] .hit{background:var(--card)}
+html[data-theme=royal] .cbar{background:#36101a}
+html[data-theme=royal] .stats b{color:var(--gold2)}
+html[data-theme=royal] .subj,html[data-theme=royal] .row{border-color:#7a3a2a;box-shadow:inset 0 0 0 1px #d9b24c22}
+html[data-theme=royal] .tool{background:#1c050b;border-color:#d9b24c55}
+html[data-theme=royal] .chip.on,html[data-theme=royal] .tg[aria-pressed=true]{color:#2b0a12}
+html[data-theme=royal] .hit mark{background:#d9b24c;color:#2b0a12}
+html[data-theme=royal] .hero h1,html[data-theme=royal] .shead h1,html[data-theme=royal] .subj h2{text-shadow:0 1px 0 #00000060;letter-spacing:.01em}
+html[data-theme=royal] .chunk{box-shadow:0 0 0 2px #d9b24c55,0 2px 12px #000a}
+html[data-theme=vert] .qframe{background:#0b231a}html[data-theme=vert]{color-scheme:dark;--bg:#0b231a;--card:#113225;--ink:#f6ead2;--mute:#d9c3a3;--line:#285846;--gold:#d9b24c;--gold2:#f0d48a;--goldl:#184332;--black:#061710}html[data-theme=vert] body{background:radial-gradient(ellipse at top,#102f23,#0b231a 60%)}html[data-theme=vert] header.top{background:linear-gradient(#124934,#0b3122);border-bottom:3px double #d9b24c}html[data-theme=vert] .btn,html[data-theme=vert] .tg,html[data-theme=vert] .hit{background:var(--card)}html[data-theme=vert] .cbar{background:#102c21}html[data-theme=vert] .stats b{color:var(--gold2)}html[data-theme=vert] .subj,html[data-theme=vert] .row{border-color:#29644d;box-shadow:inset 0 0 0 1px #d9b24c22}html[data-theme=vert] .tool{background:#061710;border-color:#d9b24c55}html[data-theme=vert] .chip.on,html[data-theme=vert] .tg[aria-pressed=true]{color:#0b231a}html[data-theme=vert] .hit mark{background:#d9b24c;color:#0b231a}html[data-theme=vert] .hero h1,html[data-theme=vert] .shead h1,html[data-theme=vert] .subj h2{text-shadow:0 1px 0 #00000060;letter-spacing:.01em}html[data-theme=vert] .chunk{box-shadow:0 0 0 2px #d9b24c55,0 2px 12px #000a}
+
+.book{position:relative}
+.book iframe.fiche{height:70vh;display:block;background:var(--card)}
+.bnav{position:absolute;top:50%;transform:translateY(-50%);z-index:6;width:46px;height:92px;border-radius:14px;border:1px solid var(--gold);background:var(--black);color:#d9b45a;font:700 30px/1 var(--sans);cursor:pointer;opacity:.9}
+.bnav:disabled{opacity:.2;cursor:default}
+.bnav.prev{left:8px}.bnav.next{right:8px}
+.bhint{position:absolute;left:0;right:0;bottom:2px;margin:0;text-align:center;font-size:11.5px;color:var(--mute);pointer-events:none}
+@media (max-width:760px){html[data-lire] .cbar .status{display:none}html[data-lire] .cbar h1{font-size:15px}html[data-lire] .cbar .wrap{padding-block:6px}}
+@media (max-width:760px){.bnav{width:34px;height:62px;font-size:21px;border-radius:10px}.bnav.prev{left:2px}.bnav.next{right:2px}.bhint{display:none}}
+.thm{flex:none;min-width:44px;min-height:40px;border-radius:10px;border:1px solid #d9b45a66;background:#ffffff12;color:#d9b45a;font-size:18px;display:grid;place-items:center}
+.kgr{max-width:1240px;margin:22px auto 6px;padding:0 18px;font:700 18px/1.3 "DejaVu Serif",Georgia,serif;color:var(--gold2,#8a6514)}.kgr span{font:400 13px "DejaVu Sans",sans-serif;color:var(--mute)}
+/* session de QCM : couleurs du thème */
+html[data-theme=light] .dark{--qbg:#fff;--qcard:#fff;--qline:#dcd8ec;--qin:#f7f6fb;--qinl:#dcd8ec;--qtx:#23242e;--qmu:#595e6e;--qgo:#8a6514;--qgoi:#fff;--qsel:#e4e1f8;--qsell:#3d3a8c;--qtag:#3d3a8c;--qtagx:#fff;--qdf:#f1effa;--qdfx:#3d3a8c;--qok:#dff2e8;--qko:#fbe3e3;--qcrs:#f1effa;--qcrsx:#23214a;--qcrsl:#3d3a8c;--qhc:#fff4d6;--qhcx:#4a3a10;--qhcl:#b8892b;--qw:#b3261e}
+html[data-theme=royal] .dark{--qbg:#2b0a12;--qcard:#3d1019;--qline:#6b2a33;--qin:#4a1520;--qinl:#7a3a40;--qtx:#f6ead2;--qmu:#d9c3a3;--qgo:#f0d48a;--qgoi:#2b0a12;--qsel:#6d1f2c;--qsell:#f0d48a;--qtag:#6d1f2c;--qtagx:#f6ead2;--qdf:#521722;--qdfx:#f0d48a;--qok:#1f4630;--qko:#7a1f2a;--qcrs:#521722;--qcrsx:#f6ead2;--qcrsl:#d9b24c;--qhc:#3d2a10;--qhcx:#f6e3b0;--qhcl:#e7c873;--qw:#ffd166}
+html[data-theme=vert] .dark{--qbg:#0b231a;--qcard:#113225;--qline:#285846;--qin:#173d2e;--qinl:#2f6350;--qtx:#f6ead2;--qmu:#d9c3a3;--qgo:#f0d48a;--qgoi:#0b231a;--qsel:#1e5a43;--qsell:#f0d48a;--qtag:#1e5a43;--qtagx:#f6ead2;--qdf:#184332;--qdfx:#f0d48a;--qok:#1d5a3c;--qko:#5a2323;--qcrs:#184332;--qcrsx:#f6ead2;--qcrsl:#d9b24c;--qhc:#3d2a10;--qhcx:#f6e3b0;--qhcl:#e7c873;--qw:#ffd166}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark{background:var(--qbg);color:var(--qtx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qtop b,html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .res-head .big,html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .dsec{color:var(--qgo)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qtop span,html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qhead,html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .res-head span,html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .res-head .big small{color:var(--qmu)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .prog{background:var(--qdf)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .prog i{background:var(--qgo)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qcard{background:var(--qcard);border-color:var(--qline)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qpart{background:var(--qtag);color:var(--qtagx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qq{color:var(--qtx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qdef{background:var(--qdf)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .qdef summary{color:var(--qdfx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .ib{background:var(--qin);border-color:var(--qinl);color:var(--qtx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .ib[aria-pressed=true]{background:var(--qsel);border-color:var(--qsell)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .lt{background:var(--qline)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .ib[aria-pressed=true] .lt{background:var(--qgo);color:var(--qgoi)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .corr{color:var(--qtx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .miss{color:var(--qw)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .item.bad .ib{outline-color:var(--qw)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .score{background:var(--qdf)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .score.s1{background:var(--qok)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .score.s0{background:var(--qko)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .dbtn{background:var(--qgo);border-color:var(--qgo);color:var(--qgoi)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .dbtn.ghost{background:transparent;color:var(--qgo)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .grid-q button{background:var(--qcard);border-color:var(--qinl);color:var(--qmu)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .grid-q button.ok{background:var(--qtag);color:var(--qtagx)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .grid-q button.cur{border-color:var(--qgo)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .hist.dk th{background:var(--qdf);color:var(--qgo)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .hist.dk td{border-color:var(--qline)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .crs{background:var(--qcrs);color:var(--qcrsx);border-left-color:var(--qcrsl)}
+html:is([data-theme=light],[data-theme=royal],[data-theme=vert]) .dark .hc{background:var(--qhc);color:var(--qhcx);border-left-color:var(--qhcl)}
+html[data-theme=dark] .dark .crs{background:#2a2750;color:#e6e4f0;border-left-color:#a9a3ec}html[data-theme=dark] .dark .hc{background:#2e2716;color:#f3e3b8;border-left-color:#f0d48a}
+</style>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="S2 2A Méd">
+<style>
+#offl{pointer-events:none}
+#offl button{pointer-events:auto}
+#offl{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:99;background:#111;color:#fff;border:1px solid #b8892b;border-radius:12px;padding:10px 14px;font:14px "DejaVu Sans",sans-serif;box-shadow:0 4px 16px rgba(0,0,0,.25);display:flex;gap:10px;align-items:center;max-width:92vw}
+#offl[hidden]{display:none}
+#offl button{background:#b8892b;color:#111;border:0;border-radius:8px;padding:6px 10px;font-weight:700;cursor:pointer}
+#offl .x{background:none;color:#ccc;padding:0 4px}
+#offl progress{width:120px;accent-color:#b8892b}
+</style>
+<script>try{var m=localStorage.getItem('theme');if(!m)m=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=m}catch(e){}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#">S2 2A médecine 2026/2027<small>Ayman Ajarray · Faculté de médecine Henri Warembourg · Lille</small></a>
+  <nav class="nav" aria-label="Sections"><a href="#">Matières</a><a href="#annales">Annales</a><a href="#plan">Planning</a><a href="#banque">Banque QCM</a></nav>
+  <button class="thm" id="thm" type="button" aria-label="Passer en mode sombre" title="Mode clair / sombre">☾</button>
+  <button class="thm" id="lec" type="button" aria-pressed="false" aria-label="Lecture : passer en mode livre" title="Mode de lecture"> 📜</button>
+  <button class="inst" id="install" hidden></button>
+  <form class="sbox" id="sform" role="search"><input id="q" type="search" placeholder="Rechercher dans tous les cours…" aria-label="Rechercher dans tous les cours" autocomplete="off"></form>
+</div></header>
+<main id="view"><p class="wrap" style="padding:30px 18px">Chargement des cours…</p></main>
+<script src="pdf.js"></script>
+<script type="module">
+{
+const SUBJ = {
+  cardio:{n:'Cardiologie'},
+  locomoteur:{n:'Appareil locomoteur'},
+  immuno:{n:'Immunopathologie'},
+  endocrino:{n:'Endocrinologie-Nutrition'},
+  bacterio:{n:'Bactériologie'},
+  anat:{n:'Anatomie 2'},
+  neurosc:{n:'Neurosciences (EC15)'},
+};
+const QLABEL = {'q/synth-viro-details.html#synth-viro-details':'15 QCM : les détails qui tombent','q/synth-para-details.html#synth-para-details':'10 QCM : les détails qui tombent','q/synth-gen-details.html#synth-gen-details':'10 QCM : les détails qui tombent','q/synth-imag-details.html#synth-imag-details':'10 QCM : les détails qui tombent','q/synth-bioch-details.html#synth-bioch-details':'10 QCM : les détails qui tombent','q/synth-bcell-details.html#synth-bcell-details':'10 QCM : les détails qui tombent','q/synth-neuro-details.html#synth-neuro-details':'10 QCM : les détails qui tombent','q/synth-ssh-details.html#synth-ssh-details':'10 QCM : les détails qui tombent','https://claude.ai/artifact/4QSgysLRXXLEBQjDvc9ckF':'25 QCM et 3 dossiers cliniques (nouvelle page)','https://claude.ai/artifact/YKQ7J37ymR8qPMgdqhcNw6':'50 QCM (première page)',
+  'https://claude.ai/artifact/3v2zKAyXZMmGfemr7Dqb8w':'Épilepsies : QCM et dossiers cliniques',
+  'https://claude.ai/artifact/QCiVmgqVP9a2dn5Ds4bakN':'Paludisme : QCM, QROC et dossiers',
+  'https://claude.ai/artifact/HnwKXVKpRQz7xbjnJaJUxS':'Parasitoses digestives exotiques : QCM et dossiers'};
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const fmt = x => String(Math.round(x*100)/100).replace('.', ',');
+const DAY = 86400000;
+const today0 = () => { const d = new Date(); d.setHours(0,0,0,0); return d.getTime(); };
+const dstr = t => new Date(t).toLocaleDateString('fr-FR', {weekday:'short', day:'numeric', month:'short'});
+let C = [], byId = {}, text = null, embedApi, BANK = null, QBY = {};
+
+/* ---------- état local (progression + banque) ---------- */
+const KEY = 'med2-progress-v1', KB = 'med2-bank-v1', KS = 'med2-session-v1';
+const jget = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) || d; } catch { return d; } };
+let P = jget(KEY, {});
+let B = jget(KB, {q:{}, h:[]}); B.q ||= {}; B.h ||= [];
+let S = jget(KS, null);
+// fc1 à fc4 réunis en un seul cours : on reprend la progression déjà enregistrée
+function migFC(){ const o = ['fc1','fc2','fc3','fc4'].map(k => P[k]); if (P['viro-lutte'] || !o.some(Boolean)) return; const all = k => o.every(x => x?.[k]), v = {t:Math.max(...o.map(x => x?.t||0))}; if (all('lu')) { v.lu = true; v.luAt = Math.max(...o.map(x => x.luAt||0)) || Date.now(); v.rev = Math.min(...o.map(x => x.rev||0)); } if (all('qcm')) v.qcm = true; if (o.some(x => x?.revoir)) v.revoir = true; P['viro-lutte'] = v; }
+migFC();
+const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(P)); localStorage.setItem(KB, JSON.stringify(B)); } catch {} };
+const save = () => { persist(); queuePush(); };
+const saveSession = () => { try { S ? localStorage.setItem(KS, JSON.stringify(S)) : localStorage.removeItem(KS); } catch {} };
+const st = id => (P[id] ||= {});
+const touch = id => { st(id).t = Date.now(); };
+
+/* ---------- synchronisation entre appareils (db privée) ---------- */
+let syncRef = null, syncReady = false, syncMode = 'local', pushT = null, pushing = false, pushAgain = false;
+function mergeState(r){
+  let changed = false;
+  for (const [k,v] of Object.entries(r.P || {})) {
+    if (k.startsWith('_')) continue;
+    if (!P[k] || (v.t||0) > (P[k].t||0)) { P[k] = v; changed = true; }
+  }
+  migFC();
+  if ((r.P?._lt||0) > (P._lt||0)) { P._last = r.P._last; P._lt = r.P._lt; changed = true; }
+  for (const [k,v] of Object.entries(r.B?.q || {})) if (!B.q[k] || (v.t||0) > (B.q[k].t||0)) { B.q[k] = v; changed = true; }
+  const seen = new Set(B.h.map(h=>h.d));
+  for (const h of (r.B?.h || [])) if (!seen.has(h.d)) { B.h.push(h); changed = true; }
+  B.h.sort((a,b)=>b.d-a.d); B.h = B.h.slice(0,60);
+  return changed;
+}
+const differs = r => JSON.stringify(r.P||{}) !== JSON.stringify(P) || JSON.stringify(r.B||{}) !== JSON.stringify(B);
+function queuePush(){ if (!syncRef || !syncReady) return; clearTimeout(pushT); pushT = setTimeout(push, 1200); }
+async function push(){
+  if (pushing) { pushAgain = true; return; }
+  pushing = true;
+  try { await syncRef.set({json: JSON.stringify({P, B}), ts: Date.now()}); setSync('sync'); }
+  catch { setSync('err'); }
+  pushing = false;
+  if (pushAgain) { pushAgain = false; push(); }
+}
+function setSync(m){ syncMode = m; const el = $('#syncst'); if (el) el.textContent = syncLabel(); }
+const syncLabel = () => ({local:'Progression enregistrée dans ce navigateur', sync:'Progression synchronisée avec ton compte Claude', err:'Synchronisation momentanément impossible : progression gardée dans ce navigateur', wait:'Synchronisation…'})[syncMode];
+async function initSync(){
+  try {
+    const [db, user] = await Promise.all([window.claude?.use?.('db'), window.claude?.use?.('user')]);
+    if (!db || !user) return;
+    const uid = await user.id(); if (!uid) return;
+    syncRef = db.doc('data/users/' + uid + '/progress');
+    setSync('wait');
+    syncRef.onSnapshot(snap => {
+      if (snap.metadata?.fromCache && !syncReady) { if (snap.exists) { let r; try { r = JSON.parse(snap.data().json); } catch {} if (r && mergeState(r)) { persist(); refresh(); } } return; }
+      let r = null;
+      if (snap.exists) { try { r = JSON.parse(snap.data().json); } catch {} }
+      const first = !syncReady; syncReady = true;
+      if (r && mergeState(r)) { persist(); refresh(); }
+      if (!r || differs(r)) queuePush(); else if (first) setSync('sync');
+      if (r && !differs(r)) setSync('sync');
+    }, () => setSync('err'));
+  } catch { setSync('err'); }
+}
+function refresh(){
+  const h = location.hash.slice(1);
+  if (!h || h === 'plan' || h === 'annales' || h === 'banque' || h.startsWith('m-')) route();
+}
+
+/* ---------- application de bureau ---------- */
+async function initDesktop(){
+  try {
+    const d = await window.claude?.use?.('desktop'); if (!d?.install) return;
+    const s = await d.install.state();
+    const b = $('#install');
+    if (s === 'available') { b.hidden = false; b.textContent = 'Installer l’app'; b.onclick = () => d.install.request(); }
+    else if (s === 'installed' && d.install.open) { b.hidden = false; b.textContent = 'Ouvrir l’app'; b.onclick = () => d.install.open(); }
+  } catch {}
+}
+
+/* ---------- planning J+1 / J+7 / J+30 ---------- */
+const STEPS = [1,7,30];
+function nextDue(p){ if (!p?.lu || !p.luAt) return null; const r = p.rev || 0; if (r >= STEPS.length) return null; return p.luAt + STEPS[r]*DAY; }
+const dueToday = () => C.filter(c => { const d = nextDue(P[c.id]); return d != null && d <= today0(); });
+function markLu(p, on){ p.lu = on; if (on && !p.luAt) { p.luAt = today0(); p.rev = 0; } if (!on) { delete p.luAt; delete p.rev; } }
+function markRevised(id){ const p = st(id); p.rev = (p.rev||0) + 1; p.revAt = Date.now(); touch(id); save(); }
+
+/* ---------- banque de QCM ---------- */
+let bankP = null;
+let RAP = {};
+function loadBank(){
+  return bankP ||= Promise.all([fetch('data/qcm.json').then(r => r.json()), fetch('data/rappels.json').then(r => r.json()).catch(() => ({}))]).then(([d, rp]) => { RAP = rp; BANK = d; d.forEach(q => QBY[q.id] = q); return d; });
+}
+const errIds = () => Object.entries(B.q).filter(([k,v]) => v.s < 1 && QBY[k]).map(([k]) => k);
+const errCount = () => Object.values(B.q).filter(v => v.s < 1).length;
+function edn(q, ans){
+  let dis = 0; q.i.forEach((it,k) => { if (!!ans[k] !== !!it.v) dis++; });
+  return {dis, s: dis === 0 ? 1 : dis === 1 ? .5 : dis === 2 ? .2 : 0};
+}
+function shuffle(a){ for (let i = a.length-1; i > 0; i--) { const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; } return a; }
+function startSession(ids, mode, title){
+  S = {ids, i:0, ans:{}, done:{}, mode, title, start:Date.now(), fin:false};
+  saveSession();
+  if (location.hash === '#session') { session(); scrollTo(0,0); } else location.hash = 'session';
+}
+
+/* ---------- vues ---------- */
+const done = id => (P[id]?.lu || !byId[id]?.n) && P[id]?.qcm;
+const pl = (n,m) => `${n} ${m}${n>1?'s':''}`;
+const cnt2 = cs => { const f = cs.filter(c=>c.n), a = cs.length - f.length; return [f.length ? pl(f.length,'fiche')+' · '+pl(f.reduce((x,c)=>x+c.n,0),'page') : '', a ? pl(a,'séance')+' au programme' : ''].filter(Boolean).join(' · '); };
+function subjCourses(s){ return C.filter(c => c.s === s); }
+
+function home(){
+  const total = C.reduce((a,c)=>a+(c.n||0),0);
+  const last = P._last && byId[P._last];
+  const fini = C.filter(c=>done(c.id)).length;
+  const due = dueToday().length, ne = errCount();
+  $('#view').innerHTML = `
+  <section class="hero"><div class="wrap">
+    <h1>Toutes tes fiches et leurs QCM, par matière</h1>
+    <p>Lis la fiche, fais ses QCM, puis laisse le planning te rappeler de la relire à J+1, J+7 et J+30. La banque de QCM mélange toutes les matières pour tes examens blancs.</p>
+    <div class="stats">
+      <div><b>${Object.keys(SUBJ).length}</b><span>matières</span></div>
+      <div><b>${C.filter(c=>c.n).length}</b><span>fiches de cours</span></div>
+      <div><b>${total}</b><span>pages</span></div>
+      <div><b id="nbq">…</b><span>QCM dans la banque</span></div>
+      <div><b>${fini}/${C.length}</b><span>fiches lues + QCM faits</span></div>
+    </div>
+    ${last ? `<a class="resume" href="#c-${last.id}${P[last.id]?.page>1?'-p'+P[last.id].page:''}">Reprendre : ${esc(last.t)} →</a>` : ''}
+  </div></section>
+  <div class="wrap tools">
+    <a class="tool" href="#plan"><b>${due}</b><span>fiche${due>1?'s':''} à relire aujourd’hui</span><em>Planning de révision →</em></a>
+    <a class="tool" href="#banque"><b>${B.h.length}</b><span>examen${B.h.length>1?'s':''} blanc${B.h.length>1?'s':''} et sessions faits</span><em>Banque de QCM →</em></a>
+    <a class="tool ${ne?'hot':''}" href="#banque" data-err="1"><b>${ne}</b><span>question${ne>1?'s':''} ratée${ne>1?'s':''} à refaire</span><em>Revoir mes erreurs →</em></a>
+  </div>
+  <div class="wrap grid">${Object.entries(SUBJ).map(([k,s])=>{
+    const cs = subjCourses(k), d = cs.filter(c=>done(c.id)).length, rv = cs.filter(c=>P[c.id]?.revoir).length;
+    return `<a class="subj" href="#m-${k}">
+      <div class="band"><h2>${s.n}</h2><span>${cnt2(cs)}</span></div>
+      <ul>${cs.slice(0,4).map(c=>`<li>${esc(c.t)}</li>`).join('')}${cs.length>4?`<li>+ ${cs.length-4} autre${cs.length-4>1?'s':''}</li>`:''}</ul>
+      <div class="bar"><i style="width:${cs.length?d/cs.length*100:0}%"></i></div>
+      <div class="legend">${d}/${cs.length} terminées${rv?` · ${rv} à revoir`:''}</div></a>`;
+  }).join('')}</div>
+  <footer class="wrap" id="syncst">${syncLabel()}</footer>`;
+  const e = $('[data-err]'); if (e) e.onclick = ev => { ev.preventDefault(); startErrors(); };
+  loadBank().then(d => { const n = $('#nbq'); if (n) n.textContent = d.length; }).catch(()=>{});
+}
+
+function chips(c){
+  const p = P[c.id] || {};
+  const nd = nextDue(p);
+  return `<div class="chips">${c.n?`<span class="chip ${p.lu?'on':''}">Fiche lue</span>`:''}<span class="chip ${p.qcm?'on':''}">QCM faits</span>${p.revoir?'<span class="chip rv">À revoir</span>':''}${nd!=null?`<span class="chip ${nd<=today0()?'rv':''}">Relecture J+${STEPS[p.rev||0]} : ${nd<=today0()?'aujourd’hui':dstr(nd)}</span>`:''}</div>`;
+}
+const ANV = []; // matières avec une section Annales, même vide
+const KGR=[['pre','Prérequis'],['cours','Cours'],['ed','ED'],['synth','Fiche synthèse'],['annales','Annales'],['fa','Fiche synthèse d’annales']];
+function ckind(c){return /^pre-/.test(c.id)?'pre':/^fa-/.test(c.id)?'fa':/^an-/.test(c.id)?'annales':/^synth-|-(agents|traitements)$/.test(c.id)?'synth':(/^ed/i.test(c.id)||/^ED\b/.test(c.t)?'ed':'cours')}
+function subject(k){
+  const s = SUBJ[k]; if(!s) return home();
+  const cs = subjCourses(k);
+  $('#view').innerHTML = `<section class="shead"><div class="wrap">
+    <a class="crumb" href="#">← Toutes les matières</a><h1>${s.n}</h1><span>${cs.some(c=>c.n)?cs.filter(c=>c.n).length+' fiches de cours':'Biochimie, biologie cellulaire et imagerie · '+pl(cs.length,'sujet')+' d’annales'}</span>
+    <div style="margin-top:12px"><button class="btn q" id="subjq">S’entraîner sur toute la matière</button></div></div></section>
+    ${KGR.map(([kk,lab])=>{const g=cs.filter(c=>ckind(c)===kk);if(!g.length&&kk==='annales'&&ANV.includes(k))return `<h2 class="kgr">Annales <span>(0)</span></h2><div class="wrap list"><p class="empty">Section prête : les sujets arrivent bientôt.</p></div>`;return g.length?`<h2 class="kgr">${lab} <span>(${g.length})</span></h2><div class="wrap list">${g.map((c,i)=>`
+      <div class="row"><div class="num">${i+1}</div>
+        <div><h3><a href="#c-${c.id}">${esc(c.t)}</a></h3>
+          <div class="meta">${c.d?esc(c.d)+' · ':''}${c.n?`${c.n} pages${c.q.length?` · ${c.q.length>1?c.q.length+' pages de QCM':'QCM et dossiers'}`:''}`:c.nq+' questions corrigées'}</div>${chips(c)}</div>
+        <div class="acts">${c.n?`<a class="btn" href="#c-${c.id}">Fiche</a>`:''}${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
+      </div>`).join('')}</div>`:''}).join('')}`;
+  subjPdf(k, cs, s.n);
+  $('#subjq').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => byId[q.c]?.s === k).map(q=>q.id)).slice(0,20); if (ids.length) startSession(ids, 'train', s.n + ' : 20 QCM au hasard'); };
+}
+
+function annales(){ // espace Annales : fiches synthèse d’annales puis sujets, par matière
+  $('#view').innerHTML = `<section class="shead"><div class="wrap"><a class="crumb" href="#">← Toutes les matières</a><h1>Annales</h1><span>Les sujets des années précédentes corrigés, et l’essentiel de ce qui tombe</span></div></section>
+  ${ANV.map(k => { const cs = subjCourses(k), F = cs.filter(c=>ckind(c)==='fa'), A = cs.filter(c=>ckind(c)==='annales');
+    return `<h2 class="kgr">${SUBJ[k].n} <span>(${pl(A.length,'sujet')} · ${A.reduce((n,c)=>n+(c.nq||0),0)} questions)</span></h2>
+    ${F.length?`<div class="wrap list">${F.map(c=>`<div class="row"><div class="num">★</div><div><h3><a href="#c-${c.id}">${esc(c.t)}</a></h3><div class="meta">${c.n} pages</div></div><div class="acts"><a class="btn" href="#c-${c.id}">Fiche</a>${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div></div>`).join('')}</div>`:''}
+    <div class="wrap angr">${A.map(c=>`<a class="${done(c.id)?'ok':''}" href="#c-${c.id}-qcm"><b>${(c.t.match(/\d{4}-\d{4}/)||['2025-2026'])[0]}</b><span>${c.nq} questions${P[c.id]?.qcm?' · faites':''}</span></a>`).join('')}</div>`; }).join('')}`;
+  scrollTo(0,0);
+}
+
+const qcache = {};
+function qzone(c){
+  if (qcache[c.id]) return qcache[c.id];
+  const z = document.createElement('div'); z.className = 'qzone';
+  const tb = document.createElement('div'); tb.className = 'qbank';
+  tb.innerHTML = `<div><b>Banque de QCM</b><span id="qbn-${c.id}">Les QCM de ce cours, notés au barème EDN, avec suivi de tes erreurs.</span></div><button class="btn q">S’entraîner sur ce cours</button>`;
+  tb.querySelector('button').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => q.c === c.id).map(q=>q.id)); if (ids.length) startSession(ids, 'train', c.t); else alert('Pas de QCM de ce cours dans la banque : utilise la page de QCM ci-dessous.'); };
+  z.append(tb);
+  loadBank().then(() => { const n = BANK.filter(q=>q.c===c.id).length; const el = tb.querySelector('span'); el.textContent = n ? `${n} QCM de ce cours, notés au barème EDN, avec suivi de tes erreurs. Les questions avec image et les dossiers restent sur la page ci-dessous.` : 'Ce cours n’a que des dossiers ou des questions à image : utilise la page ci-dessous.'; if (!n) tb.querySelector('button').hidden = true; }).catch(()=>{});
+  c.q.forEach((u,i) => {
+    if (c.q.length > 1) { const h = document.createElement('h2'); h.textContent = QLABEL[u] || 'QCM et dossiers cliniques'; z.append(h); }
+    const d = document.createElement('div'); d.className = 'embed'; d.title = 'QCM : ' + c.t;
+    const a = document.createElement('a'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Ouvrir la page de QCM →';
+    const sl = String(u).split(/[/?#]/).filter(Boolean).pop();
+    const f = document.createElement('iframe'); f.className = 'qframe'; f.src = 'q/' + sl + '.html'; f.loading = 'lazy'; f.title = 'QCM : ' + c.t;
+    a.className = 'qopen'; a.textContent = 'Ouvrir la page de QCM en plein écran →';
+    d.append(f, a); z.append(d);
+  });
+  return qcache[c.id] = z;
+}
+
+/* vidéos : c.v = noms de fichiers dans v/ (nom.mp4 + nom.json : titre, chapitres, sous-titres) */
+function vzone(c){
+  const z = document.createElement('div'); z.className = 'vid';
+  c.v.forEach(async n => {
+    const d = document.createElement('section'); z.append(d);
+    if (n.startsWith('ep-')) return epzone(d, n);
+    d.innerHTML = `<h2></h2><video controls playsinline preload="metadata"></video><p class="vmsg"></p><div class="vctl sp" aria-label="Vitesse et sous-titres"></div><div class="vctl ch" aria-label="Chapitres"></div>`;
+    const v = d.querySelector('video'), msg = d.querySelector('.vmsg'), key = 'vid-' + n;
+    const btn = (p, t, f) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = t; b.onclick = () => f(b); d.querySelector(p).append(b); return b; };
+    v.addEventListener('play', () => document.querySelectorAll('.vid video').forEach(o => o !== v && o.pause()));
+    v.addEventListener('error', async () => {
+      if (v.dataset.b) { msg.textContent = 'Vidéo indisponible : vérifie ta connexion puis recharge la page.'; return; }
+      v.dataset.b = 1; msg.textContent = 'Chargement de la vidéo…';
+      try { const r = await fetch(src); if (!r.ok) throw 0; v.src = URL.createObjectURL(new Blob([await r.arrayBuffer()], {type:'video/mp4'})); msg.textContent = ''; }
+      catch { msg.textContent = 'Vidéo indisponible : vérifie ta connexion puis recharge la page.'; }
+    });
+    v.addEventListener('loadedmetadata', () => { let t = 0; try { t = +localStorage.getItem(key) || 0; } catch {} if (t > 5 && t < v.duration - 15 && v.currentTime < 1) v.currentTime = t; });
+    let last = 0, j = null;
+    try { j = await (await fetch(`v/${n}.json`)).json(); } catch {}
+    const src = j?.src || `v/${n}.mp4`; // src : fichier rangé ailleurs (version Claude)
+    v.src = src;
+    v.addEventListener('timeupdate', () => { if (Math.abs(v.currentTime - last) > 5) { last = v.currentTime; try { localStorage.setItem(key, Math.floor(last)); } catch {} } });
+    const sp = [1, 1.25, 1.5, 2].map(x => btn('.sp', '×' + String(x).replace('.', ','), b => { v.playbackRate = x; sp.forEach(o => o.classList.toggle('on', o === b)); }));
+    sp[0].classList.add('on');
+    if (j) {
+      d.querySelector('h2').textContent = `${j.t} · ${Math.round(j.d/60)} min`;
+      const tr = v.addTextTrack('subtitles', 'Français', 'fr'); j.cues.forEach(q => tr.addCue(new VTTCue(q[0], q[1], q[2]))); tr.mode = 'hidden';
+      btn('.sp', 'Sous-titres', b => { const on = tr.mode !== 'showing'; tr.mode = on ? 'showing' : 'hidden'; b.classList.toggle('on', on); });
+      const cb = j.chap.map(([t, s]) => btn('.ch', `${Math.floor(t/60)}:${String(Math.floor(t%60)).padStart(2,'0')} ${s}`, () => { v.currentTime = t + .05; v.play().catch(() => {}); }));
+      v.addEventListener('timeupdate', () => { let k = 0; j.chap.forEach(([t], i) => { if (v.currentTime >= t) k = i; }); cb.forEach((b, i) => b.classList.toggle('on', i === k)); });
+    }
+  });
+  return z;
+}
+
+/* vidéos animées (v/ep-*.html) : une page avec sa voix off, affichée dans un cadre à sa hauteur */
+let lexP;
+const lexData = () => lexP ||= fetch('data/lexique.json').then(r => r.json()).catch(() => ({}));
+async function lexique(id, b){
+  const open = b.getAttribute('aria-pressed') === 'true';
+  document.querySelector('.lexp')?.remove();
+  b.setAttribute('aria-pressed', !open);
+  if (open) return;
+  const LX = await lexData();
+  let L = LX[id] || [];
+  let herite = false;
+  if (!L.length) {   // fiche de synthèse ou d’agents : on réunit les mots de toute la matière
+    const vu = new Set();
+    L = C.filter(x => x.s === byId[id].s).flatMap(x => LX[x.id] || [])
+               .filter(([t]) => !vu.has(t) && vu.add(t))
+               .sort((x, y) => x[0].localeCompare(y[0], 'fr'));
+    herite = L.length > 0;
+  }
+  const d = document.createElement('div');
+  d.className = 'lexp';
+  d.innerHTML = `<h2>Les mots du cours</h2><p class="sub">Définitions ajoutées, hors cours · ${herite ? 'tous les mots de la matière, par ordre alphabétique' : 'dans l’ordre où ils apparaissent'}</p>` +
+    (L.length ? `<dl>${L.map(([t, x]) => `<dt>${esc(t)}</dt><dd>${x}</dd>`).join('')}</dl>`
+              : `<p class="sub">Rien à définir pour ce cours pour l’instant.</p>`);
+  $('#view').querySelector('.cbar').after(d);
+  d.scrollIntoView({block:'start'});
+}
+async function epzone(d, n){
+  d.innerHTML = `<h2></h2><iframe class="eph" src="v/${n}.html" title="Vidéo animée" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+  try { const j = await (await fetch(`v/${n}.json`)).json(); d.querySelector('h2').textContent = `${j.t} · ${Math.round(j.d/60)} min`; d.querySelector('iframe').title = 'Vidéo animée : ' + j.t; } catch {}
+}
+addEventListener('message', e => {
+  const m = e.data; if (!m || (m.eph === undefined && m.epl === undefined)) return;
+  document.querySelectorAll('iframe.eph').forEach(f => {
+    if (f.contentWindow !== e.source) return;
+    if (m.eph > 0) { f.style.aspectRatio = 'auto'; f.style.height = Math.min(+m.eph, 2000) + 'px'; }
+    if (m.epl !== undefined) { f.classList.toggle('large', !!m.epl); document.documentElement.style.overflow = m.epl ? 'hidden' : ''; }
+  });
+});
+
+let pageObs, ficheMsg, bookRz, bookKey;
+addEventListener('message', e => ficheMsg?.(e));
+function course(id, mode, page){
+  const c = byId[id]; if(!c) return home();
+  if (!c.n) mode = 'qcm'; // séance sans fiche (cours à venir)
+  const s = SUBJ[c.s];
+  P._last = id; P._lt = Date.now(); save();
+  const p = st(id);
+  const nd = nextDue(p), isDue = nd != null && nd <= today0();
+  $('#view').innerHTML = `<div class="cbar"><div class="wrap">
+    <div class="ttl"><a href="#m-${c.s}">← ${s.n}</a><h1>${esc(c.t)}</h1></div>
+    <nav class="tabs" aria-label="Affichage">${c.n?`<a href="#c-${id}" class="${mode==='fiche'?'on':''}">Fiche</a>`:''}${c.v?`<a href="#c-${id}-video" class="${mode==='video'?'on':''}">Vidéo</a>`:''}${c.q.length?`<a href="#c-${id}-qcm" class="${mode==='qcm'?'on':''}">QCM</a>`:''}</nav>
+    <div class="status">
+      ${c.n?`<button class="tg" data-k="lu" aria-pressed="${!!p.lu}">✓ Fiche lue</button>`:''}
+      <button class="tg" data-k="qcm" aria-pressed="${!!p.qcm}">✓ QCM faits</button>
+      <button class="tg rv" data-k="revoir" aria-pressed="${!!p.revoir}">À revoir</button>
+      ${c.n?`<button class="tg" id="lexb" aria-pressed="false">📖 Les mots</button>`:''}
+      ${isDue?`<button class="tg due" id="revd">✓ Relecture J+${STEPS[p.rev||0]} faite</button>`:''}
+    </div></div></div><div id="body"></div>`;
+  $$('.tg[data-k]').forEach(b => b.onclick = () => {
+    const k = b.dataset.k; if (k === 'lu') markLu(p, !p.lu); else p[k] = !p[k];
+    touch(id); save(); b.setAttribute('aria-pressed', !!p[k]);
+  });
+  const lexb = $('#lexb'); if (lexb) lexb.onclick = () => lexique(id, lexb);
+  pdfCourse(c);
+  const rd = $('#revd'); if (rd) rd.onclick = () => { markRevised(id); rd.remove(); };
+  const body = $('#body');
+  pageObs?.disconnect();
+  if (bookRz) { removeEventListener('resize', bookRz); bookRz = null; }
+  if (bookKey) { removeEventListener('keydown', bookKey); bookKey = null; }
+  delete document.documentElement.dataset.lire;
+  const target = page || 0;
+  if (mode === 'qcm') { body.append(qzone(c)); scrollTo(0,0); return; }
+  if (mode === 'video' && c.v) { body.append(vzone(c)); scrollTo(0,0); return; }
+  const lm = lectMode();
+  if (lm !== 'scroll') return bookView(c, id, p, target, lm === 'page' ? 1 : 2);
+  body.innerHTML = `<div class="pages"><div class="chunk hv"><iframe class="fiche" src="c/${id}.html" title="${esc(c.t)}"></iframe><div id="pms"></div></div></div>
+    <form class="pgn" id="pgn">Page <input id="pgi" inputmode="numeric" aria-label="Aller à la page" value="1"> / ${c.n}</form>`;
+  const fr = body.querySelector('iframe.fiche'), pms = $('#pms');
+  pms.innerHTML = Array.from({length:c.n},(_,i)=>`<div class="pm" id="pg${i+1}" style="top:${i/c.n*100}%;height:${100/c.n}%"></div>`).join('');
+  const t0 = Date.now();
+  ficheMsg = e => {
+    if (e.source !== fr.contentWindow || !e.data) return;
+    const d = e.data;
+    if (d.fh) { fr.style.height = d.fh + 'px';
+      (d.pg||[]).forEach(([t,h],i) => { const m = document.getElementById('pg'+(i+1)); if (m) { m.style.top = t+'px'; m.style.height = h+'px'; } });
+      if (target > 1 && Date.now() - t0 < 2500) document.getElementById('pg'+Math.min(target,c.n))?.scrollIntoView({behavior:'instant'}); }
+    if (d.go) document.getElementById('pg'+d.go)?.scrollIntoView();
+    if (d.qcm) location.hash = 'c-'+id+'-qcm';
+  };
+  if (!(target > 1)) scrollTo(0,0);
+  const pgi = $('#pgi');
+  $('#pgn').onsubmit = e => { e.preventDefault(); const n = Math.max(1, Math.min(c.n, parseInt(pgi.value)||1)); document.getElementById('pg'+n).scrollIntoView(); };
+  pageObs = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) {
+      const n = +e.target.id.slice(2);
+      if (document.activeElement !== pgi) pgi.value = n;
+      if (p.page !== n) { p.page = n; persist(); }
+    }
+  }, {rootMargin:'-45% 0px -45% 0px'});
+  $$('.pm').forEach(i => pageObs.observe(i));
+}
+
+
+/* le navigateur peut garder une vieille copie de c/view.js : on en redemande une, une fois par session */
+let vjsP = null;
+const vjsFrais = () => vjsP ||= fetch('c/view.js', {cache:'reload'}).then(() => {}, () => {});
+
+/* lecture en livre : deux pages visibles, on tourne de droite à gauche */
+function lectMode(){ try { const m = localStorage.getItem('lecture'); return m === 'book' || m === 'page' ? m : 'scroll'; } catch { return 'scroll'; } }
+function bookView(c, id, p, target, pages){
+  const body = $('#body'), n0 = Math.max(1, Math.min(c.n, target || p.page || 1));
+  body.innerHTML = `<div class="book">
+    <button class="bnav prev" type="button" aria-label="Pages précédentes" disabled>‹</button>
+    <iframe class="fiche" data-src="c/${id}.html" title="${esc(c.t)}"></iframe>
+    <button class="bnav next" type="button" aria-label="Pages suivantes">›</button>
+    <p class="bhint">${pages === 2 ? 'Deux pages à la fois' : 'Une page à la fois'} · flèches ← → du clavier, boutons ‹ ›, ou glisse le doigt pour tourner les pages.</p></div>
+    <form class="pgn" id="pgn">Page <input id="pgi" inputmode="numeric" aria-label="Aller à la page" value="${n0}"> / ${c.n}</form>`;
+  document.documentElement.dataset.lire = pages;
+  const fr = body.querySelector('iframe.fiche'), pgi = $('#pgi');
+  vjsFrais().then(() => { if (fr.isConnected) fr.src = fr.dataset.src; });
+  const prev = body.querySelector('.bnav.prev'), next = body.querySelector('.bnav.next');
+  const post = m => { try { fr.contentWindow.postMessage(m, '*'); } catch {} };
+  const fitH = () => { fr.style.height = Math.max(320, innerHeight - fr.getBoundingClientRect().top - 10) + 'px'; };
+  scrollTo(0, 0); fitH();
+  bookRz = () => fitH(); addEventListener('resize', bookRz);
+  fr.addEventListener('load', () => { fitH(); setTimeout(fitH, 250); post({book:1, pages, page:n0}); });
+  prev.onclick = () => post({bnav:-1}); next.onclick = () => post({bnav:1});
+  let sx = null, sy = 0;   // glissé sur les marges, hors du cadre de la fiche
+  const zone = body.querySelector('.book');
+  zone.addEventListener('pointerdown', e => { sx = e.clientX; sy = e.clientY; });
+  zone.addEventListener('pointerup', e => { if (sx === null) return; const dx = e.clientX - sx, dy = e.clientY - sy; sx = null;
+    if (Math.abs(dx) > 30 && Math.abs(dx) > Math.abs(dy)) post({bnav: dx < 0 ? 1 : -1}); });
+  bookKey = e => { if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) return;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') { post({bnav:1}); e.preventDefault(); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { post({bnav:-1}); e.preventDefault(); } };
+  addEventListener('keydown', bookKey);
+  $('#pgn').onsubmit = e => { e.preventDefault(); post({bgo: Math.max(1, Math.min(c.n, parseInt(pgi.value) || 1))}); pgi.blur(); };
+  ficheMsg = e => {
+    if (e.source !== fr.contentWindow || !e.data) return;
+    const d = e.data;
+    if (d.bpage) {
+      if (document.activeElement !== pgi) pgi.value = d.bpage;
+      if (p.page !== d.bpage) { p.page = d.bpage; persist(); }
+      prev.disabled = d.bi <= 1; next.disabled = d.bi >= d.bn;
+    }
+    if (d.go) post({bgo:d.go});
+    if (d.qcm) location.hash = 'c-' + id + '-qcm';
+  };
+}
+
+/* planning */
+function plan(){
+  const t0 = today0();
+  const rows = C.map(c => ({c, p:P[c.id]||{}, d:nextDue(P[c.id])})).filter(x => x.p.lu);
+  const due = rows.filter(x => x.d != null && x.d <= t0).sort((a,b)=>a.d-b.d);
+  const soon = rows.filter(x => x.d != null && x.d > t0 && x.d <= t0 + 14*DAY).sort((a,b)=>a.d-b.d);
+  const later = rows.filter(x => x.d != null && x.d > t0 + 14*DAY).sort((a,b)=>a.d-b.d);
+  const fin = rows.filter(x => x.d == null);
+  const notRead = C.filter(c => c.n && !P[c.id]?.lu).length;
+  const line = (x, isDue) => {
+    const late = isDue ? Math.round((t0 - x.d)/DAY) : 0;
+    return `<div class="row"><div class="num">J+${STEPS[x.p.rev||0]}</div>
+      <div><h3><a href="#c-${x.c.id}">${esc(x.c.t)}</a></h3>
+      <div class="meta">${SUBJ[x.c.s].n} · lue le ${dstr(x.p.luAt)} · ${isDue ? (late ? `en retard de ${late} jour${late>1?'s':''}` : 'à relire aujourd’hui') : 'prévue le ' + dstr(x.d)}</div></div>
+      <div class="acts"><a class="btn" href="#c-${x.c.id}">Relire</a><button class="btn q" data-bq="${x.c.id}">QCM du cours</button>${isDue?`<button class="btn" data-rv="${x.c.id}">✓ Relue</button>`:''}</div></div>`;
+  };
+  $('#view').innerHTML = `<section class="shead"><div class="wrap"><a class="crumb" href="#">← Accueil</a><h1>Planning de révision</h1>
+    <span>Quand tu coches « Fiche lue », la fiche revient ici à J+1, puis J+7, puis J+30. ${notRead} fiche${notRead>1?'s':''} pas encore cochée${notRead>1?'s':''}.</span></div></section>
+    <div class="wrap list">
+      <h2 class="sec">Aujourd’hui (${due.length})</h2>
+      ${due.length ? due.map(x=>line(x,true)).join('') : '<p class="empty">Rien à relire aujourd’hui.</p>'}
+      <h2 class="sec">Dans les 14 prochains jours (${soon.length})</h2>
+      ${soon.length ? soon.map(x=>line(x,false)).join('') : '<p class="empty">Rien de prévu.</p>'}
+      ${later.length ? `<h2 class="sec">Plus tard (${later.length})</h2>${later.map(x=>line(x,false)).join('')}` : ''}
+      ${fin.length ? `<h2 class="sec">Cycle terminé (${fin.length})</h2><p class="meta">${fin.map(x=>esc(x.c.t)).join(' · ')}</p>` : ''}
+    </div>`;
+  $$('[data-rv]').forEach(b => b.onclick = () => { markRevised(b.dataset.rv); plan(); });
+  $$('[data-bq]').forEach(b => b.onclick = async () => { await loadBank(); const c = byId[b.dataset.bq]; const ids = shuffle(BANK.filter(q=>q.c===c.id).map(q=>q.id)); if (ids.length) startSession(ids,'train',c.t); else location.hash = 'c-'+c.id+'-qcm'; });
+  scrollTo(0,0);
+}
+
+/* banque : réglages */
+let cfg = {subj: Object.keys(SUBJ), src:'all', n:15, mode:'exam'};
+async function startErrors(){ await loadBank(); const ids = shuffle(errIds()); if (ids.length) startSession(ids.slice(0,50), 'train', 'Mes erreurs'); else location.hash = 'banque'; }
+async function banque(){
+  $('#view').innerHTML = `<section class="shead"><div class="wrap"><a class="crumb" href="#">← Accueil</a><h1>Banque de QCM</h1><span>Chargement des questions…</span></div></section>`;
+  try { await loadBank(); } catch { $('#view .shead span').textContent = 'Impossible de charger la banque.'; return; }
+  const pool = () => BANK.filter(q => cfg.subj.includes(byId[q.c]?.s) && (cfg.src === 'all' || (cfg.src === 'new' && !B.q[q.id]) || (cfg.src === 'err' && B.q[q.id]?.s < 1) || (cfg.src === 'rv' && P[q.c]?.revoir)));
+  const cnt = k => BANK.filter(q => byId[q.c]?.s === k).length;
+  const ne = errIds().length;
+  $('#view').innerHTML = `<section class="shead"><div class="wrap"><a class="crumb" href="#">← Accueil</a><h1>Banque de QCM</h1>
+    <span>${BANK.length} QCM tirés de toutes tes pages, corrigés item par item et notés au barème EDN (1 · 0,5 · 0,2 · 0).</span></div></section>
+    <div class="wrap setup">
+      ${ne ? `<div class="qbank"><div><b>${ne} question${ne>1?'s':''} ratée${ne>1?'s':''}</b><span>Une question quitte la liste quand tu la réussis sans discordance.</span></div><button class="btn q" id="goerr">Refaire mes erreurs</button></div>` : ''}
+      <fieldset><legend>Matières</legend><div class="opts">
+        <label class="opt"><input type="checkbox" id="all" ${cfg.subj.length===Object.keys(SUBJ).length?'checked':''}> Toutes</label>
+        ${Object.entries(SUBJ).map(([k,s])=>`<label class="opt"><input type="checkbox" name="s" value="${k}" ${cfg.subj.includes(k)?'checked':''}> ${s.n} <small>${cnt(k)}</small></label>`).join('')}
+      </div></fieldset>
+      <fieldset><legend>Questions</legend><div class="opts">
+        ${[['all','Toutes'],['new','Jamais faites'],['err','Mes erreurs'],['rv','Cours marqués « À revoir »']].map(([v,l])=>`<label class="opt"><input type="radio" name="src" value="${v}" ${cfg.src===v?'checked':''}> ${l}</label>`).join('')}
+      </div></fieldset>
+      <fieldset><legend>Nombre de questions</legend><div class="opts">
+        ${[10,15,20,30,50].map(v=>`<label class="opt"><input type="radio" name="n" value="${v}" ${cfg.n===v?'checked':''}> ${v}</label>`).join('')}
+      </div></fieldset>
+      <fieldset><legend>Mode</legend><div class="opts">
+        <label class="opt"><input type="radio" name="mode" value="exam" ${cfg.mode==='exam'?'checked':''}> Examen blanc : correction et note à la fin, chronomètre</label>
+        <label class="opt"><input type="radio" name="mode" value="train" ${cfg.mode==='train'?'checked':''}> Entraînement : correction après chaque question</label>
+      </div></fieldset>
+      <div class="go"><button class="btn q big" id="go">Commencer</button><span id="avail"></span></div>
+      ${B.h.length ? `<h2 class="sec">Tes dernières sessions</h2><table class="hist"><thead><tr><th>Date</th><th>Session</th><th>Note</th><th>/20</th></tr></thead><tbody>${B.h.slice(0,15).map(h=>`<tr><td>${new Date(h.d).toLocaleDateString('fr-FR')}</td><td>${esc(h.t)}${h.m==='exam'?' · examen blanc':''}</td><td>${fmt(h.sc)} / ${h.n}</td><td><b>${fmt(h.sc/h.n*20)}</b></td></tr>`).join('')}</tbody></table>` : ''}
+    </div>`;
+  const upd = () => {
+    cfg.subj = $$('input[name=s]:checked').map(i=>i.value);
+    cfg.src = $('input[name=src]:checked').value; cfg.n = +$('input[name=n]:checked').value; cfg.mode = $('input[name=mode]:checked').value;
+    $('#all').checked = cfg.subj.length === Object.keys(SUBJ).length;
+    const n = pool().length; $('#avail').textContent = `${n} question${n>1?'s':''} disponible${n>1?'s':''}`; $('#go').disabled = !n;
+  };
+  $('#all').onchange = e => { $$('input[name=s]').forEach(i => i.checked = e.target.checked); upd(); };
+  $$('.setup input').forEach(i => { if (i.id !== 'all') i.onchange = upd; });
+  upd();
+  $('#go').onclick = () => {
+    const ids = shuffle(pool().map(q=>q.id)).slice(0, cfg.n);
+    const names = cfg.subj.length === Object.keys(SUBJ).length ? 'Toutes matières' : cfg.subj.map(k=>SUBJ[k].n).join(', ');
+    startSession(ids, cfg.mode, names);
+  };
+  const ge = $('#goerr'); if (ge) ge.onclick = startErrors;
+  scrollTo(0,0);
+}
+
+/* session de QCM (thème sombre) */
+const L = 'ABCDE';
+function qHTML(q, ans, corrected, n, tot){
+  const c = byId[q.c];
+  const r = corrected ? edn(q, ans) : null;
+  return `<div class="qhead"><span>Question ${n} / ${tot}</span><span>${esc(SUBJ[c.s].n)} · ${esc(c.t)}</span></div>
+    ${q.p ? `<div class="qpart">${q.p}</div>` : ''}
+    <p class="qq">${q.q}</p>
+    <div class="items">${q.i.map((it,k)=>{
+      const sel = !!ans[k], bad = corrected && sel !== !!it.v;
+      return `<div class="item ${bad?'bad':''} ${corrected?'cor':''}">
+        <button class="ib" data-k="${k}" aria-pressed="${sel}" ${corrected?'disabled':''}><span class="lt">${L[k]}</span><span class="it">${it.t}</span>${corrected?`<span class="vf ${it.v?'v':'f'}">${it.v?'VRAI':'FAUX'}</span>`:''}</button>
+        ${corrected ? `<div class="corr">${bad?`<p class="miss">${sel?'Tu l’as coché : c’était faux.':'Tu ne l’as pas coché : c’était vrai.'}</p>`:''}
+          ${it.e?`<p>${it.e}</p>`:''}
+          ${it.c?`<div class="crs"><b>📖 Cours</b> ${it.c}</div>`:''}
+          ${it.h?`<div class="hc"><b>Hors cours</b> ${it.h}</div>`:''}</div>` : ''}
+      </div>`; }).join('')}</div>
+    ${r ? `<div class="score s${String(r.s).replace('.','')}">${r.dis === 0 ? 'Tout concordant' : r.dis + ' discordance' + (r.dis>1?'s':'')} : <b>${fmt(r.s)} point${r.s>1?'s':''}</b></div>${q.d ? `<details class="qdef"><summary>Définitions utiles</summary><div>${q.d}</div></details>` : ''}${(q.r||[]).filter(k=>RAP[k]).map((k,j)=>`<details class="rapc"${j?'':' open'}><summary>Rappel de cours : ${RAP[k][0]}</summary>${RAP[k][1]}</details>`).join('')}` : ''}`;
+}
+function record(q, ans){
+  const r = edn(q, ans);
+  const o = B.q[q.id] || {n:0};
+  B.q[q.id] = {s:r.s, n:(o.n||0)+1, t:Date.now()};
+  return r.s;
+}
+let timerI = null;
+async function session(){
+  clearInterval(timerI);
+  if (!S) { location.hash = 'banque'; return; }
+  try { await loadBank(); } catch { $('#view').innerHTML = '<p class="wrap empty">Impossible de charger la banque.</p>'; return; }
+  S.ids = S.ids.filter(id => QBY[id]);
+  if (!S.ids.length) { S = null; saveSession(); location.hash = 'banque'; return; }
+  if (S.fin) return results();
+  const tot = S.ids.length, q = QBY[S.ids[S.i]], ans = S.ans[q.id] ||= [];
+  const corrected = S.mode === 'train' && q.id in S.done;
+  const answered = S.ids.filter(id => (S.ans[id]||[]).some(Boolean)).length;
+  $('#view').innerHTML = `<div class="dark"><div class="wrap qwrap">
+    <div class="qtop"><div><b>${esc(S.title)}</b><span>${S.mode==='exam'?'Examen blanc':'Entraînement'} · ${S.mode==='exam'?`${answered}/${tot} répondues`:`${Object.keys(S.done).length}/${tot} corrigées`}${S.mode==='exam'?' · <span id="tm"></span>':''}</span></div>
+      <button class="dbtn ghost" id="quit">Quitter</button></div>
+    <div class="prog"><i style="width:${(S.i+ (corrected?1:0))/tot*100}%"></i></div>
+    <article class="qcard">${qHTML(q, ans, corrected, S.i+1, tot)}</article>
+    <div class="qnav">
+      ${S.mode==='exam' && S.i>0 ? '<button class="dbtn ghost" id="prev">← Précédente</button>' : '<span></span>'}
+      ${S.mode==='train'
+        ? (corrected ? `<button class="dbtn" id="next">${S.i+1<tot?'Question suivante →':'Voir le résultat'}</button>` : '<button class="dbtn" id="val">Valider</button>')
+        : (S.i+1<tot ? '<button class="dbtn" id="next">Suivante →</button>' : '<button class="dbtn" id="end">Terminer et corriger</button>')}
+    </div>
+    ${S.mode==='exam' ? `<div class="grid-q">${S.ids.map((id,k)=>`<button data-g="${k}" class="${k===S.i?'cur':''} ${(S.ans[id]||[]).some(Boolean)?'ok':''}">${k+1}</button>`).join('')}</div>` : ''}
+  </div></div>`;
+  if (S.mode === 'exam') { const tm = $('#tm'); const tick = () => { const s = Math.floor((Date.now()-S.start)/1000); tm.textContent = `${Math.floor(s/60)} min ${String(s%60).padStart(2,'0')}`; }; tick(); timerI = setInterval(tick, 1000); }
+  if (!corrected) $$('.ib').forEach(b => b.onclick = () => { const k = +b.dataset.k; ans[k] = !ans[k]; b.setAttribute('aria-pressed', !!ans[k]); saveSession(); });
+  const go = i => { S.i = i; saveSession(); session(); scrollTo(0,0); };
+  $('#quit').onclick = () => { if (confirm('Quitter la session ? Les questions déjà corrigées restent enregistrées.')) { finish(false); } };
+  $('#val')?.addEventListener('click', () => { S.done[q.id] = record(q, ans); save(); saveSession(); session(); });
+  $('#next')?.addEventListener('click', () => { if (S.i+1 < tot) go(S.i+1); else finish(true); });
+  $('#prev')?.addEventListener('click', () => go(S.i-1));
+  $('#end')?.addEventListener('click', () => { const left = tot - answered; if (!left || confirm(`${left} question${left>1?'s':''} sans réponse (compteront 0 ou presque). Terminer quand même ?`)) finish(true); });
+  $$('[data-g]').forEach(b => b.onclick = () => go(+b.dataset.g));
+}
+function finish(show){
+  clearInterval(timerI);
+  if (S.mode === 'exam') S.ids.forEach(id => { S.done[id] = record(QBY[id], S.ans[id] || []); });
+  const n = Object.keys(S.done).length;
+  if (n) { const sc = Object.values(S.done).reduce((a,b)=>a+b,0); B.h.unshift({d:Date.now(), n, sc, m:S.mode, t:S.title}); B.h = B.h.slice(0,60); }
+  save();
+  if (!show || !n) { S = null; saveSession(); location.hash = 'banque'; return; }
+  S.fin = true; S.end = Date.now(); saveSession(); results();
+}
+function results(){
+  clearInterval(timerI);
+  const ids = S.ids.filter(id => id in S.done), n = ids.length;
+  const sc = ids.reduce((a,id)=>a+S.done[id],0);
+  const bySub = {};
+  ids.forEach(id => { const k = byId[QBY[id].c].s; (bySub[k] ||= {n:0,s:0}); bySub[k].n++; bySub[k].s += S.done[id]; });
+  const wrong = ids.filter(id => S.done[id] < 1);
+  const dur = S.end ? Math.round((S.end - S.start)/60000) : null;
+  $('#view').innerHTML = `<div class="dark"><div class="wrap qwrap">
+    <div class="res-head"><span>${esc(S.title)} · ${S.mode==='exam'?'examen blanc':'entraînement'}${dur!=null?` · ${dur} min`:''}</span>
+      <div class="big">${fmt(sc)} <small>/ ${n}</small></div><div class="note">soit <b>${fmt(sc/n*20)} / 20</b> au barème EDN</div></div>
+    <table class="hist dk"><thead><tr><th>Matière</th><th>Questions</th><th>Points</th><th>/20</th></tr></thead><tbody>
+      ${Object.entries(bySub).map(([k,v])=>`<tr><td>${SUBJ[k].n}</td><td>${v.n}</td><td>${fmt(v.s)}</td><td><b>${fmt(v.s/v.n*20)}</b></td></tr>`).join('')}</tbody></table>
+    <div class="qnav">${wrong.length?`<button class="dbtn" id="redo">Refaire les ${wrong.length} question${wrong.length>1?'s':''} ratée${wrong.length>1?'s':''}</button>`:'<span></span>'}<button class="dbtn ghost" id="new">Nouvelle session</button></div>
+    <h2 class="dsec">Correction détaillée</h2>
+    ${ids.map((id,k)=>`<article class="qcard">${qHTML(QBY[id], S.ans[id]||[], true, k+1, n)}</article>`).join('')}
+  </div></div>`;
+  $('#new').onclick = () => { S = null; saveSession(); location.hash = 'banque'; };
+  const r = $('#redo'); if (r) r.onclick = () => startSession(shuffle(wrong.slice()), 'train', 'Questions ratées : ' + S.title);
+  scrollTo(0,0);
+}
+
+async function search(q){
+  const v = $('#view');
+  v.innerHTML = `<div class="wrap res"><p class="empty">Recherche…</p></div>`;
+  if (!text) {
+    try { text = await (await fetch('data/text.json')).json(); text.forEach(t => t.n = t.p.map(norm)); }
+    catch { v.innerHTML = `<div class="wrap res"><p class="empty">La recherche n'a pas pu charger le texte des cours.</p></div>`; return; }
+  }
+  const nq = norm(q.trim());
+  if (nq.length < 2) { v.innerHTML = `<div class="wrap res"><p class="empty">Tape au moins 2 lettres.</p></div>`; return; }
+  const hits = [];
+  for (const t of text) t.n.forEach((pg,i) => {
+    const k = pg.indexOf(nq); if (k < 0) return;
+    let cnt = 0, j = k; while (j >= 0) { cnt++; j = pg.indexOf(nq, j+1); }
+    hits.push({c:byId[t.id], page:i+1, k, cnt, raw:t.p[i]});
+  });
+  hits.sort((a,b)=>b.cnt-a.cnt);
+  const shown = hits.slice(0,80);
+  v.innerHTML = `<div class="wrap res"><h1 style="font:700 26px var(--serif);margin:6px 0">« ${esc(q)} » : ${hits.length} page${hits.length>1?'s':''}</h1>
+  ${shown.length ? shown.map(h=>{
+    const a = Math.max(0,h.k-90), b = h.k+nq.length;
+    const snip = esc(h.raw.slice(a,h.k)) + '<mark>' + esc(h.raw.slice(h.k,b)) + '</mark>' + esc(h.raw.slice(b,b+120));
+    return `<a class="hit" href="#c-${h.c.id}-p${h.page}"><b>${esc(h.c.t)}</b> · ${SUBJ[h.c.s].n} · page ${h.page}${h.cnt>1?` · ${h.cnt} fois`:''}<p>${a?'…':''}${snip}…</p></a>`;
+  }).join('') : '<p class="empty">Aucun résultat.</p>'}
+  ${hits.length>80?'<p class="empty">Seuls les 80 premiers résultats sont affichés : précise ta recherche.</p>':''}</div>`;
+  scrollTo(0,0);
+}
+
+function route(){
+  clearInterval(timerI);
+  const h = decodeURIComponent(location.hash.slice(1)).replace(/^c-fc[1-4](?=$|-)(-p\d+)?/, 'c-viro-lutte');
+  $$('.nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + h || (h === 'session' && a.getAttribute('href') === '#banque')));
+  let m;
+  if (!h) return home();
+  if (h === 'annales') return annales();
+  if (h === 'plan') return plan();
+  if (h === 'banque') return banque();
+  if (h === 'session') return session();
+  if ((m = h.match(/^m-(\w+)$/))) return subject(m[1]);
+  if ((m = h.match(/^c-([a-z0-9-]+?)-qcm$/))) return course(m[1],'qcm');
+  if ((m = h.match(/^c-([a-z0-9-]+?)-video$/))) return course(m[1],'video');
+  if ((m = h.match(/^c-([a-z0-9-]+?)-p(\d+)$/))) return course(m[1],'fiche',+m[2]);
+  if ((m = h.match(/^c-([a-z0-9-]+)$/))) return course(m[1],'fiche', P[m[1]]?.page || 1);
+  home();
+}
+$('.brand').onclick = () => { if (!location.hash.slice(1)) setTimeout(home); };
+$('#sform').onsubmit = e => { e.preventDefault(); const q = $('#q').value; if (q.trim()) { if (location.hash) history.pushState(null,'',location.pathname+location.search); search(q); } };
+
+fetch('data/courses.json').then(r=>r.json()).then(d => {
+  C = d; C.forEach(c => byId[c.id] = c);
+  route(); addEventListener('hashchange', route);
+  vjsFrais();
+  addEventListener('lecture', route);   // le bouton « mode de lecture » demande un nouveau rendu
+  initSync(); initDesktop();
+}).catch(() => { $('#view').innerHTML = '<p class="wrap">Impossible de charger la liste des cours.</p>'; });
+}
+addEventListener('message',e=>{const h=e.data&&e.data.qh;if(!h)return;document.querySelectorAll('iframe.qframe').forEach(f=>{if(f.contentWindow===e.source)f.style.height=Math.max(400,h+4)+'px'})});
+</script>
+<div id="offl" hidden></div>
+<script>
+(function(){
+  if(!('serviceWorker' in navigator)) return;
+  const box=document.getElementById('offl'), KEY='offline-done-v';
+  const show=h=>{box.innerHTML=h;box.hidden=false;};
+  async function download(){
+    const L=await (await fetch('files.json',{cache:'no-store'})).json();
+    const c=await caches.open('s1-2a-v1'); let done=0, fail=0; const q=L.files.slice(); const prev=localStorage.getItem(KEY); const CH=new Set(); if(prev&&String(prev)!==String(L.v)){ if(L.chg){ for(const [k,a] of Object.entries(L.chg)) if(+k>+prev) a.forEach(x=>CH.add(x)); } else (L.changed||[]).forEach(x=>CH.add(x)); }
+    show('Téléchargement pour le hors ligne… <progress max="'+q.length+'" value="0"></progress> <span>0 %</span>');
+    const pr=box.querySelector('progress'), sp=box.querySelector('span');
+    try{ if(navigator.storage&&navigator.storage.persist) await navigator.storage.persist(); }catch(e){}
+    async function worker(){ while(q.length){ const f=q.shift();
+      try{ if(CH.has(f)||!(await c.match(f))){ const r=await fetch(f,{cache:'no-store'}); if(!r.ok) throw 0; await c.put(f,r); } }catch(e){ fail++; }
+      done++; pr.value=done; sp.textContent=Math.round(done*100/L.files.length)+' %'; } }
+    await Promise.all([worker(),worker(),worker(),worker(),worker(),worker()]);
+    if(fail){ show('Téléchargement incomplet ('+fail+' fichiers manquants). <button id="ofr">Réessayer</button>'); box.querySelector('#ofr').onclick=download; }
+    else { localStorage.setItem(KEY,L.v); show('✓ Tout est disponible hors ligne. <button class="x" id="ofx">✕</button>'); box.querySelector('#ofx').onclick=()=>box.hidden=true; setTimeout(()=>box.hidden=true,6000); }
+  }
+  navigator.serviceWorker.register('sw.js').then(async()=>{
+    await navigator.serviceWorker.ready;
+    let v=null,F; try{ F=await (await fetch('files.json',{cache:'no-store'})).json(); v=F.v; }catch(e){ return; }
+    if(String(localStorage.getItem(KEY))===String(v)) return;
+    show(''+(localStorage.getItem(KEY)?'Mise à jour des cours disponible. Télécharger ?':'Télécharger les cours et QCM (≈ '+Math.round(F.bytes/1048576)+' Mo) pour les avoir hors ligne ?')+' <button id="ofgo">Télécharger</button><button class="x" id="ofx">✕</button>');
+    box.querySelector('#ofgo').onclick=download; box.querySelector('#ofx').onclick=()=>box.hidden=true;
+  });
+})();
+</script>
+<script>(function(){var b=document.getElementById('thm'),r=document.documentElement,O=['light','dark','royal','vert'],I={light:'☾',dark:'♛',royal:'♣',vert:'☀'},N={light:'mode sombre',dark:'mode doré bordeaux',royal:'mode doré vert foncé',vert:'mode clair'};
+function upd(){var m=r.dataset.theme;if(O.indexOf(m)<0)m=r.dataset.theme='light';b.textContent=I[m];b.setAttribute('aria-label','Passer en '+N[m]);b.title='Thème : clair, sombre, doré bordeaux ou doré vert foncé'}
+function bc(){[].forEach.call(document.querySelectorAll('iframe'),function(f){try{f.contentWindow.postMessage({theme:r.dataset.theme},'*')}catch(e){}})}
+addEventListener('message',function(e){if(e.data&&e.data.ask==='theme'&&e.source)e.source.postMessage({theme:r.dataset.theme},'*')});
+b.onclick=function(){r.dataset.theme=O[(O.indexOf(r.dataset.theme)+1)%O.length];try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}upd();bc()};upd()})();</script>
+<script>(function(){var b=document.getElementById('lec'),O=['scroll','book','page'],
+I={scroll:' 📜',book:' 📖',page:' 📄'},
+N={scroll:'défilement — les pages se suivent de haut en bas',book:'livre — deux pages, on tourne de droite à gauche',page:'une page à la fois, on tourne de droite à gauche'};
+function on(){try{var m=localStorage.getItem('lecture');return O.indexOf(m)<0?'scroll':m}catch(e){return 'scroll'}}
+function upd(){var m=on();b.textContent=I[m];b.setAttribute('aria-pressed',m!=='scroll');
+ b.setAttribute('aria-label','Lecture : '+N[m]+'. Changer de mode');b.title='Lecture : '+N[m]}
+b.onclick=function(){var m=O[(O.indexOf(on())+1)%O.length];try{localStorage.setItem('lecture',m)}catch(e){}upd();
+ if(/^c-[a-z0-9-]+(-p\d+)?$/.test(decodeURIComponent(location.hash.slice(1))))dispatchEvent(new Event('lecture'))};upd()})();</script>
+</body>
+</html>

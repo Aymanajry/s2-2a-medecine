@@ -1,0 +1,418 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prérequis · anatomie 2</title><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;color:#23242e;font:13px/1.5 "DejaVu Sans","Segoe UI",system-ui,sans-serif}
+.pf{width:794px;height:1123px;position:relative;background:#fff;overflow:hidden}.in{position:absolute;left:60px;right:60px;top:46px;height:1016px;overflow:hidden}
+.ft{position:absolute;left:60px;right:60px;bottom:24px;border-top:1px solid #dcdfe6;padding-top:5px;font-size:10px;color:#5b6170;display:flex;justify-content:space-between}
+h1{font:700 27px/1.2 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:8px 0 8px}h2{font:700 16.5px/1.3 "DejaVu Serif",Georgia,serif;color:#fff;background:#3d3a8c;padding:9px 14px;margin:16px 0 9px}
+h3{font:700 14px/1.3 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:12px 0 5px}h4{font:700 12px/1.3 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:9px 0 4px}p{margin:0 0 7px}.sub{color:#5b6170;font-size:12px}
+ul{margin:0 0 7px;padding-left:17px}li{margin:0 0 3px}table{width:100%;border-collapse:collapse;font-size:11.6px;line-height:1.42;margin:0 0 9px}th{background:#eceaf8;color:#3d3a8c;text-align:left;padding:5px 7px;border:1px solid #d6d2ee}td{padding:5px 7px;border:1px solid #dfe1e8;vertical-align:top}
+.bx{padding:9px 13px;margin:9px 0;border-left:4px solid;font-size:12.3px}.bx .h{font-weight:700;font-size:10.5px;text-transform:uppercase;margin-bottom:2px}.bx p:last-child,.bx ul:last-child{margin-bottom:0}
+.train{background:#3d3a8c;color:#fff;border-color:#2c2a6b}.train .h{color:#ffd166}.train a{color:#ffd166;font-weight:700;overflow-wrap:anywhere}.fil{background:#e5f4ec;border-color:#1d7a52}.fil .h{color:#1d7a52}.def{background:#eceaf8;border-color:#3d3a8c}.def .h{color:#3d3a8c}.rose{background:#fce6ee;border-color:#c04a7a}.rose .h{color:#b03a6c}.or{background:#f7edcf;border-color:#b8892b}.or .h{color:#8a6514}.jaune{background:#fffbe3;border-color:#e2c044}.jaune .h{color:#8a6d10}.syn{background:#f4f3fc;border-color:#8c86e0}.syn .h{color:#3d3a8c}
+.hcx{background:#fff3b0;border-radius:3px;padding:0 3px}.rk{color:#a8761a;font-weight:700;background:#f7edcf;border-radius:3px;padding:0 4px}svg{display:block;margin:6px auto;max-width:100%}.cap{font-size:10.8px;color:#5b6170;text-align:center;margin:-2px 0 9px}.im{display:block;margin:10px auto 6px;max-width:calc(100% - 20px);max-height:330px;padding:6px;background:transparent;border:5px double #b8892b;outline:1px solid #8a6514;outline-offset:3px;box-shadow:inset 0 0 0 1px #e2c06a}a{color:#3d3a8c}/* thèmes de l'application (fiches de synthèse seulement) */
+html[data-theme=dark] body{color:#e6e4f0}html[data-theme=dark] .pf{background:#1c1b26}
+html[data-theme=dark] h1{color:#c9c3f7}html[data-theme=dark] h3,html[data-theme=dark] h4{color:#b9b3f5}
+html[data-theme=dark] .sub,html[data-theme=dark] .ft,html[data-theme=dark] .cap{color:#a9a6c6}html[data-theme=dark] .ft{border-color:#34324a}
+html[data-theme=dark] th{background:#2a2750;color:#d8d5f5;border-color:#3a3760}html[data-theme=dark] td{border-color:#34324a}
+html[data-theme=dark] .fil{background:#16302a}html[data-theme=dark] .fil .h{color:#7fd8a8}
+html[data-theme=dark] .def{background:#2a2750}html[data-theme=dark] .def .h,html[data-theme=dark] .syn .h{color:#c9c3f7}
+html[data-theme=dark] .rose{background:#3a1d28}html[data-theme=dark] .rose .h{color:#f29ab4}
+html[data-theme=dark] .or{background:#2e2716}html[data-theme=dark] .or .h{color:#f0d48a}
+html[data-theme=dark] .jaune{background:#2e2a12}html[data-theme=dark] .jaune .h{color:#f3dfae}
+html[data-theme=dark] .syn{background:#24223a}
+html[data-theme=dark] .hcx{background:#5a4a10;color:#fff3b0}html[data-theme=dark] .rk{background:#3a2f14;color:#f0d48a}html[data-theme=dark] a{color:#c9c3f7}
+html[data-theme=royal] body{color:#f6ead2}html[data-theme=royal] .pf{background:#2f0c15}
+html[data-theme=royal] h1{color:#f0d48a}html[data-theme=royal] h2{background:#5a0f1e;border-bottom:2px solid #d9b24c}html[data-theme=royal] h3,html[data-theme=royal] h4{color:#e7c873}
+html[data-theme=royal] .sub,html[data-theme=royal] .ft,html[data-theme=royal] .cap{color:#d9c3a3}html[data-theme=royal] .ft{border-color:#6b2a33}
+html[data-theme=royal] th{background:#521722;color:#f0d48a;border-color:#6b2a33}html[data-theme=royal] td{border-color:#5a2530}
+html[data-theme=royal] .train{background:#5a0f1e;border-color:#d9b24c}html[data-theme=royal] .train .h,html[data-theme=royal] .train a{color:#f0d48a}
+html[data-theme=royal] .fil{background:#1f2e22}html[data-theme=royal] .fil .h{color:#9fd8b0}
+html[data-theme=royal] .def{background:#4a1420;border-color:#d9b24c}html[data-theme=royal] .def .h,html[data-theme=royal] .syn .h{color:#f0d48a}
+html[data-theme=royal] .rose{background:#4a1426}html[data-theme=royal] .rose .h{color:#f2a0bd}
+html[data-theme=royal] .or{background:#3d2a10}html[data-theme=royal] .or .h{color:#f0d48a}
+html[data-theme=royal] .jaune{background:#3a3010}html[data-theme=royal] .jaune .h{color:#f3dfae}
+html[data-theme=royal] .syn{background:#3d1019;border-color:#d9b24c}
+html[data-theme=royal] .hcx{background:#6b5410;color:#fff3b0}html[data-theme=royal] .rk{background:#3d2a10;color:#f0d48a}html[data-theme=royal] a{color:#f0d48a}
+html[data-theme=dark] svg,html[data-theme=royal] svg{background:#fff;border-radius:6px;padding:4px}
+html[data-theme=dark] .pf::before,html[data-theme=dark] .pf::after{background:#1c1b26}html[data-theme=royal] .pf::before,html[data-theme=royal] .pf::after{background:#2f0c15}
+.bx .h{font:700 12.5px/1.35 "DejaVu Serif",Georgia,serif;text-transform:none;margin-bottom:3px}.bx{border-radius:5px}h2{border-radius:5px}th.sec{background:#3d3a8c;color:#fff;font-family:"DejaVu Serif",Georgia,serif}.lien{background:#f4f3fc;border:1.5px dashed #8c86e0}.lien .h{color:#5b54b8}.ret{border:1.6px solid #3d3a8c}.ret .h{color:#3d3a8c}.jaune .h{color:#6f5708}.bx table{margin-top:4px}.phs{display:flex;justify-content:center;gap:12px;align-items:flex-start}.phc img{display:block;margin:4px auto;max-width:100%;height:auto}.phs .cap,.phc .cap{margin:2px 0 8px}.phc img.tdark,.phc img.troyal,.phc img.tvert{display:none}.plan{columns:2;font-size:12.3px;margin:0 0 8px;padding:0;list-style:none}html[data-theme=dark] .phc img.tl{display:none}html[data-theme=dark] .phc img.tdark{display:block}html[data-theme=dark] th.sec{background:#4a45a8;color:#fff}html[data-theme=dark] .lien{background:#24223a;border-color:#b3adf5}html[data-theme=dark] .lien .h,html[data-theme=dark] .ret .h{color:#b3adf5}html[data-theme=dark] .ret{border-color:#b3adf5}html[data-theme=dark] .jaune .h{color:#f3dfae}html[data-theme=royal] .phc img.tl{display:none}html[data-theme=royal] .phc img.troyal{display:block}html[data-theme=royal] th.sec{background:#5a0f1e;color:#fff}html[data-theme=royal] .lien{background:#3a101b;border-color:#e7c873}html[data-theme=royal] .lien .h,html[data-theme=royal] .ret .h{color:#e7c873}html[data-theme=royal] .ret{border-color:#e7c873}html[data-theme=royal] .jaune .h{color:#f3dfae}html[data-theme=vert] .phc img.tl{display:none}html[data-theme=vert] .phc img.tvert{display:block}html[data-theme=vert] th.sec{background:#124934;color:#fff}html[data-theme=vert] .lien{background:#113225;border-color:#e7c873}html[data-theme=vert] .lien .h,html[data-theme=vert] .ret .h{color:#e7c873}html[data-theme=vert] .ret{border-color:#e7c873}html[data-theme=vert] .jaune .h{color:#f3dfae}</style><link rel="stylesheet" href="view.css"></head><body><div id="page-container"><div class="pf" id="pf1"><div class="in"><h2>Le module d'anatomie 2 en un coup d'œil</h2>
+<p>Six séances de deux heures, assurées par le <b>Dr Matthias Herteleer</b>, sous la responsabilité du <b>Pr X. Demondion</b>, en amphithéâtre Séquoia : <b>12, 15, 16 et 17 février</b>, puis <b>17 mars</b> et <b>13 avril 2027</b>. Le programme détaillé n'est pas communiqué à l'avance : le calendrier place ces séances juste avant et pendant le module d'<b>appareil locomoteur</b>, et le Pr Demondion est l'enseignant de la sémiologie radiologique du rachis et des fractures.</p>
+<div class="bx fil"><div class="h">Ce que cette fiche suppose</div><p>Elle est construite comme une <b>boîte à outils d'anatomie générale</b> puis comme un parcours région par région des <b>membres et du rachis</b>, qui est ce dont le second semestre a besoin. Si les séances portent finalement sur d'autres régions, la première moitié de la fiche — vocabulaire, os, articulations, muscles, vaisseaux, nerfs, coupes et imagerie — reste entièrement valable : c'est la grammaire de toute l'anatomie.</p></div>
+<h3>La méthode : décrire une structure</h3>
+<p>Quelle que soit la région, l'enseignant attend toujours la même grille. Apprenez-la, et vous saurez structurer n'importe quelle question.</p>
+<table><thead><tr><th>Pour un os</th><th>Pour une articulation</th><th>Pour un muscle</th></tr></thead><tbody>
+<tr><td>situation et orientation ; type (long, court, plat) ; description face par face ; <b>reliefs</b> (processus, tubercule, fosse, sillon, foramen) ; insertions ; rapports ; vascularisation ; ossification</td><td>type (synoviale, cartilagineuse, fibreuse) ; <b>surfaces</b> articulaires ; moyens d'<b>union</b> (capsule, ligaments) ; moyens de <b>glissement</b> (synoviale, bourses) ; <b>mouvements</b> et amplitudes ; rapports</td><td><b>origine</b>, <b>trajet</b>, <b>terminaison</b> ; <b>innervation</b> ; <b>action</b> ; rapports. Toujours dans cet ordre : c'est le plan de réponse attendu</td></tr>
+</tbody></table>
+<h3>Comment réviser</h3>
+<ul><li>Dessinez. Un schéma légendé, refait de mémoire, vaut dix relectures. Les questions d'anatomie sont souvent des schémas à compléter.</li>
+<li>Pensez en <b>trois dimensions</b> et en <b>coupes</b> : une coupe transversale de bras ou de cuisse, avec ses loges, résume vaisseaux, nerfs et muscles d'un seul coup.</li>
+<li>Reliez toujours l'anatomie à la <b>clinique</b> : pourquoi ce nerf est-il lésé par cette fracture, pourquoi cette artère est-elle le site de ponction, pourquoi cette douleur irradie-t-elle là.</li>
+<li>Utilisez la <b>nomenclature internationale</b> : « fibula » et non péroné, « tibial » et non sciatique poplité interne, « fibulaire » et non péronier. Les anciens noms figurent entre parenthèses dans cette fiche lorsqu'ils restent courants en clinique.</li></ul></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 1 / 20</span></div></div><div class="pf" id="pf2"><div class="in"><h2>1. Le vocabulaire de l'anatomie</h2>
+<h3>1.1 La position anatomique de référence</h3>
+<p>Sujet debout, regard horizontal, membres supérieurs le long du corps, <b>paumes vers l'avant</b>, pieds joints. Toutes les descriptions se font dans cette position : c'est pourquoi le pouce est <b>latéral</b> au membre supérieur, alors qu'il paraît médial lorsque la main est en pronation.</p>
+<h3>1.2 Les plans et les axes</h3>
+<table><thead><tr><th>Plan</th><th>Orientation</th><th>Il sépare</th></tr></thead><tbody>
+<tr><td><b>Sagittal médian</b></td><td>vertical, antéro-postérieur</td><td>droite et gauche ; les plans parallèles sont dits <b>para-sagittaux</b></td></tr>
+<tr><td><b>Frontal</b> (coronal)</td><td>vertical, transversal</td><td>avant et arrière</td></tr>
+<tr><td><b>Transversal</b> (horizontal, axial)</td><td>horizontal</td><td>haut et bas — c'est le plan des coupes de scanner</td></tr>
+</tbody></table>
+<h3>1.3 Les termes de position</h3>
+<table><thead><tr><th>Terme</th><th>Signification</th></tr></thead><tbody>
+<tr><td><b>Supérieur / inférieur</b> (crânial / caudal)</td><td>vers la tête / vers les pieds</td></tr>
+<tr><td><b>Antérieur / postérieur</b> (ventral / dorsal)</td><td>vers l'avant / vers l'arrière</td></tr>
+<tr><td><b>Médial / latéral</b></td><td>près du plan sagittal médian / loin de lui. <b>Médian</b> = sur le plan lui-même</td></tr>
+<tr><td><b>Proximal / distal</b></td><td>pour un membre : près de la racine / loin d'elle</td></tr>
+<tr><td><b>Superficiel / profond</b></td><td>près de la peau / loin d'elle</td></tr>
+<tr><td><b>Homolatéral / controlatéral</b></td><td>du même côté / du côté opposé ; <b>bilatéral</b>, des deux côtés</td></tr>
+<tr><td><b>Palmaire / plantaire</b></td><td>face antérieure de la main / face inférieure du pied — à la main et au pied, on n'emploie pas « antérieur » et « postérieur »</td></tr>
+<tr><td><b>Radial / ulnaire</b>, <b>tibial / fibulaire</b></td><td>équivalents de latéral et médial à l'avant-bras et à la jambe</td></tr>
+</tbody></table>
+<h3>1.4 Les termes de mouvement</h3>
+<table><thead><tr><th>Mouvement</th><th>Définition</th></tr></thead><tbody>
+<tr><td><b>Flexion / extension</b></td><td>dans le plan sagittal. Attention : au genou et aux orteils, la flexion ramène vers l'arrière ; au pied, on parle de <b>flexion dorsale</b> et <b>plantaire</b></td></tr>
+<tr><td><b>Abduction / adduction</b></td><td>dans le plan frontal : écarter de l'axe / rapprocher de l'axe</td></tr>
+<tr><td><b>Rotation médiale / latérale</b></td><td>autour de l'axe longitudinal</td></tr>
+<tr><td><b>Pronation / supination</b></td><td>à l'avant-bras : paume vers l'arrière / paume vers l'avant (« <b>su</b>pination, on porte la <b>soupe</b> »)</td></tr>
+<tr><td><b>Inversion / éversion</b></td><td>au pied : combinaison de supination, adduction et flexion plantaire / l'inverse</td></tr>
+<tr><td><b>Circumduction</b></td><td>combinaison des précédents, décrivant un cône</td></tr>
+<tr><td><b>Opposition</b></td><td>propre au pouce : il va à la rencontre des autres doigts — fonction clé de la main, perdue dans la paralysie du nerf médian</td></tr>
+</tbody></table>
+<div class="bx jaune"><div class="h">Les reliefs osseux : savoir lire les mots</div><p><b>Processus</b> : saillie allongée. <b>Tubercule</b>, <b>tubérosité</b> : saillie arrondie, souvent une insertion. <b>Épicondyle</b> : saillie au-dessus d'un condyle. <b>Condyle</b> : surface articulaire arrondie. <b>Trochlée</b> : surface en poulie. <b>Tête</b>, <b>col</b>, <b>corps</b>. <b>Fosse</b> : dépression. <b>Sillon</b> : gouttière, souvent le passage d'un vaisseau ou d'un nerf. <b>Foramen</b> : orifice. <b>Canal</b>, <b>incisure</b> (échancrure), <b>crête</b>, <b>ligne</b>, <b>épine</b>.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 2 / 20</span></div></div><div class="pf" id="pf3"><div class="in"><h2>2. Os et articulations</h2>
+<h3>2.1 Les types d'os</h3>
+<table><thead><tr><th>Type</th><th>Caractères</th><th>Exemples</th></tr></thead><tbody>
+<tr><td><b>Long</b></td><td>diaphyse, deux épiphyses, métaphyses ; canal médullaire</td><td>fémur, humérus, phalanges</td></tr>
+<tr><td><b>Court</b></td><td>trois dimensions voisines, essentiellement spongieux</td><td>os du carpe et du tarse, vertèbres</td></tr>
+<tr><td><b>Plat</b></td><td>deux tables compactes encadrant du spongieux (diploé au crâne)</td><td>scapula, os coxal, os du crâne, sternum, côtes</td></tr>
+<tr><td><b>Sésamoïde</b></td><td>développé dans un tendon ; il augmente le bras de levier</td><td><b>patella</b> (le plus gros), sésamoïdes du pouce et du gros orteil</td></tr>
+<tr><td><b>Irrégulier</b> et <b>pneumatique</b></td><td>forme complexe ; cavités aériennes</td><td>sphénoïde, ethmoïde, maxillaire (sinus)</td></tr>
+</tbody></table>
+<h3>2.2 Les articulations</h3>
+<table><thead><tr><th>Classe</th><th>Mobilité</th><th>Sous-types et exemples</th></tr></thead><tbody>
+<tr><td><b>Fibreuses</b> (synarthroses)</td><td>nulle ou minime</td><td><b>sutures</b> du crâne ; <b>syndesmoses</b> (membrane interosseuse, tibio-fibulaire distale) ; <b>gomphoses</b> (dent dans son alvéole)</td></tr>
+<tr><td><b>Cartilagineuses</b> (amphiarthroses)</td><td>faible</td><td><b>synchondroses</b> (cartilage de croissance, première articulation sterno-costale) ; <b>symphyses</b> (pubienne, disques intervertébraux)</td></tr>
+<tr><td><b>Synoviales</b> (diarthroses)</td><td>importante</td><td>voir le tableau suivant</td></tr>
+</tbody></table>
+<p>Une articulation synoviale comporte toujours : des <b>surfaces articulaires</b> revêtues de cartilage hyalin, une <b>capsule</b> fibreuse doublée d'une <b>membrane synoviale</b>, une <b>cavité</b> contenant le liquide synovial, des <b>ligaments</b>, et parfois des structures d'adaptation — <b>ménisques</b>, <b>disques</b>, <b>labrums</b> (bourrelets) — ainsi que des <b>bourses séreuses</b> de glissement.</p>
+<table><thead><tr><th>Type de synoviale</th><th>Degrés de liberté</th><th>Exemple</th></tr></thead><tbody>
+<tr><td><b>Sphéroïde</b> (énarthrose)</td><td>3</td><td>scapulo-humérale, coxo-fémorale</td></tr>
+<tr><td><b>Ellipsoïde</b> (condylienne)</td><td>2</td><td>radio-carpienne, métacarpo-phalangienne</td></tr>
+<tr><td><b>En selle</b> (toroïde)</td><td>2</td><td><b>trapézo-métacarpienne</b> du pouce — c'est elle qui permet l'opposition</td></tr>
+<tr><td><b>Trochléenne</b> (ginglyme)</td><td>1</td><td>huméro-ulnaire, interphalangiennes, talo-crurale</td></tr>
+<tr><td><b>Trochoïde</b></td><td>1 (rotation)</td><td>radio-ulnaires proximale et distale, atlo-axoïdienne médiane</td></tr>
+<tr><td><b>Plane</b> (arthrodie)</td><td>glissement</td><td>articulations du carpe, zygapophysaires</td></tr>
+</tbody></table>
+<div class="bx or"><div class="h">Le compromis universel</div><p><b>Plus une articulation est mobile, moins elle est stable.</b> L'épaule, très mobile et peu emboîtée, est la plus souvent luxée ; la hanche, profonde et bien emboîtée, ne se luxe qu'à très haute énergie. Partout, la stabilité vient de trois ordres de moyens : la <b>congruence osseuse</b>, les <b>ligaments et la capsule</b> (stabilité passive), les <b>muscles</b> (stabilité active). C'est la clé de la rééducation : on ne peut pas refaire les ligaments, on peut renforcer les muscles.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 3 / 20</span></div></div><div class="pf" id="pf4"><div class="in"><h2>3. Muscles, vaisseaux, nerfs</h2>
+<h3>3.1 Les muscles</h3>
+<p>Un muscle squelettique comporte un <b>corps charnu</b> et des extrémités tendineuses ; par convention, l'<b>origine</b> est l'insertion la plus fixe ou la plus proximale, la <b>terminaison</b> la plus mobile. Formes : fusiforme, penné, bipenné, digastrique, polygastrique, plat, orbiculaire.</p>
+<ul><li><b>Agoniste</b> : il réalise le mouvement. <b>Antagoniste</b> : il s'y oppose. <b>Synergiste</b> : il l'assiste. <b>Fixateur</b> : il stabilise l'origine.</li>
+<li>Contraction <b>isométrique</b> (longueur constante, posture), <b>concentrique</b> (raccourcissement), <b>excentrique</b> (allongement sous charge — c'est le mode le plus lésionnel, celui des déchirures musculaires).</li>
+<li><b>Muscle polyarticulaire</b> : il croise plusieurs articulations, son action dépend donc de la position des autres (les ischio-jambiers, le droit fémoral, les longs fléchisseurs des doigts).</li>
+<li>Un muscle est entouré d'<b>aponévroses</b> qui délimitent des <b>loges</b> — concept capital : une loge est inextensible, d'où le <b>syndrome des loges</b>.</li></ul>
+<h3>3.2 Les vaisseaux</h3>
+<table><thead><tr><th>Terme</th><th>Définition et intérêt</th></tr></thead><tbody>
+<tr><td><b>Artère</b></td><td>du cœur vers les tissus ; paroi épaisse à trois tuniques (intima, média musculo-élastique, adventice) ; pulsatile</td></tr>
+<tr><td><b>Veine</b></td><td>vers le cœur ; paroi fine, à <b>valvules</b> dans les membres ; réseaux superficiel et profond réunis par des perforantes</td></tr>
+<tr><td><b>Anastomose</b></td><td>communication entre deux vaisseaux ; elle assure une <b>suppléance</b> en cas d'occlusion (cercle artériel du cerveau, arcades palmaires)</td></tr>
+<tr><td><b>Artère terminale</b></td><td>sans anastomose utile : son occlusion donne un <b>infarctus</b> (artère centrale de la rétine, artères cérébrales distales)</td></tr>
+<tr><td><b>Paquet vasculo-nerveux</b></td><td>artère, veines et nerf cheminant ensemble dans une gaine : une plaie en atteint souvent plusieurs</td></tr>
+</tbody></table>
+<h3>3.3 Les nerfs</h3>
+<ul><li>Le <b>système nerveux périphérique</b> comprend 12 paires de nerfs crâniens et 31 paires de <b>nerfs spinaux</b> : 8 cervicaux, 12 thoraciques, 5 lombaux, 5 sacraux, 1 coccygien.</li>
+<li>Chaque nerf spinal naît de la réunion d'une <b>racine ventrale</b> (motrice) et d'une <b>racine dorsale</b> (sensitive, portant le <b>ganglion spinal</b>), puis se divise en un rameau <b>dorsal</b> (muscles profonds du dos et peau du dos) et un rameau <b>ventral</b>, plus volumineux, qui forme les <b>plexus</b>.</li>
+<li><b>Plexus</b> : cervical (C1-C4), <b>brachial (C5-T1)</b>, <b>lombal (L1-L4)</b>, <b>sacral (L4-S4)</b>. Les nerfs thoraciques, eux, restent segmentaires : ce sont les nerfs intercostaux.</li></ul>
+<div class="bx def"><div class="h">Dermatome, myotome, territoire tronculaire</div><p>Un <b>dermatome</b> est le territoire cutané d'une <b>racine</b> ; un <b>myotome</b>, les muscles d'une racine. Un <b>territoire tronculaire</b> est celui d'un <b>nerf</b>, qui reçoit plusieurs racines. D'où la distinction clinique fondamentale : un déficit <b>radiculaire</b> suit une bande (le trajet d'une sciatique), un déficit <b>tronculaire</b> suit le territoire d'un nerf (la main tombante du nerf radial). Repères utiles : <b>C6</b> pouce, <b>C7</b> majeur, <b>C8</b> auriculaire, <b>T4</b> mamelon, <b>T10</b> ombilic, <b>L1</b> pli de l'aine, <b>L4</b> face médiale de la jambe, <b>L5</b> gros orteil, <b>S1</b> bord latéral du pied et talon.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 4 / 20</span></div></div><div class="pf" id="pf5"><div class="in"><h2>4. Le squelette du membre supérieur</h2>
+<h3>4.1 La ceinture scapulaire</h3>
+<ul><li><b>Clavicule</b> : seul lien osseux entre le membre supérieur et le thorax ; en S italique ; très souvent fracturée au tiers moyen, par chute sur l'épaule.</li>
+<li><b>Scapula</b> : os plat triangulaire, posé sur la face postérieure du thorax et relié à lui par des muscles seulement. Reliefs à connaître : <b>épine</b>, qui se prolonge par l'<b>acromion</b> ; <b>processus coracoïde</b> ; <b>cavité glénoïdale</b>, petite et peu creusée, agrandie par le <b>labrum</b> ; fosses supra- et infra-épineuse, fosse subscapulaire ; incisure scapulaire.</li></ul>
+<h3>4.2 L'humérus</h3>
+<p><b>Extrémité proximale</b> : tête sphérique orientée en haut, en dedans et en arrière ; <b>col anatomique</b> ; <b>tubercule majeur</b> (trochiter) et <b>tubercule mineur</b> (trochin), séparés par le <b>sillon intertuberculaire</b> où court le tendon du long biceps ; <b>col chirurgical</b> — siège fréquent des fractures du sujet âgé, au contact du <b>nerf axillaire</b>.</p>
+<p><b>Diaphyse</b> : porte le <b>sillon du nerf radial</b> (gouttière de torsion), qui explique la paralysie radiale des fractures diaphysaires.</p>
+<p><b>Extrémité distale</b> : la <b>trochlée</b> médiale s'articule avec l'ulna, le <b>capitulum</b> latéral avec la tête radiale ; <b>épicondyle médial</b> (épitrochlée), en arrière duquel passe le <b>nerf ulnaire</b> dans sa gouttière, et <b>épicondyle latéral</b> ; fosses coronoïdienne, radiale et <b>olécrânienne</b>.</p>
+<h3>4.3 L'avant-bras et la main</h3>
+<ul><li><b>Ulna</b>, médial : <b>olécrâne</b> et <b>processus coronoïde</b> encadrant l'incisure trochléaire ; il porte l'essentiel de l'articulation du coude.</li>
+<li><b>Radius</b>, latéral : <b>tête</b> cylindrique articulée avec le capitulum et avec l'ulna ; <b>tubérosité radiale</b> (insertion du biceps) ; extrémité distale large, qui porte l'essentiel de l'articulation du poignet, avec le <b>processus styloïde</b>.</li>
+<li>Les deux os sont unis par la <b>membrane interosseuse</b> et les articulations radio-ulnaires proximale et distale, qui permettent la <b>prono-supination</b> : le radius tourne autour de l'ulna.</li>
+<li><b>Carpe</b> : huit os en deux rangées. Proximale, de dehors en dedans : <b>scaphoïde</b>, lunatum, triquétrum, pisiforme. Distale : trapèze, trapézoïde, capitatum, hamatum. Le scaphoïde est le plus souvent fracturé, et sa vascularisation rétrograde explique les pseudarthroses et nécroses. La <b>tabatière anatomique</b> en est le repère de palpation.</li>
+<li><b>Métacarpe</b> (5 os) et <b>phalanges</b> (3 par doigt, 2 au pouce).</li></ul>
+<div class="bx rose"><div class="h">Les associations fracture-nerf du membre supérieur</div><p>Col chirurgical de l'humérus ou luxation d'épaule → <b>nerf axillaire</b>. Diaphyse humérale → <b>nerf radial</b>. Fracture supracondylienne de l'enfant → <b>nerf médian</b> et artère brachiale. Épicondyle médial, luxation du coude → <b>nerf ulnaire</b>. Fracture du radius distal, compression du canal carpien → <b>nerf médian</b>.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 5 / 20</span></div></div><div class="pf" id="pf6"><div class="in"><h2>5. Les muscles et les loges du membre supérieur</h2>
+<h3>5.1 L'épaule</h3>
+<table><thead><tr><th>Groupe</th><th>Muscles</th><th>Innervation</th><th>Action</th></tr></thead><tbody>
+<tr><td><b>Coiffe des rotateurs</b></td><td><b>supra-épineux</b>, <b>infra-épineux</b>, <b>petit rond</b>, <b>subscapulaire</b></td><td>suprascapulaire ; axillaire ; subscapulaires</td><td>stabilisation active de la tête humérale (ils la recentrent) ; abduction initiale et rotations</td></tr>
+<tr><td><b>Superficiels</b></td><td><b>deltoïde</b></td><td><b>nerf axillaire</b> (C5-C6)</td><td>abduction au-delà de 30°, antépulsion, rétropulsion</td></tr>
+<tr><td><b>Thoraco-appendiculaires</b></td><td>grand pectoral, grand dorsal, grand rond</td><td>pectoraux, thoraco-dorsal, subscapulaire</td><td>adduction et rotation médiale</td></tr>
+<tr><td><b>Fixateurs de la scapula</b></td><td>trapèze, rhomboïdes, élévateur de la scapula, <b>dentelé antérieur</b></td><td>accessoire (XI), dorsal de la scapula, <b>thoracique long</b></td><td>sonnette, sans laquelle l'abduction complète est impossible. Une paralysie du nerf thoracique long donne un <b>décollement de la scapula</b></td></tr>
+</tbody></table>
+<h3>5.2 Les loges du bras et de l'avant-bras</h3>
+<table><thead><tr><th>Segment</th><th>Loge</th><th>Muscles</th><th>Nerf</th></tr></thead><tbody>
+<tr><td rowspan="2"><b>Bras</b></td><td><b>antérieure</b></td><td><b>biceps brachial</b>, brachial, coraco-brachial</td><td><b>musculo-cutané</b></td></tr>
+<tr><td><b>postérieure</b></td><td><b>triceps brachial</b></td><td><b>radial</b></td></tr>
+<tr><td rowspan="3"><b>Avant-bras</b></td><td><b>antérieure</b> (fléchisseurs et pronateurs)</td><td>rond pronateur, fléchisseurs radial et ulnaire du carpe, long palmaire, fléchisseurs superficiel et profond des doigts, long fléchisseur du pouce, carré pronateur</td><td><b>médian</b> ++ ; le fléchisseur ulnaire du carpe et la partie médiale du fléchisseur profond sont <b>ulnaires</b></td></tr>
+<tr><td><b>postérieure</b> (extenseurs et supinateur)</td><td>extenseurs des doigts et du carpe, supinateur, long abducteur et extenseurs du pouce</td><td><b>radial</b> (branche postérieure, interosseuse)</td></tr>
+<tr><td><b>latérale</b></td><td>brachio-radial, longs et court extenseurs radiaux du carpe</td><td><b>radial</b></td></tr>
+</tbody></table>
+<div class="bx def"><div class="h">La règle des trois nerfs, à savoir sans hésiter</div><p><b>Médian</b> : les fléchisseurs de l'avant-bras et l'<b>opposition du pouce</b> — c'est le nerf de la <b>prise fine</b>. <b>Ulnaire</b> : les <b>interosseux</b> et la plupart des muscles intrinsèques de la main — c'est le nerf de la <b>force et de la précision des doigts</b>. <b>Radial</b> : <b>tous les extenseurs</b> du coude, du poignet et des doigts — c'est le nerf qui <b>ouvre</b> la main et stabilise le poignet. On retient : le radial ouvre, le médian oppose, l'ulnaire écarte.</p></div>
+<h3>5.3 Les muscles intrinsèques de la main</h3>
+<p><b>Éminence thénar</b> (pouce) : court abducteur, opposant, court fléchisseur — <b>nerf médian</b> ; adducteur du pouce — <b>nerf ulnaire</b>. <b>Éminence hypothénar</b> (auriculaire) et <b>interosseux</b> (dorsaux : abduction ; palmaires : adduction) — <b>nerf ulnaire</b>. <b>Lombricaux</b> : les deux latéraux par le médian, les deux médiaux par l'ulnaire ; ils fléchissent les métacarpo-phalangiennes et étendent les interphalangiennes.</p></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 6 / 20</span></div></div><div class="pf" id="pf7"><div class="in"><h2>6. Vaisseaux et nerfs du membre supérieur</h2>
+<h3>6.1 L'axe artériel</h3>
+<p><b>Artère subclavière</b> → <b>artère axillaire</b> (sous la clavicule) → <b>artère brachiale</b> (au bord inférieur du grand pectoral), médiale au bras, palpable au sillon bicipital médial et repère de la prise de pression artérielle → au pli du coude, elle se divise en <b>artère radiale</b> et <b>artère ulnaire</b>.</p>
+<ul><li>L'<b>artère radiale</b> est le site habituel de <b>prise du pouls</b> et de ponction artérielle, au poignet, latéralement au tendon du fléchisseur radial du carpe.</li>
+<li>Les deux artères forment à la main les <b>arcades palmaires</b> superficielle (surtout ulnaire) et profonde (surtout radiale) : une anastomose de suppléance que teste la <b>manœuvre d'Allen</b> avant toute ponction radiale.</li></ul>
+<h3>6.2 Le retour veineux</h3>
+<p>Réseau <b>profond</b>, satellite des artères, et réseau <b>superficiel</b> : veine <b>céphalique</b> (latérale), veine <b>basilique</b> (médiale), réunies au pli du coude par la veine <b>médiane du coude</b> — site de prélèvement veineux de référence. Les lymphatiques du membre supérieur se drainent vers les <b>nœuds axillaires</b>, ce qui explique le lymphœdème du bras après curage axillaire pour cancer du sein.</p>
+<h3>6.3 Le plexus brachial</h3>
+<p>Il naît des rameaux ventraux de <b>C5 à T1</b>, forme trois <b>troncs</b> (supérieur C5-C6, moyen C7, inférieur C8-T1), puis des divisions et trois <b>faisceaux</b> autour de l'artère axillaire (latéral, médial, postérieur), et enfin les nerfs terminaux.</p>
+<table><thead><tr><th>Nerf</th><th>Racines</th><th>Innerve</th><th>Lésion typique</th></tr></thead><tbody>
+<tr><td><b>Axillaire</b></td><td>C5-C6</td><td>deltoïde, petit rond ; peau du moignon de l'épaule</td><td>luxation d'épaule, fracture du col chirurgical</td></tr>
+<tr><td><b>Musculo-cutané</b></td><td>C5-C7</td><td>loge antérieure du bras ; peau de l'avant-bras latéral</td><td>rare</td></tr>
+<tr><td><b>Radial</b></td><td>C5-T1</td><td>triceps, tous les extenseurs ; première commissure dorsale</td><td><b>gouttière humérale</b> : main tombante</td></tr>
+<tr><td><b>Médian</b></td><td>C6-T1</td><td>fléchisseurs, thénar ; trois premiers doigts à la face palmaire</td><td><b>canal carpien</b>, plaie du poignet</td></tr>
+<tr><td><b>Ulnaire</b></td><td>C8-T1</td><td>intrinsèques de la main ; cinquième doigt</td><td><b>gouttière épitrochléo-olécrânienne</b>, canal de Guyon</td></tr>
+</tbody></table>
+<p>Les atteintes <b>plexiques</b> se répartissent en paralysie <b>supérieure</b> C5-C6 (Duchenne-Erb : épaule et coude, position « du pourboire ») et <b>inférieure</b> C8-T1 (Déjerine-Klumpke : main, griffe, possible syndrome de Claude Bernard-Horner).</p>
+<div class="bx jaune"><div class="h">Trois repères cliniques à connaître</div><p>Le <b>creux axillaire</b> : limite antérieure le grand pectoral, postérieure le grand dorsal ; il contient l'artère et la veine axillaires, le plexus et les <b>nœuds lymphatiques</b>. Le <b>pli du coude</b> : de dehors en dedans, tendon du brachio-radial, tendon du biceps, artère brachiale, nerf médian. Le <b>canal carpien</b> : entre les os du carpe et le rétinaculum des fléchisseurs, il contient les <b>neuf tendons fléchisseurs</b> et le <b>nerf médian</b>, et rien d'autre.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 7 / 20</span></div></div><div class="pf" id="pf8"><div class="in"><h2>7. Le squelette du membre inférieur</h2>
+<h3>7.1 La ceinture pelvienne</h3>
+<p>L'<b>os coxal</b> résulte de la fusion de trois pièces — <b>ilium</b>, <b>ischium</b>, <b>pubis</b> — qui convergent vers l'<b>acétabulum</b>. Reliefs : <b>crête iliaque</b>, épines iliaques antéro-supérieure (repère palpable majeur) et postéro-supérieure, <b>tubérosité ischiatique</b> (sur laquelle on s'assied), <b>grande et petite incisures ischiatiques</b>, <b>foramen obturé</b>, <b>symphyse pubienne</b>. Le bassin est fermé en arrière par le <b>sacrum</b>, relié aux os coxaux par les articulations <b>sacro-iliaques</b>.</p>
+<h3>7.2 Le fémur</h3>
+<p><b>Extrémité proximale</b> : <b>tête</b> sphérique portant la <b>fovéa</b> (insertion du ligament de la tête) ; <b>col</b>, formant avec la diaphyse un <b>angle cervico-diaphysaire</b> d'environ 125° — son augmentation donne le <i>coxa valga</i>, sa diminution le <i>coxa vara</i> ; <b>grand trochanter</b> (insertion des fessiers, repère palpable) et <b>petit trochanter</b> (psoas-iliaque), reliés par les lignes intertrochantériques.</p>
+<p><b>Diaphyse</b> : porte en arrière la <b>ligne âpre</b>. <b>Extrémité distale</b> : deux <b>condyles</b>, médial et latéral, séparés en arrière par la fosse intercondylaire et réunis en avant par la <b>trochlée</b> fémorale, où glisse la patella ; épicondyles médial et latéral.</p>
+<h3>7.3 La jambe et le pied</h3>
+<ul><li><b>Tibia</b>, médial et porteur : <b>plateau tibial</b> à deux cavités glénoïdales séparées par les épines ; <b>tubérosité tibiale</b> antérieure (insertion du tendon patellaire) ; face médiale sous-cutanée sur toute sa longueur ; <b>malléole médiale</b> en bas.</li>
+<li><b>Fibula</b>, latérale, non porteuse : sa <b>tête</b>, palpable sous le genou, est le repère du <b>nerf fibulaire commun</b> ; sa <b>malléole latérale</b> descend plus bas que la médiale.</li>
+<li><b>Patella</b> : le plus gros os sésamoïde, dans le tendon du quadriceps ; elle augmente le bras de levier de l'extension.</li>
+<li><b>Tarse</b> (7 os) : <b>talus</b> (qui reçoit tout le poids du corps et n'a aucune insertion musculaire, d'où une vascularisation précaire), <b>calcanéus</b> (le talon, où s'insère le tendon calcanéen), naviculaire, cuboïde, trois cunéiformes. Puis <b>métatarse</b> (5) et <b>phalanges</b>.</li>
+<li>Le pied s'organise en <b>trois arches</b> — deux longitudinales (médiale, haute, et latérale, basse) et une transversale — maintenues par les ligaments et l'<b>aponévrose plantaire</b>. Leur effondrement donne le pied plat, leur exagération le pied creux.</li></ul>
+<div class="bx or"><div class="h">Les deux grandes différences entre les membres</div><p>Le membre <b>supérieur</b> est fait pour la <b>mobilité</b> et la préhension : articulations peu emboîtées, grande amplitude, main très spécialisée. Le membre <b>inférieur</b> est fait pour la <b>stabilité</b> et la locomotion : articulations emboîtées, ligaments puissants, pied en arches. Cette opposition explique la traumatologie : luxations à l'épaule, fractures sur os porteur en bas.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 8 / 20</span></div></div><div class="pf" id="pf9"><div class="in"><h2>8. Muscles, vaisseaux et nerfs du membre inférieur</h2>
+<h3>8.1 Les groupes musculaires</h3>
+<table><thead><tr><th>Région</th><th>Groupe</th><th>Muscles</th><th>Nerf</th><th>Action</th></tr></thead><tbody>
+<tr><td rowspan="3"><b>Hanche</b></td><td>fléchisseurs</td><td><b>psoas-iliaque</b>, droit fémoral, sartorius</td><td>fémoral, plexus lombal</td><td>flexion</td></tr>
+<tr><td>abducteurs</td><td><b>moyen et petit fessiers</b></td><td><b>glutéal supérieur</b></td><td>abduction et <b>stabilisation du bassin</b> en appui monopodal — leur insuffisance donne le signe de <b>Trendelenburg</b></td></tr>
+<tr><td>extenseurs</td><td><b>grand fessier</b></td><td>glutéal inférieur</td><td>extension, rotation latérale ; essentiel pour monter les escaliers et se relever</td></tr>
+<tr><td rowspan="3"><b>Cuisse</b></td><td><b>antérieure</b></td><td><b>quadriceps fémoral</b> (droit fémoral, vastes médial, latéral, intermédiaire), sartorius</td><td><b>fémoral</b> (L2-L4)</td><td><b>extension du genou</b> ; verrouillage de l'appui</td></tr>
+<tr><td><b>postérieure</b></td><td><b>ischio-jambiers</b> : biceps fémoral, semi-tendineux, semi-membraneux</td><td><b>sciatique</b> (tibial)</td><td>flexion du genou, extension de la hanche</td></tr>
+<tr><td><b>médiale</b></td><td>adducteurs, gracile, pectiné</td><td><b>obturateur</b></td><td>adduction</td></tr>
+<tr><td rowspan="3"><b>Jambe</b></td><td><b>antérieure</b></td><td><b>tibial antérieur</b>, long extenseur des orteils et de l'hallux</td><td><b>fibulaire profond</b></td><td><b>flexion dorsale</b> : relever le pied</td></tr>
+<tr><td><b>latérale</b></td><td>long et court fibulaires</td><td><b>fibulaire superficiel</b></td><td>éversion</td></tr>
+<tr><td><b>postérieure</b></td><td><b>triceps sural</b> (gastrocnémiens + soléaire) → <b>tendon calcanéen</b> ; tibial postérieur, longs fléchisseurs</td><td><b>tibial</b></td><td><b>flexion plantaire</b> : la propulsion de la marche</td></tr>
+</tbody></table>
+<h3>8.2 Les vaisseaux</h3>
+<p><b>Artère iliaque externe</b> → <b>artère fémorale</b> (sous le ligament inguinal, au <b>trigone fémoral</b> : de dehors en dedans, nerf fémoral, artère, veine — moyen mnémotechnique <b>« NAV »</b>) → elle donne l'artère profonde de la cuisse → <b>artère poplitée</b> (en arrière du genou, au contact de l'os : d'où son risque dans les luxations et les fractures supracondyliennes) → <b>artère tibiale antérieure</b>, qui devient <b>dorsale du pied</b> (pouls du dos du pied), et <b>tronc tibio-fibulaire</b> donnant l'<b>artère tibiale postérieure</b> (pouls rétro-malléolaire médial).</p>
+<p>Retour veineux : réseau profond et réseau superficiel, avec la <b>grande veine saphène</b> (médiale, de la malléole médiale au trigone fémoral) et la <b>petite veine saphène</b> (postérieure, jusqu'au creux poplité). Le retour dépend de la <b>pompe musculaire du mollet</b> et des <b>valvules</b> : leur défaillance fait les varices, l'immobilité fait la thrombose.</p>
+<h3>8.3 Les nerfs</h3>
+<table><thead><tr><th>Nerf</th><th>Racines</th><th>Territoire moteur</th><th>Repère de lésion</th></tr></thead><tbody>
+<tr><td><b>Fémoral</b></td><td>L2-L4</td><td>quadriceps, psoas</td><td>hématome du psoas ; réflexe rotulien aboli</td></tr>
+<tr><td><b>Obturateur</b></td><td>L2-L4</td><td>adducteurs</td><td>chirurgie pelvienne</td></tr>
+<tr><td><b>Glutéal supérieur</b></td><td>L4-S1</td><td>moyen fessier</td><td>injection intramusculaire mal placée : Trendelenburg</td></tr>
+<tr><td><b>Sciatique</b></td><td>L4-S3</td><td>ischio-jambiers, puis tout ce qui est sous le genou</td><td>luxation de hanche ; il se divise au creux poplité</td></tr>
+<tr><td><b>Fibulaire commun</b></td><td>L4-S2</td><td>loges antérieure et latérale de la jambe</td><td><b>col de la fibula</b> : steppage</td></tr>
+<tr><td><b>Tibial</b></td><td>L4-S3</td><td>loge postérieure, plante</td><td>creux poplité, tunnel tarsien ; réflexe achilléen</td></tr>
+</tbody></table></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 9 / 20</span></div></div><div class="pf" id="pf10"><div class="in"><h2>9. Le rachis</h2>
+<h3>9.1 L'organisation générale</h3>
+<p>33 à 34 vertèbres : <b>7 cervicales, 12 thoraciques, 5 lombales</b>, 5 sacrales soudées en sacrum, 4 ou 5 coccygiennes. Courbures alternées dans le plan sagittal : <b>lordose</b> cervicale, <b>cyphose</b> thoracique, <b>lordose</b> lombale, cyphose sacrée. Elles donnent au rachis sa résistance : elle est proportionnelle au carré du nombre de courbures, plus un.</p>
+<p>Une <b>vertèbre type</b> comporte : un <b>corps</b> en avant (qui grossit de haut en bas, suivant la charge), un <b>arc</b> en arrière fait de deux <b>pédicules</b> et deux <b>lames</b>, délimitant le <b>foramen vertébral</b> ; et sept processus — un <b>épineux</b>, deux <b>transverses</b>, quatre <b>articulaires</b> (zygapophyses). Les <b>foramens intervertébraux</b>, entre deux pédicules, livrent passage aux nerfs spinaux.</p>
+<h3>9.2 Les particularités régionales</h3>
+<table><thead><tr><th>Région</th><th>Particularités</th><th>Mobilité</th></tr></thead><tbody>
+<tr><td><b>Cervicale</b></td><td><b>foramen transversaire</b> livrant passage à l'<b>artère vertébrale</b> (de C6 à C1) ; processus épineux bifides. <b>C1 (atlas)</b> : pas de corps ni d'épineuse, un anneau. <b>C2 (axis)</b> : la <b>dent</b> (processus odontoïde), pivot de la rotation de la tête. <b>C7</b> : épineuse longue et saillante, repère de comptage</td><td>la plus mobile : flexion-extension, inclinaison, <b>rotation</b> (surtout en C1-C2)</td></tr>
+<tr><td><b>Thoracique</b></td><td><b>fossettes costales</b> sur les corps et les processus transverses : articulation avec les côtes ; épineuses longues, très obliques, imbriquées</td><td>la moins mobile, du fait de la cage thoracique ; surtout rotation</td></tr>
+<tr><td><b>Lombale</b></td><td>corps volumineux ; processus <b>costiformes</b> ; processus articulaires à orientation sagittale</td><td>flexion-extension ++, peu de rotation</td></tr>
+<tr><td><b>Sacrum et coccyx</b></td><td>vertèbres soudées ; <b>foramens sacraux</b> ; articulations sacro-iliaques</td><td>quasi nulle</td></tr>
+</tbody></table>
+<h3>9.3 Le disque et les moyens d'union</h3>
+<p>Le <b>disque intervertébral</b> comporte un <b>nucleus pulposus</b> central, gélatineux et hydrophile, qui amortit, et un <b>anulus fibrosus</b> périphérique, fait de lamelles concentriques. La <b>hernie discale</b> survient lorsque le nucleus franchit une fissure de l'anulus, le plus souvent en <b>postéro-latéral</b> — là où le ligament longitudinal postérieur est le plus étroit — et comprime alors la racine.</p>
+<p>Ligaments : <b>longitudinal antérieur</b> (large, résistant, il limite l'extension) et <b>longitudinal postérieur</b> (plus étroit en arrière des corps), <b>ligaments jaunes</b> entre les lames, interépineux, supra-épineux, intertransversaires.</p>
+<h3>9.4 Le contenu du canal</h3>
+<p>La <b>moelle spinale</b> s'étend du foramen magnum au <b>bord inférieur de L1 ou au bord supérieur de L2</b> chez l'adulte, où elle se termine par le <b>cône médullaire</b>. En dessous, le canal ne contient que les racines lombo-sacrées : c'est la <b>queue de cheval</b>. La moelle est entourée des trois méninges — dure-mère, arachnoïde, pie-mère — le liquide cérébrospinal circulant dans l'espace sub-arachnoïdien, qui se poursuit jusqu'en S2 (cul-de-sac dural).</p>
+<div class="bx rose"><div class="h">D'où la ponction lombaire</div><p>Elle se pratique en <b>L4-L5 ou L3-L4</b>, c'est-à-dire <b>sous la terminaison de la moelle</b> : l'aiguille n'y rencontre que des racines flottantes, qu'elle écarte. Le repère de la ligne joignant les crêtes iliaques (ligne de Tuffier) correspond à L4. En raison de la croissance différentielle, la moelle du nouveau-né descend plus bas (L3) : on ponctionne alors plus bas encore.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 10 / 20</span></div></div><div class="pf" id="pf11"><div class="in"><h2>10. Les grandes articulations, région par région</h2>
+<h3>10.1 L'épaule</h3>
+<p>Cinq articulations fonctionnent ensemble : <b>scapulo-humérale</b> (sphéroïde, la vraie articulation), <b>acromio-claviculaire</b>, <b>sterno-costo-claviculaire</b>, et deux espaces de glissement — <b>sous-acromial</b> (« seconde articulation de l'épaule ») et <b>scapulo-thoracique</b>. L'abduction complète associe 120° de scapulo-humérale et 60° de sonnette scapulaire : c'est le <b>rythme scapulo-huméral</b>.</p>
+<p>Stabilité : <b>labrum</b> glénoïdal, capsule et ligaments gléno-huméraux (faibles), et surtout la <b>coiffe des rotateurs</b>. D'où la fréquence des luxations <b>antéro-internes</b> et des conflits sous-acromiaux.</p>
+<h3>10.2 Le coude</h3>
+<p>Une capsule, trois articulations : <b>huméro-ulnaire</b> (trochléenne : flexion-extension), <b>huméro-radiale</b> (sphéroïde), <b>radio-ulnaire proximale</b> (trochoïde : prono-supination). Ligaments collatéraux médial et latéral ; <b>ligament annulaire</b> du radius — dont l'échappement donne la <b>pronation douloureuse</b> du jeune enfant, tiré par le bras.</p>
+<h3>10.3 La hanche</h3>
+<p><b>Sphéroïde très emboîtée</b> : l'acétabulum, agrandi par le <b>labrum</b>, couvre largement la tête fémorale. Capsule épaisse renforcée par trois ligaments puissants (ilio-fémoral, pubo-fémoral, ischio-fémoral) ; ligament de la tête fémorale, qui porte une artère accessoire. Vascularisation de la tête : essentiellement <b>rétrograde</b>, par les artères circonflexes remontant le long du col — d'où le risque de <b>nécrose</b> après fracture cervicale déplacée.</p>
+<h3>10.4 Le genou</h3>
+<p>La plus grande et la plus complexe : <b>fémoro-tibiale</b> (deux compartiments) et <b>fémoro-patellaire</b>, dans une même cavité. Surfaces peu congruentes, corrigées par les <b>ménisques</b> médial (en C, moins mobile, donc plus souvent lésé) et latéral (en O).</p>
+<ul><li><b>Ligaments croisés</b>, intra-articulaires mais extra-synoviaux : l'<b>antérieur</b> s'oppose au tiroir antérieur du tibia, le <b>postérieur</b> au tiroir postérieur. Ils assurent la stabilité <b>antéro-postérieure et rotatoire</b>.</li>
+<li><b>Ligaments collatéraux</b> : le <b>tibial</b> (médial) s'oppose au valgus, le <b>fibulaire</b> (latéral) au varus.</li>
+<li>L'<b>appareil extenseur</b> : quadriceps → tendon quadricipital → patella → tendon patellaire → tubérosité tibiale. Sa rupture en un point quelconque abolit l'extension active.</li>
+<li>Nombreuses <b>bourses</b>, dont la bourse pré-patellaire (hygroma du « genou de la femme de ménage ») et le <b>creux poplité</b> en arrière (kyste de Baker).</li></ul>
+<h3>10.5 La cheville et le pied</h3>
+<p><b>Talo-crurale</b> : trochléenne, entre la <b>mortaise</b> tibio-fibulaire et la poulie du talus ; un seul degré de liberté, la flexion dorsale et plantaire. Elle est plus stable en flexion dorsale (la poulie, plus large en avant, s'y encastre) — d'où les entorses en flexion plantaire. Ligaments : <b>collatéral latéral</b> en trois faisceaux (talo-fibulaire antérieur, calcanéo-fibulaire, talo-fibulaire postérieur), le plus souvent lésé ; <b>collatéral médial</b> ou deltoïdien, très résistant.</p>
+<p><b>Articulation subtalaire</b> et <b>transverse du tarse</b> (Chopart) : inversion et éversion, qui adaptent le pied au sol. <b>Lisfranc</b> : tarso-métatarsienne.</p>
+<div class="bx jaune"><div class="h">Le réflexe mécanique</div><p>Une articulation à un degré de liberté (coude, genou en extension, cheville) résiste mal aux contraintes hors de son plan : c'est ainsi qu'on se tord la cheville ou qu'on rompt un ligament collatéral du genou. Une articulation à trois degrés (épaule, hanche) tolère tout, mais se luxe.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 11 / 20</span></div></div><div class="pf" id="pf12"><div class="in"><h2>11. Lire une coupe et une image</h2>
+<h3>11.1 Les conventions de lecture</h3>
+<ul><li>Une <b>coupe transversale</b> (scanner, IRM) est regardée <b>par les pieds</b> : la <b>droite du patient est à gauche de l'image</b>, l'avant du patient en haut.</li>
+<li>Une <b>radiographie de face</b> se lit comme si l'on faisait face au patient : même règle.</li>
+<li>Toujours identifier d'abord un <b>repère fixe</b> — le rachis, le sternum, la trachée sur une coupe thoracique ; le fémur et les loges sur une coupe de cuisse — puis se repérer de proche en proche.</li></ul>
+<h3>11.2 Ce que montre chaque examen</h3>
+<table><thead><tr><th>Examen</th><th>Densité ou signal</th><th>Ce qu'il voit bien</th></tr></thead><tbody>
+<tr><td><b>Radiographie</b></td><td>du plus noir au plus blanc : air, graisse, eau et parties molles, os, métal</td><td>l'<b>os</b> et les calcifications ; les parties molles très mal</td></tr>
+<tr><td><b>Scanner</b></td><td>même échelle, en unités Hounsfield ; fenêtres osseuse et parties molles</td><td>l'os en détail, les traits de fracture complexes ; avec injection, les vaisseaux</td></tr>
+<tr><td><b>IRM</b></td><td>T1 : la graisse est blanche, l'eau noire. T2 et séquences à saturation de graisse : l'<b>eau est blanche</b></td><td>les <b>parties molles</b>, la moelle osseuse, le cartilage, les disques, les nerfs ; l'<b>œdème</b> est le marqueur universel de souffrance</td></tr>
+<tr><td><b>Échographie</b></td><td>échogénicité ; l'os arrête les ultrasons (cône d'ombre)</td><td>tendons, muscles, épanchements, vaisseaux au Doppler ; examen <b>dynamique</b> et guide des gestes</td></tr>
+</tbody></table>
+<h3>11.3 Les coupes à savoir reconstituer</h3>
+<p><b>Coupe de bras</b> : l'humérus au centre ; en avant la loge antérieure (biceps, brachial) avec le nerf musculo-cutané, en dedans le paquet brachial (artère, veines, nerf médian, nerf ulnaire) ; en arrière le triceps, et le <b>nerf radial dans son sillon</b> contre l'os.</p>
+<p><b>Coupe de cuisse</b> : le fémur, légèrement postérieur ; en avant la loge antérieure (quadriceps) avec le nerf fémoral et l'artère fémorale en dedans ; en dedans la loge des adducteurs avec le nerf obturateur ; en arrière la loge postérieure (ischio-jambiers) avec le nerf sciatique.</p>
+<p><b>Coupe de jambe</b> : tibia en avant et en dedans, fibula en dehors, unis par la membrane interosseuse qui sépare la loge antérieure (tibial antérieur, <b>nerf fibulaire profond</b>) de la loge postérieure (triceps sural en superficie, tibial postérieur et longs fléchisseurs en profondeur avec le <b>paquet tibial postérieur</b>) ; en dehors la loge latérale (fibulaires, nerf fibulaire superficiel).</p>
+<p><b>Coupe de rachis lombal</b> : corps vertébral en avant, canal au centre, processus épineux en arrière ; les <b>pédicules</b> relient les deux ; dans les foramens, les racines ; de part et d'autre, les muscles spinaux et, en avant, le psoas.</p>
+<div class="bx def"><div class="h">Pourquoi les loges comptent autant</div><p>Une coupe se lit en <b>loges</b>, et non muscle par muscle. Chaque loge a <b>un nerf</b> et <b>une fonction</b>. Connaître les loges permet de prédire, à partir d'un déficit, quel nerf est atteint et où ; et de comprendre qu'un saignement dans une loge inextensible donne un <b>syndrome des loges</b>.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 12 / 20</span></div></div><div class="pf" id="pf13"><div class="in"><h2>12. Le thorax : paroi et diaphragme</h2>
+<h3>13.1 La cage thoracique</h3>
+<p>En arrière les <b>12 vertèbres thoraciques</b>, latéralement les <b>12 paires de côtes</b>, en avant le <b>sternum</b> (manubrium, corps, processus xiphoïde). L'<b>angle sternal</b> (de Louis), jonction manubrio-sternale, est le repère palpable majeur : il correspond à la <b>2<sup>e</sup> côte</b>, au disque T4-T5, à la bifurcation trachéale et à la limite du médiastin supérieur.</p>
+<ul><li>Côtes <b>vraies</b> (1 à 7, cartilage propre jusqu'au sternum), <b>fausses</b> (8 à 10, cartilage commun) et <b>flottantes</b> (11 et 12).</li>
+<li>Chaque côte porte en dessous un <b>sillon costal</b> contenant, de haut en bas, la <b>veine, l'artère et le nerf intercostaux</b> — moyen mnémotechnique <b>« VAN »</b>. D'où la règle : une ponction pleurale se fait <b>au bord supérieur de la côte inférieure</b>, pour éviter le paquet.</li>
+<li>Muscles : intercostaux externes (inspirateurs), internes et intimes ; muscles inspirateurs accessoires (scalènes, sterno-cléido-mastoïdiens), dont la mise en jeu signe une détresse respiratoire.</li></ul>
+<h3>13.2 Le diaphragme</h3>
+<p>Muscle inspirateur principal, en forme de double coupole, séparant thorax et abdomen. Innervation par les <b>nerfs phréniques</b> (<b>C3, C4, C5</b> — « C3-4-5 keep the diaphragm alive ») : d'où la paralysie diaphragmatique des lésions cervicales hautes, et la douleur scapulaire d'une irritation diaphragmatique.</p>
+<table><thead><tr><th>Orifice</th><th>Niveau</th><th>Contenu</th></tr></thead><tbody>
+<tr><td><b>Veine cave inférieure</b></td><td><b>T8</b></td><td>veine cave inférieure, nerf phrénique droit</td></tr>
+<tr><td><b>Œsophagien</b></td><td><b>T10</b></td><td>œsophage, nerfs vagues</td></tr>
+<tr><td><b>Aortique</b></td><td><b>T12</b></td><td>aorte, conduit thoracique, veine azygos</td></tr>
+</tbody></table>
+<p>Moyen mnémotechnique : « <b>8, 10, 12</b> » pour cave, œsophage, aorte — et le nombre de lettres va croissant.</p>
+<h3>13.3 Les repères de surface</h3>
+<ul><li>Lignes verticales : médio-sternale, médio-claviculaire, axillaires antérieure, moyenne et postérieure, scapulaire, para-vertébrale.</li>
+<li><b>Projection du cœur</b> : le choc de pointe se palpe au <b>5<sup>e</sup> espace intercostal gauche, sur la ligne médio-claviculaire</b>. Foyers d'auscultation : aortique au 2<sup>e</sup> espace droit, pulmonaire au 2<sup>e</sup> espace gauche, tricuspide à l'appendice xiphoïde, mitral à la pointe.</li>
+<li><b>Ponction pleurale</b> : en zone de matité, en pleine matité, au bord supérieur de la côte, habituellement sur la ligne axillaire postérieure. <b>Exsufflation d'un pneumothorax compressif</b> : 2<sup>e</sup> espace intercostal sur la ligne médio-claviculaire, ou 4<sup>e</sup>-5<sup>e</sup> espace sur la ligne axillaire moyenne.</li></ul>
+<div class="bx rose"><div class="h">Le volet costal et le pneumothorax</div><p>Un <b>volet costal</b> (au moins trois côtes fracturées en deux endroits) donne une <b>respiration paradoxale</b> : le segment s'enfonce à l'inspiration. Un <b>pneumothorax compressif</b> associe détresse respiratoire, tympanisme, abolition du murmure vésiculaire, turgescence jugulaire et déviation trachéale du côté opposé : c'est une urgence d'exsufflation immédiate, sans attendre la radiographie.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 13 / 20</span></div></div><div class="pf" id="pf14"><div class="in"><h2>13. Le médiastin, le cœur et les gros vaisseaux</h2>
+<h3>14.1 Les divisions du médiastin</h3>
+<p>Espace médian entre les deux plèvres, du défilé cervico-thoracique au diaphragme. On le divise en <b>supérieur</b> et <b>inférieur</b> par le plan de l'angle sternal (T4-T5) ; le médiastin inférieur comprend l'<b>antérieur</b> (en avant du péricarde : thymus), le <b>moyen</b> (le cœur et son péricarde) et le <b>postérieur</b> (œsophage, aorte descendante, conduit thoracique, veine azygos, chaînes sympathiques).</p>
+<p>Le <b>médiastin supérieur</b> contient, d'avant en arrière : le thymus, le tronc veineux brachio-céphalique gauche et la veine cave supérieure, la <b>crosse aortique</b> et ses trois branches (tronc brachio-céphalique, carotide commune gauche, subclavière gauche), la trachée et sa bifurcation, l'œsophage, et le <b>nerf laryngé récurrent gauche</b>, qui contourne la crosse — d'où la dysphonie des tumeurs médiastinales.</p>
+<h3>14.2 Le cœur</h3>
+<p>Dans le <b>péricarde</b> (fibreux et séreux, avec un feuillet pariétal et un feuillet viscéral ou épicarde). Quatre cavités : oreillettes droite et gauche, ventricules droit et gauche. Le <b>ventricule droit</b> est antérieur, le <b>ventricule gauche</b> forme la pointe et le bord gauche ; l'oreillette gauche est la cavité la plus <b>postérieure</b> — d'où la dysphagie des grosses oreillettes gauches.</p>
+<table><thead><tr><th>Valve</th><th>Entre</th><th>Foyer d'auscultation</th></tr></thead><tbody>
+<tr><td><b>Tricuspide</b></td><td>oreillette et ventricule droits</td><td>appendice xiphoïde</td></tr>
+<tr><td><b>Pulmonaire</b></td><td>ventricule droit et tronc pulmonaire</td><td>2<sup>e</sup> espace intercostal gauche</td></tr>
+<tr><td><b>Mitrale</b> (bicuspide)</td><td>oreillette et ventricule gauches</td><td>pointe</td></tr>
+<tr><td><b>Aortique</b></td><td>ventricule gauche et aorte</td><td>2<sup>e</sup> espace intercostal droit</td></tr>
+</tbody></table>
+<h3>14.3 La vascularisation du cœur</h3>
+<p>Les <b>artères coronaires</b> naissent de l'aorte initiale, au-dessus des sigmoïdes.</p>
+<ul><li><b>Coronaire gauche</b> : tronc commun court, puis <b>interventriculaire antérieure</b> (paroi antérieure et septum antérieur) et <b>circonflexe</b> (paroi latérale).</li>
+<li><b>Coronaire droite</b> : ventricule droit, paroi inférieure, et dans la majorité des cas les <b>nœuds sinusal et atrio-ventriculaire</b> — d'où les blocs des infarctus inférieurs.</li>
+<li>La perfusion coronaire se fait en <b>diastole</b> : toute tachycardie, qui raccourcit la diastole, aggrave l'ischémie.</li></ul>
+<h3>14.4 Les repères vasculaires utiles</h3>
+<p><b>Veine cave supérieure</b> : formée par les deux troncs veineux brachio-céphaliques. <b>Voie veineuse centrale</b> : abord jugulaire interne (en dehors de la carotide, dans le triangle du sterno-cléido-mastoïdien) ou subclavier (sous la clavicule, risque de pneumothorax) ; l'extrémité doit se projeter à la jonction cavo-atriale. <b>Aorte</b> : ascendante, crosse, descendante thoracique puis abdominale, qui se bifurque en artères iliaques communes en <b>L4</b>.</p></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 14 / 20</span></div></div><div class="pf" id="pf15"><div class="in"><h2>14. Les poumons, la plèvre et les voies aériennes</h2>
+<h3>15.1 L'arbre aérien</h3>
+<p><b>Voies aériennes supérieures</b> : cavités nasales, pharynx (naso-, oro-, laryngo-pharynx), larynx. Le larynx est l'organe de la phonation et le verrou des voies aériennes : <b>cartilage thyroïde</b> (pomme d'Adam), <b>cricoïde</b> (seul anneau complet, repère de la cricothyroïdotomie), épiglotte, cordes vocales ; innervation par les nerfs laryngés, branches du <b>nerf vague</b>.</p>
+<p><b>Trachée</b> : de C6 à T4-T5, maintenue par des anneaux cartilagineux incomplets en arrière. Elle se divise en deux <b>bronches principales</b> : la <b>droite est plus verticale, plus courte et plus large</b> — d'où l'inhalation préférentielle des corps étrangers et des liquides à droite, et l'intubation sélective droite si la sonde est trop enfoncée.</p>
+<h3>15.2 Les poumons</h3>
+<table><thead><tr><th></th><th>Poumon droit</th><th>Poumon gauche</th></tr></thead><tbody>
+<tr><td><b>Lobes</b></td><td><b>3</b> : supérieur, moyen, inférieur</td><td><b>2</b> : supérieur (avec la <b>lingula</b>) et inférieur</td></tr>
+<tr><td><b>Scissures</b></td><td>oblique et horizontale</td><td>oblique seulement</td></tr>
+<tr><td><b>Particularité</b></td><td>plus volumineux</td><td><b>incisure cardiaque</b> : le cœur empiète</td></tr>
+</tbody></table>
+<p>Le <b>hile</b> reçoit la bronche, l'artère pulmonaire (sang <b>désoxygéné</b>), les veines pulmonaires (sang <b>oxygéné</b> — seules veines à transporter du sang oxygéné), les artères bronchiques (nutritives, issues de l'aorte), les nerfs et les lymphatiques.</p>
+<p>L'unité fonctionnelle est l'<b>acinus</b> ; les échanges se font dans les <b>alvéoles</b>, à travers la <b>membrane alvéolo-capillaire</b> (pneumocyte I, membranes basales fusionnées, endothélium) d'environ 0,5 µm d'épaisseur, pour 100 à 140 m² de surface. Les <b>pneumocytes II</b> sécrètent le <b>surfactant</b>, qui abaisse la tension superficielle et évite le collapsus alvéolaire — son absence fait la maladie des membranes hyalines du prématuré.</p>
+<h3>15.3 La plèvre</h3>
+<p>Deux feuillets, <b>viscéral</b> (adhérent au poumon, non innervé pour la douleur) et <b>pariétal</b> (richement innervé — d'où la douleur de la pleurésie), séparés par une cavité virtuelle à <b>pression négative</b> qui solidarise poumon et paroi. Les <b>culs-de-sac</b> costo-diaphragmatiques sont les zones déclives où se collectent les épanchements : leur comblement est le premier signe radiologique d'un épanchement.</p>
+<div class="bx jaune"><div class="h">Trois conséquences cliniques de cette anatomie</div><p>La <b>pression négative</b> explique qu'une brèche fasse un pneumothorax et que le poumon se rétracte. L'<b>innervation</b> explique qu'une tumeur centrale soit longtemps indolore et qu'une atteinte pleurale fasse mal. La <b>déclivité</b> explique que l'on ponctionne en bas et en arrière, et que l'on exsuffle en haut et en avant.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 15 / 20</span></div></div><div class="pf" id="pf16"><div class="in"><h2>15. La paroi abdominale et les orifices herniaires</h2>
+<h3>16.1 Les muscles de la paroi antéro-latérale</h3>
+<p>Trois muscles larges superposés, de la superficie vers la profondeur : <b>oblique externe</b>, <b>oblique interne</b>, <b>transverse de l'abdomen</b> ; leurs aponévroses se rejoignent sur la <b>ligne blanche</b> médiane et forment la <b>gaine du droit</b>, qui contient le <b>muscle droit de l'abdomen</b>. En arrière, le <b>carré des lombes</b> et les muscles spinaux.</p>
+<p>Fonctions : contention viscérale, flexion et rotation du tronc, <b>expiration forcée</b>, et surtout la <b>poussée abdominale</b> — défécation, miction, accouchement, toux.</p>
+<h3>16.2 Le canal inguinal</h3>
+<p>Trajet oblique à travers la paroi, au-dessus du ligament inguinal, qui livre passage au <b>cordon spermatique</b> chez l'homme et au ligament rond chez la femme. Il possède un orifice profond (latéral) et un orifice superficiel (médial). C'est une zone de faiblesse constitutionnelle.</p>
+<table><thead><tr><th>Hernie</th><th>Siège</th><th>Terrain</th></tr></thead><tbody>
+<tr><td><b>Inguinale indirecte</b> (oblique externe)</td><td>par l'orifice inguinal profond, <b>latérale</b> aux vaisseaux épigastriques inférieurs ; suit le cordon et peut descendre dans le scrotum</td><td>congénitale (persistance du canal péritonéo-vaginal), sujet jeune</td></tr>
+<tr><td><b>Inguinale directe</b></td><td>par la paroi postérieure, <b>médiale</b> aux vaisseaux épigastriques</td><td>acquise, sujet âgé, faiblesse pariétale</td></tr>
+<tr><td><b>Crurale</b> (fémorale)</td><td><b>sous</b> le ligament inguinal, en dedans de la veine fémorale</td><td>femme ; <b>risque élevé d'étranglement</b> car l'orifice est inextensible</td></tr>
+<tr><td><b>Ombilicale, de la ligne blanche, éventration</b></td><td>ombilic, ligne médiane, cicatrice opératoire</td><td>obésité, grossesses, chirurgie antérieure</td></tr>
+</tbody></table>
+<div class="bx rose"><div class="h">La hernie étranglée</div><p>Hernie devenue <b>irréductible, douloureuse</b>, avec un syndrome occlusif : c'est une <b>urgence chirurgicale</b>, car le contenu se nécrose. À l'inverse, une hernie réductible, indolore et impulsive à la toux est une hernie simple. Rechercher systématiquement les orifices herniaires devant toute occlusion.</p></div>
+<h3>16.3 Les repères de l'examen abdominal</h3>
+<p>Division en <b>neuf régions</b> par deux lignes verticales médio-claviculaires et deux lignes horizontales : hypochondres droit et gauche, épigastre ; flancs et région ombilicale ; fosses iliaques droite et gauche, hypogastre.</p>
+<table><thead><tr><th>Région</th><th>Ce qui s'y projette</th></tr></thead><tbody>
+<tr><td><b>Hypochondre droit</b></td><td>foie, vésicule biliaire — <b>signe de Murphy</b></td></tr>
+<tr><td><b>Épigastre</b></td><td>estomac, pancréas, aorte</td></tr>
+<tr><td><b>Hypochondre gauche</b></td><td>rate, estomac, angle colique gauche</td></tr>
+<tr><td><b>Fosse iliaque droite</b></td><td>appendice — <b>point de McBurney</b>, au tiers externe de la ligne ombilic-épine iliaque antéro-supérieure</td></tr>
+<tr><td><b>Fosse iliaque gauche</b></td><td>sigmoïde — diverticulite</td></tr>
+<tr><td><b>Hypogastre</b></td><td>vessie, utérus</td></tr>
+</tbody></table></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 16 / 20</span></div></div><div class="pf" id="pf17"><div class="in"><h2>16. La cavité abdominale : péritoine et tube digestif</h2>
+<h3>17.1 Le péritoine</h3>
+<p>Séreuse à deux feuillets — <b>pariétal</b> (innervé, somatique : sa douleur est précise et déclenche la défense) et <b>viscéral</b> (innervation végétative : douleur vague, mal localisée) — délimitant une cavité virtuelle. Les organes sont dits <b>intrapéritonéaux</b> (mobiles, suspendus par un méso : estomac, jéjunum, iléon, côlon transverse et sigmoïde, rate) ou <b>rétropéritonéaux</b> (fixes, appliqués contre la paroi postérieure : reins, surrénales, uretères, aorte, veine cave, duodénum en grande partie, pancréas sauf la queue, côlons ascendant et descendant).</p>
+<p>Les <b>mésos</b> (mésentère, mésocôlon) relient l'organe à la paroi et contiennent ses vaisseaux et ses nerfs. Le <b>grand omentum</b> (épiploon), « policier de l'abdomen », vient cloisonner les foyers infectieux.</p>
+<div class="bx def"><div class="h">Pourquoi la douleur appendiculaire se déplace</div><p>Au début, l'inflammation ne touche que le péritoine <b>viscéral</b> : la douleur est <b>péri-ombilicale, vague</b>, car l'innervation végétative renvoie au métamère d'origine. Lorsque l'inflammation gagne le péritoine <b>pariétal</b>, la douleur devient <b>précise, en fosse iliaque droite</b>, avec défense. Cette migration est un argument diagnostique classique, et une leçon d'anatomie fonctionnelle.</p></div>
+<h3>17.2 Le tube digestif et ses artères</h3>
+<table><thead><tr><th>Segment</th><th>Origine embryologique</th><th>Artère</th></tr></thead><tbody>
+<tr><td>Œsophage abdominal, estomac, duodénum jusqu'à l'ampoule, foie, voies biliaires, pancréas, rate</td><td><b>intestin antérieur</b></td><td><b>tronc cœliaque</b> (T12) : artères gastrique gauche, splénique, hépatique commune</td></tr>
+<tr><td>Fin du duodénum, jéjunum, iléon, cæcum, appendice, côlons ascendant et transverse droit</td><td><b>intestin moyen</b></td><td><b>artère mésentérique supérieure</b> (L1)</td></tr>
+<tr><td>Côlon transverse gauche, descendant, sigmoïde, haut rectum</td><td><b>intestin postérieur</b></td><td><b>artère mésentérique inférieure</b> (L3)</td></tr>
+</tbody></table>
+<p>Le retour veineux de tout le tube digestif se fait par le <b>système porte</b> (veines mésentériques supérieure et inférieure, veine splénique → <b>veine porte</b>) vers le foie, puis par les veines sus-hépatiques vers la veine cave inférieure. L'obstacle à ce flux fait l'<b>hypertension portale</b>, avec ses voies de dérivation : <b>varices œsophagiennes</b>, circulation veineuse collatérale abdominale, hémorroïdes.</p>
+<h3>17.3 Les segments à connaître</h3>
+<ul><li><b>Estomac</b> : cardia, fundus, corps, antre, pylore. Grande et petite courbures.</li>
+<li><b>Duodénum</b> : en cadre autour de la tête du pancréas, quatre portions ; l'<b>ampoule hépato-pancréatique</b> (de Vater) y reçoit le conduit cholédoque et le conduit pancréatique, contrôlés par le <b>sphincter d'Oddi</b>.</li>
+<li><b>Intestin grêle</b> : jéjunum puis iléon, 5 à 6 m, replié sur son mésentère ; valvules conniventes, villosités et microvillosités portent la surface d'absorption à plus de 200 m².</li>
+<li><b>Côlon</b> : cæcum et appendice, côlons ascendant, transverse, descendant, sigmoïde, puis rectum. Reconnaissable à ses <b>bandelettes</b>, <b>haustrations</b> et appendices épiploïques.</li></ul></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 17 / 20</span></div></div><div class="pf" id="pf18"><div class="in"><h2>17. Foie, voies biliaires, pancréas, rate, rétropéritoine</h2>
+<h3>18.1 Le foie</h3>
+<p>Organe le plus volumineux, dans l'hypochondre droit et l'épigastre, sous la coupole diaphragmatique droite. Deux lobes anatomiques séparés par le ligament falciforme, mais surtout <b>huit segments</b> (classification de Couinaud) définis par la distribution portale et sus-hépatique — c'est cette segmentation qui permet les hépatectomies réglées.</p>
+<p><b>Double vascularisation</b>, trait unique : l'<b>artère hépatique</b> (25 % du débit, 50 % de l'oxygène) et la <b>veine porte</b> (75 % du débit, sang riche en nutriments venu du tube digestif). Le drainage se fait par les <b>veines sus-hépatiques</b> vers la veine cave inférieure. Le <b>pédicule hépatique</b>, dans le ligament hépato-duodénal, contient d'avant en arrière et de droite à gauche : <b>voie biliaire principale, artère hépatique, veine porte</b>.</p>
+<h3>18.2 Les voies biliaires</h3>
+<p>Canaux hépatiques droit et gauche → <b>canal hépatique commun</b> → rejoint par le <b>canal cystique</b> (venu de la <b>vésicule biliaire</b>) → <b>conduit cholédoque</b> → ampoule hépato-pancréatique → duodénum. La vésicule se projette au croisement du bord latéral du droit de l'abdomen et du rebord costal : c'est là que se cherche le <b>signe de Murphy</b>. Une obstruction du cholédoque donne un <b>ictère cholestatique</b> avec urines foncées, selles décolorées et prurit.</p>
+<h3>18.3 Le pancréas</h3>
+<p>Rétropéritonéal, transversal, en avant de L1-L2 : <b>tête</b> dans le cadre duodénal, <b>isthme</b> devant les vaisseaux mésentériques supérieurs, <b>corps</b> et <b>queue</b> jusqu'au hile splénique. Double fonction : <b>exocrine</b> (sucs digestifs drainés par le conduit pancréatique) et <b>endocrine</b> (îlots de Langerhans). Sa situation profonde explique que ses tumeurs soient découvertes tard — sauf celles de la tête, qui donnent un <b>ictère nu</b> par compression du cholédoque.</p>
+<h3>18.4 La rate</h3>
+<p>Dans l'hypochondre gauche, contre les côtes 9 à 11, normalement <b>non palpable</b> : une rate palpable est une splénomégalie. Fragile et très vascularisée par l'<b>artère splénique</b>, elle est le viscère le plus souvent lésé dans les traumatismes de l'abdomen, avec risque d'hémorragie massive.</p>
+<h3>18.5 Le rétropéritoine</h3>
+<ul><li><b>Reins</b> : de T12 à L3, le droit un peu plus bas (refoulé par le foie) ; entourés de la graisse péri-rénale et du fascia rénal. Le <b>pédicule rénal</b> contient, d'avant en arrière : <b>veine, artère, bassinet</b>. La <b>veine rénale gauche</b> est plus longue et croise l'aorte en avant.</li>
+<li><b>Uretères</b> : ils descendent sur le muscle psoas, croisent les vaisseaux iliaques, puis rejoignent la vessie. Trois <b>rétrécissements</b> physiologiques — jonction pyélo-urétérale, croisement des vaisseaux iliaques, jonction urétéro-vésicale — qui sont les sièges d'arrêt des calculs et expliquent la colique néphrétique.</li>
+<li><b>Aorte abdominale</b> et <b>veine cave inférieure</b> (à droite de l'aorte) ; l'aorte se bifurque en <b>L4</b>. Les anévrismes de l'aorte abdominale sont sous-rénaux dans la grande majorité des cas.</li>
+<li><b>Surrénales</b>, coiffant le pôle supérieur des reins ; <b>chaînes sympathiques</b> lombales ; <b>citerne du chyle</b>, origine du conduit thoracique.</li></ul>
+<div class="bx or"><div class="h">Les douleurs projetées de l'abdomen</div><p>Une irritation <b>diaphragmatique</b> (abcès sous-phrénique, rupture de rate, cholécystite) donne une douleur de l'<b>épaule</b>, par le nerf phrénique (C3-C5). Une <b>colique néphrétique</b> irradie de la fosse lombaire vers les organes génitaux externes, en suivant le trajet urétéral. Une douleur <b>pancréatique</b> est transfixiante, irradiant dans le dos. Savoir cela évite bien des erreurs d'orientation.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 18 / 20</span></div></div><div class="pf" id="pf19"><div class="in"><h2>18. Le pelvis, le périnée, la tête et le cou</h2>
+<h3>19.1 Le pelvis</h3>
+<p>Le <b>petit bassin</b> contient la vessie en avant, le rectum en arrière, et entre les deux l'utérus et le vagin chez la femme, la prostate et les vésicules séminales chez l'homme. Le <b>détroit supérieur</b> sépare le grand du petit bassin — c'est la filière obstétricale. Le bassin <b>gynécoïde</b> de la femme est plus large et plus évasé que le bassin androïde.</p>
+<ul><li><b>Vessie</b> : sous-péritonéale, rétro-pubienne ; en réplétion, elle devient abdominale et palpable (globe vésical), ce qui permet la ponction sus-pubienne.</li>
+<li><b>Prostate</b> : sous la vessie, autour de l'urètre — d'où la dysurie de son hypertrophie ; palpable au <b>toucher rectal</b>.</li>
+<li><b>Utérus</b> : antéversé et antéfléchi dans la majorité des cas ; corps, isthme, col. Les <b>trompes</b> s'ouvrent dans la cavité péritonéale, seule communication entre la cavité péritonéale et le milieu extérieur chez la femme — d'où les salpingites ascendantes et les pelvipéritonites.</li>
+<li>Rapport chirurgical capital : l'<b>uretère croise l'artère utérine</b> à environ 1,5 cm du col (« l'eau passe sous le pont ») : c'est le site des plaies urétérales de l'hystérectomie.</li></ul>
+<h3>19.2 Le périnée</h3>
+<p>Plancher du pelvis, losange divisé par la ligne bi-ischiatique en périnée <b>urogénital</b> en avant et <b>anal</b> en arrière. Le <b>muscle élévateur de l'anus</b> en constitue le plan profond : son affaiblissement, après accouchements, fait les <b>prolapsus</b> et l'incontinence. Le <b>centre tendineux du périnée</b> est le nœud fibreux où convergent les muscles — c'est lui que protège l'épisiotomie.</p>
+<h3>19.3 La tête et le cou : les repères indispensables</h3>
+<ul><li><b>Crâne</b> : neurocrâne et viscérocrâne ; sutures et fontanelles du nourrisson (la fontanelle antérieure se ferme vers 18 mois : sa tension est un signe d'hypertension intracrânienne, sa dépression un signe de déshydratation).</li>
+<li><b>Les douze nerfs crâniens</b> : I olfactif, II optique, III oculomoteur, IV trochléaire, V trijumeau, VI abducens, VII facial, VIII vestibulo-cochléaire, IX glosso-pharyngien, X vague, XI accessoire, XII hypoglosse. Repères cliniques : <b>III</b> = ptôsis, mydriase, œil en dehors et en bas ; <b>V</b> = sensibilité de la face et muscles masticateurs ; <b>VII</b> = motricité de la face — une paralysie <b>périphérique</b> touche le territoire supérieur et inférieur, une paralysie <b>centrale</b> épargne le front ; <b>XII</b> = la langue dévie du côté atteint.</li>
+<li><b>Régions du cou</b> : le <b>sterno-cléido-mastoïdien</b> divise le cou en triangles antérieur et postérieur. Dans le triangle antérieur cheminent le <b>paquet vasculo-nerveux jugulo-carotidien</b> (artère carotide commune, veine jugulaire interne, nerf vague) et, en avant, la trachée et la thyroïde (isthme sur les 2<sup>e</sup> et 3<sup>e</sup> anneaux trachéaux).</li>
+<li><b>Repères de gestes</b> : ponction de la veine jugulaire interne entre les deux chefs du sterno-cléido-mastoïdien ; <b>cricothyroïdotomie</b> dans la membrane crico-thyroïdienne, entre cartilage thyroïde et cricoïde, en cas d'impossibilité absolue d'intuber.</li></ul>
+<div class="bx jaune"><div class="h">Deux règles d'orientation du cou</div><p>Une <b>adénopathie cervicale</b> dure, fixée, chez un sujet de plus de 50 ans tabagique, doit faire chercher un cancer des voies aérodigestives supérieures. Une <b>masse cervicale médiane qui ascensionne à la déglutition</b> est d'origine thyroïdienne ou provient du tractus thyréoglosse ; une masse latérale relève d'un tout autre diagnostic.</p></div></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 19 / 20</span></div></div><div class="pf" id="pf20"><div class="in"><h2>19. Mémo d'anatomie</h2>
+<h3>12.1 Les correspondances à retenir</h3>
+<table><thead><tr><th>Structure</th><th>À retenir</th></tr></thead><tbody>
+<tr><td><b>Nerf axillaire</b></td><td>deltoïde + peau du moignon ; luxation d'épaule, col chirurgical</td></tr>
+<tr><td><b>Nerf radial</b></td><td>tous les extenseurs ; sillon de l'humérus ; main tombante</td></tr>
+<tr><td><b>Nerf médian</b></td><td>fléchisseurs et opposition du pouce ; canal carpien</td></tr>
+<tr><td><b>Nerf ulnaire</b></td><td>intrinsèques de la main ; gouttière épitrochléo-olécrânienne ; griffe</td></tr>
+<tr><td><b>Nerf thoracique long</b></td><td>dentelé antérieur ; décollement de la scapula</td></tr>
+<tr><td><b>Nerf fémoral</b></td><td>quadriceps ; réflexe rotulien</td></tr>
+<tr><td><b>Nerf glutéal supérieur</b></td><td>moyen fessier ; Trendelenburg</td></tr>
+<tr><td><b>Nerf fibulaire commun</b></td><td>col de la fibula ; steppage</td></tr>
+<tr><td><b>Nerf tibial</b></td><td>triceps sural et plante ; réflexe achilléen</td></tr>
+<tr><td><b>Artère brachiale</b></td><td>sillon bicipital médial ; pression artérielle</td></tr>
+<tr><td><b>Artère radiale</b></td><td>poignet ; pouls et ponction artérielle, après manœuvre d'Allen</td></tr>
+<tr><td><b>Artère fémorale</b></td><td>trigone fémoral ; de dehors en dedans : nerf, artère, veine</td></tr>
+<tr><td><b>Artère poplitée</b></td><td>au contact de l'os ; luxation du genou</td></tr>
+<tr><td><b>Veine médiane du coude</b></td><td>prélèvements veineux</td></tr>
+<tr><td><b>Grande veine saphène</b></td><td>en avant de la malléole médiale ; abord veineux de sauvetage</td></tr>
+</tbody></table>
+<h3>12.2 Vingt-cinq phrases</h3>
+<ol style="font-size:11.8px;line-height:1.45">
+<li>Position anatomique : debout, paumes vers l'avant — d'où le pouce latéral.</li>
+<li>Médial et latéral se définissent par rapport au plan sagittal médian ; proximal et distal, par rapport à la racine du membre.</li>
+<li>Un plan transversal se regarde par les pieds : la droite du patient est à gauche de l'image.</li>
+<li>Décrire un muscle : origine, trajet, terminaison, innervation, action.</li>
+<li>Plus une articulation est mobile, moins elle est stable.</li>
+<li>La patella est le plus gros os sésamoïde : elle augmente le bras de levier du quadriceps.</li>
+<li>La trapézo-métacarpienne est en selle : c'est elle qui rend l'opposition du pouce possible.</li>
+<li>Un dermatome est le territoire d'une racine ; un territoire tronculaire, celui d'un nerf.</li>
+<li>Repères : C6 pouce, C7 majeur, C8 auriculaire, T4 mamelon, T10 ombilic, L5 gros orteil, S1 bord latéral du pied.</li>
+<li>Le plexus brachial naît de C5 à T1 ; le plexus lombal de L1 à L4 ; le plexus sacral de L4 à S4.</li>
+<li>Le sillon intertuberculaire de l'humérus contient le tendon du long biceps.</li>
+<li>Le col chirurgical de l'humérus est au contact du nerf axillaire.</li>
+<li>Le nerf ulnaire passe en arrière de l'épicondyle médial, sous la peau : d'où sa vulnérabilité.</li>
+<li>Le canal carpien contient neuf tendons fléchisseurs et le nerf médian.</li>
+<li>Le scaphoïde se palpe dans la tabatière anatomique ; sa vascularisation est rétrograde.</li>
+<li>La prono-supination se fait aux articulations radio-ulnaires : le radius tourne autour de l'ulna.</li>
+<li>L'angle cervico-diaphysaire du fémur vaut environ 125° ; au-delà, coxa valga, en deçà, coxa vara.</li>
+<li>La tête fémorale est vascularisée de façon rétrograde : risque de nécrose après fracture cervicale.</li>
+<li>Le ménisque médial est en C, moins mobile, et plus souvent lésé que le latéral, en O.</li>
+<li>Le ligament croisé antérieur s'oppose au tiroir antérieur du tibia ; le collatéral tibial, au valgus.</li>
+<li>La tête de la fibula est le repère du nerf fibulaire commun.</li>
+<li>Le talus ne reçoit aucune insertion musculaire et a une vascularisation précaire.</li>
+<li>Les foramens transversaires cervicaux livrent passage à l'artère vertébrale.</li>
+<li>La moelle se termine en L1-L2 : la ponction lombaire se fait en L4-L5 ou L3-L4.</li>
+<li>Une coupe se lit en loges : chaque loge a un nerf, une fonction, et peut faire un syndrome des loges.</li>
+</ol></div><div class="ft"><span>Prérequis · anatomie — vocabulaire, membres, tronc, rachis</span><span>page 20 / 20</span></div></div></div><script src="view.js"></script></body></html>

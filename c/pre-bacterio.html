@@ -1,0 +1,436 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prérequis · bactériologie</title><style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;color:#23242e;font:13px/1.5 "DejaVu Sans","Segoe UI",system-ui,sans-serif}
+.pf{width:794px;height:1123px;position:relative;background:#fff;overflow:hidden}.in{position:absolute;left:60px;right:60px;top:46px;height:1016px;overflow:hidden}
+.ft{position:absolute;left:60px;right:60px;bottom:24px;border-top:1px solid #dcdfe6;padding-top:5px;font-size:10px;color:#5b6170;display:flex;justify-content:space-between}
+h1{font:700 27px/1.2 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:8px 0 8px}h2{font:700 16.5px/1.3 "DejaVu Serif",Georgia,serif;color:#fff;background:#3d3a8c;padding:9px 14px;margin:16px 0 9px}
+h3{font:700 14px/1.3 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:12px 0 5px}h4{font:700 12px/1.3 "DejaVu Serif",Georgia,serif;color:#3d3a8c;margin:9px 0 4px}p{margin:0 0 7px}.sub{color:#5b6170;font-size:12px}
+ul{margin:0 0 7px;padding-left:17px}li{margin:0 0 3px}table{width:100%;border-collapse:collapse;font-size:11.6px;line-height:1.42;margin:0 0 9px}th{background:#eceaf8;color:#3d3a8c;text-align:left;padding:5px 7px;border:1px solid #d6d2ee}td{padding:5px 7px;border:1px solid #dfe1e8;vertical-align:top}
+.bx{padding:9px 13px;margin:9px 0;border-left:4px solid;font-size:12.3px}.bx .h{font-weight:700;font-size:10.5px;text-transform:uppercase;margin-bottom:2px}.bx p:last-child,.bx ul:last-child{margin-bottom:0}
+.train{background:#3d3a8c;color:#fff;border-color:#2c2a6b}.train .h{color:#ffd166}.train a{color:#ffd166;font-weight:700;overflow-wrap:anywhere}.fil{background:#e5f4ec;border-color:#1d7a52}.fil .h{color:#1d7a52}.def{background:#eceaf8;border-color:#3d3a8c}.def .h{color:#3d3a8c}.rose{background:#fce6ee;border-color:#c04a7a}.rose .h{color:#b03a6c}.or{background:#f7edcf;border-color:#b8892b}.or .h{color:#8a6514}.jaune{background:#fffbe3;border-color:#e2c044}.jaune .h{color:#8a6d10}.syn{background:#f4f3fc;border-color:#8c86e0}.syn .h{color:#3d3a8c}
+.hcx{background:#fff3b0;border-radius:3px;padding:0 3px}.rk{color:#a8761a;font-weight:700;background:#f7edcf;border-radius:3px;padding:0 4px}svg{display:block;margin:6px auto;max-width:100%}.cap{font-size:10.8px;color:#5b6170;text-align:center;margin:-2px 0 9px}.im{display:block;margin:10px auto 6px;max-width:calc(100% - 20px);max-height:330px;padding:6px;background:transparent;border:5px double #b8892b;outline:1px solid #8a6514;outline-offset:3px;box-shadow:inset 0 0 0 1px #e2c06a}a{color:#3d3a8c}/* thèmes de l'application (fiches de synthèse seulement) */
+html[data-theme=dark] body{color:#e6e4f0}html[data-theme=dark] .pf{background:#1c1b26}
+html[data-theme=dark] h1{color:#c9c3f7}html[data-theme=dark] h3,html[data-theme=dark] h4{color:#b9b3f5}
+html[data-theme=dark] .sub,html[data-theme=dark] .ft,html[data-theme=dark] .cap{color:#a9a6c6}html[data-theme=dark] .ft{border-color:#34324a}
+html[data-theme=dark] th{background:#2a2750;color:#d8d5f5;border-color:#3a3760}html[data-theme=dark] td{border-color:#34324a}
+html[data-theme=dark] .fil{background:#16302a}html[data-theme=dark] .fil .h{color:#7fd8a8}
+html[data-theme=dark] .def{background:#2a2750}html[data-theme=dark] .def .h,html[data-theme=dark] .syn .h{color:#c9c3f7}
+html[data-theme=dark] .rose{background:#3a1d28}html[data-theme=dark] .rose .h{color:#f29ab4}
+html[data-theme=dark] .or{background:#2e2716}html[data-theme=dark] .or .h{color:#f0d48a}
+html[data-theme=dark] .jaune{background:#2e2a12}html[data-theme=dark] .jaune .h{color:#f3dfae}
+html[data-theme=dark] .syn{background:#24223a}
+html[data-theme=dark] .hcx{background:#5a4a10;color:#fff3b0}html[data-theme=dark] .rk{background:#3a2f14;color:#f0d48a}html[data-theme=dark] a{color:#c9c3f7}
+html[data-theme=royal] body{color:#f6ead2}html[data-theme=royal] .pf{background:#2f0c15}
+html[data-theme=royal] h1{color:#f0d48a}html[data-theme=royal] h2{background:#5a0f1e;border-bottom:2px solid #d9b24c}html[data-theme=royal] h3,html[data-theme=royal] h4{color:#e7c873}
+html[data-theme=royal] .sub,html[data-theme=royal] .ft,html[data-theme=royal] .cap{color:#d9c3a3}html[data-theme=royal] .ft{border-color:#6b2a33}
+html[data-theme=royal] th{background:#521722;color:#f0d48a;border-color:#6b2a33}html[data-theme=royal] td{border-color:#5a2530}
+html[data-theme=royal] .train{background:#5a0f1e;border-color:#d9b24c}html[data-theme=royal] .train .h,html[data-theme=royal] .train a{color:#f0d48a}
+html[data-theme=royal] .fil{background:#1f2e22}html[data-theme=royal] .fil .h{color:#9fd8b0}
+html[data-theme=royal] .def{background:#4a1420;border-color:#d9b24c}html[data-theme=royal] .def .h,html[data-theme=royal] .syn .h{color:#f0d48a}
+html[data-theme=royal] .rose{background:#4a1426}html[data-theme=royal] .rose .h{color:#f2a0bd}
+html[data-theme=royal] .or{background:#3d2a10}html[data-theme=royal] .or .h{color:#f0d48a}
+html[data-theme=royal] .jaune{background:#3a3010}html[data-theme=royal] .jaune .h{color:#f3dfae}
+html[data-theme=royal] .syn{background:#3d1019;border-color:#d9b24c}
+html[data-theme=royal] .hcx{background:#6b5410;color:#fff3b0}html[data-theme=royal] .rk{background:#3d2a10;color:#f0d48a}html[data-theme=royal] a{color:#f0d48a}
+html[data-theme=dark] svg,html[data-theme=royal] svg{background:#fff;border-radius:6px;padding:4px}
+html[data-theme=dark] .pf::before,html[data-theme=dark] .pf::after{background:#1c1b26}html[data-theme=royal] .pf::before,html[data-theme=royal] .pf::after{background:#2f0c15}
+.bx .h{font:700 12.5px/1.35 "DejaVu Serif",Georgia,serif;text-transform:none;margin-bottom:3px}.bx{border-radius:5px}h2{border-radius:5px}th.sec{background:#3d3a8c;color:#fff;font-family:"DejaVu Serif",Georgia,serif}.lien{background:#f4f3fc;border:1.5px dashed #8c86e0}.lien .h{color:#5b54b8}.ret{border:1.6px solid #3d3a8c}.ret .h{color:#3d3a8c}.jaune .h{color:#6f5708}.bx table{margin-top:4px}.phs{display:flex;justify-content:center;gap:12px;align-items:flex-start}.phc img{display:block;margin:4px auto;max-width:100%;height:auto}.phs .cap,.phc .cap{margin:2px 0 8px}.phc img.tdark,.phc img.troyal,.phc img.tvert{display:none}.plan{columns:2;font-size:12.3px;margin:0 0 8px;padding:0;list-style:none}html[data-theme=dark] .phc img.tl{display:none}html[data-theme=dark] .phc img.tdark{display:block}html[data-theme=dark] th.sec{background:#4a45a8;color:#fff}html[data-theme=dark] .lien{background:#24223a;border-color:#b3adf5}html[data-theme=dark] .lien .h,html[data-theme=dark] .ret .h{color:#b3adf5}html[data-theme=dark] .ret{border-color:#b3adf5}html[data-theme=dark] .jaune .h{color:#f3dfae}html[data-theme=royal] .phc img.tl{display:none}html[data-theme=royal] .phc img.troyal{display:block}html[data-theme=royal] th.sec{background:#5a0f1e;color:#fff}html[data-theme=royal] .lien{background:#3a101b;border-color:#e7c873}html[data-theme=royal] .lien .h,html[data-theme=royal] .ret .h{color:#e7c873}html[data-theme=royal] .ret{border-color:#e7c873}html[data-theme=royal] .jaune .h{color:#f3dfae}html[data-theme=vert] .phc img.tl{display:none}html[data-theme=vert] .phc img.tvert{display:block}html[data-theme=vert] th.sec{background:#124934;color:#fff}html[data-theme=vert] .lien{background:#113225;border-color:#e7c873}html[data-theme=vert] .lien .h,html[data-theme=vert] .ret .h{color:#e7c873}html[data-theme=vert] .ret{border-color:#e7c873}html[data-theme=vert] .jaune .h{color:#f3dfae}</style><link rel="stylesheet" href="view.css"></head><body><div id="page-container"><div class="pf" id="pf1"><div class="in"><h2>Le module de bactériologie en un coup d'œil</h2>
+<p>Vingt-quatre interventions, du 8 au 19 février 2027, sous la responsabilité du <b>Pr R. Dessein</b>, avec le <b>Dr R. Le Guern</b> et le <b>Dr M. Titecat</b>. Le module est organisé par <b>syndrome</b> : pour chaque site infecté, on vous demandera les « bactéries clefs », leur diagnostic et leur traitement. Cette fiche donne le socle commun : la bactérie, sa paroi, sa virulence, ses outils de diagnostic et les antibiotiques.</p>
+<h3>Le programme</h3>
+<table><thead><tr><th>Date</th><th>Contenu</th></tr></thead><tbody>
+<tr><td><b>8 février</b></td><td>bactérie, bactérie pathogène et identification ; bactéries clefs des infections cutanéomuqueuses, respiratoires, ORL ; la bactérie de la tuberculose ; infections neuro-méningées, materno-fœtales, urinaires</td></tr>
+<tr><td><b>9 février</b></td><td>infections digestives communautaires ; diarrhée nosocomiale ; bactériémies et endocardites ; infections sexuellement transmissibles ; anaérobies et suppurations ; infections ostéo-articulaires ; zoonoses</td></tr>
+<tr><td><b>10 février</b></td><td>microbiote et santé humaine ; antibiotiques et bactéries multirésistantes</td></tr>
+<tr><td><b>12 février</b></td><td>prévention par l'hygiène ; prévention par les vaccins</td></tr>
+<tr><td><b>17 février</b></td><td>examen cytobactériologique des urines ; examen du liquide céphalorachidien</td></tr>
+<tr><td><b>19 février</b></td><td>antibiogramme ; hémocultures ; examen des expectorations</td></tr>
+</tbody></table>
+<div class="bx fil"><div class="h">La question que l'on vous posera toujours</div><p>« Devant une infection de tel site, quelles sont les bactéries à évoquer, comment les met-on en évidence, et quel antibiotique ? » Trois réflexes : <b>le site oriente le germe</b> (l'origine du germe est presque toujours une flore commensale voisine), <b>le germe oriente le prélèvement</b>, <b>le germe et sa résistance orientent l'antibiotique</b>.</p></div>
+<h3>Ce que cette fiche contient</h3>
+<p>D'abord la bactérie elle-même : structure, paroi, croissance, génétique, virulence. Puis le microbiote et la frontière entre colonisation et infection. Ensuite les grandes familles bactériennes, classées comme le laboratoire les classe. Enfin les examens (ECBU, LCR, hémocultures, expectorations, antibiogramme), les antibiotiques et la prévention.</p></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 1 / 20</span></div></div><div class="pf" id="pf2"><div class="in"><h2>1. La cellule bactérienne</h2>
+<p>La bactérie est un organisme <b>procaryote</b> : pas de noyau, pas d'organite entouré d'une membrane, pas de mitochondrie, pas de réticulum. Taille de l'ordre du micromètre.</p>
+<h3>1.1 Les éléments constants</h3>
+<table><thead><tr><th>Élément</th><th>Nature</th><th>Intérêt</th></tr></thead><tbody>
+<tr><td><b>Chromosome</b></td><td>une molécule d'ADN circulaire, double brin, dans le <b>nucléoïde</b> (pas de membrane nucléaire)</td><td>haploïde : une mutation s'exprime immédiatement</td></tr>
+<tr><td><b>Ribosomes</b></td><td><b>70 S</b> (sous-unités 30 S et 50 S)</td><td>différents des ribosomes humains (80 S) : <b>cible d'antibiotiques</b> (aminosides, macrolides, cyclines)</td></tr>
+<tr><td><b>Membrane plasmique</b></td><td>bicouche phospholipidique</td><td>siège de la respiration (pas de mitochondrie)</td></tr>
+<tr><td><b>Paroi</b></td><td><b>peptidoglycane</b> (muréine)</td><td>donne la forme, résiste à la pression osmotique, <b>cible des bêta-lactamines</b></td></tr>
+<tr><td><b>Cytoplasme</b></td><td>—</td><td>—</td></tr>
+</tbody></table>
+<h3>1.2 Les éléments inconstants</h3>
+<ul><li><b>Capsule</b> : enveloppe le plus souvent <b>polysaccharidique</b>, externe à la paroi. Elle protège de la phagocytose et masque les motifs reconnus par les PRR : c'est un <b>facteur de virulence majeur</b> (pneumocoque, méningocoque, <i>Haemophilus influenzae</i> b, <i>Klebsiella</i>). Elle est la cible des <b>vaccins conjugués</b>.</li>
+<li><b>Flagelle(s)</b> : mobilité ; la flagelline est reconnue par le TLR5. Antigène <b>H</b>.</li>
+<li><b>Pili (fimbriae)</b> : adhésion aux cellules de l'hôte (pili communs) ou transfert d'ADN (<b>pilus sexuel</b>).</li>
+<li><b>Plasmides</b> : petits ADN circulaires extrachromosomiques, autonomes ; ils portent souvent des gènes de <b>résistance aux antibiotiques</b> ou de virulence.</li>
+<li><b>Spore</b> : forme de résistance (voir plus loin).</li></ul>
+<h3>1.3 Les antigènes bactériens classiques</h3>
+<p><b>O</b> : antigène somatique de paroi (le polysaccharide du LPS). <b>H</b> : antigène flagellaire. <b>K</b> : antigène capsulaire. C'est ce qui permet le <b>sérotypage</b> : <i>E. coli</i> O157:H7, par exemple.</p>
+<div class="bx jaune"><div class="h">Pourquoi tout cela est thérapeutique</div><p>Chaque différence avec la cellule humaine est une cible : la paroi (bêta-lactamines, glycopeptides), le ribosome 70 S (aminosides, macrolides, cyclines), l'ADN gyrase (fluoroquinolones), la voie des folates (sulfamides, triméthoprime). C'est le principe de la <b>toxicité sélective</b>.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 2 / 20</span></div></div><div class="pf" id="pf3"><div class="in"><h2>2. La paroi et la coloration de Gram</h2>
+<h3>2.1 Les deux architectures</h3>
+<table><thead><tr><th></th><th>Gram positif</th><th>Gram négatif</th></tr></thead><tbody>
+<tr><td><b>Peptidoglycane</b></td><td><b>épais</b>, multicouche</td><td><b>fin</b>, une ou deux couches</td></tr>
+<tr><td><b>Autres composants</b></td><td>acides téichoïques et lipotéichoïques enchâssés</td><td><b>membrane externe</b> : LPS, porines, phospholipides</td></tr>
+<tr><td><b>Espace périplasmique</b></td><td>absent ou réduit</td><td>présent — siège des <b>bêta-lactamases</b></td></tr>
+<tr><td><b>Coloration</b></td><td><b>violet</b> : le cristal violet est retenu par le peptidoglycane épais</td><td><b>rose</b> : décoloré par l'alcool, puis recoloré à la fuchsine</td></tr>
+<tr><td><b>PAMP principal</b></td><td>peptidoglycane → <b>TLR2</b></td><td><b>LPS</b> (endotoxine) → <b>TLR4</b></td></tr>
+</tbody></table>
+<h3>2.2 Les étapes de la coloration de Gram</h3>
+<ol><li><b>Cristal violet</b> : tout se colore en violet.</li><li><b>Lugol</b> (iode) : il fixe le colorant en complexe insoluble.</li><li><b>Alcool</b> : étape décisive — il dissout la membrane externe des Gram négatif et laisse fuir le complexe ; le peptidoglycane épais des Gram positif le retient.</li><li><b>Fuchsine (ou safranine)</b> : contre-coloration, qui rend les Gram négatif roses.</li></ol>
+<h3>2.3 Morphologie et regroupement</h3>
+<table><thead><tr><th>Forme</th><th>Regroupement</th><th>Exemple</th></tr></thead><tbody>
+<tr><td rowspan="3"><b>Cocci</b> (ronds)</td><td>en <b>amas</b> (grappe)</td><td><b>staphylocoque</b></td></tr>
+<tr><td>en <b>chaînettes</b></td><td><b>streptocoque</b>, entérocoque</td></tr>
+<tr><td>en <b>diplocoques</b> (par deux)</td><td><b>pneumocoque</b> (lancéolé, Gram +), <b>méningocoque</b> et <b>gonocoque</b> (en grain de café, Gram −)</td></tr>
+<tr><td><b>Bacilles</b> (bâtonnets)</td><td>isolés, en chaînettes, en palissade</td><td>entérobactéries, <i>Listeria</i>, <i>Clostridium</i></td></tr>
+<tr><td><b>Spiralés</b></td><td>—</td><td><i>Treponema</i>, <i>Leptospira</i>, <i>Borrelia</i>, <i>Campylobacter</i>, <i>Helicobacter</i></td></tr>
+</tbody></table>
+<div class="bx or"><div class="h">Le réflexe de l'examen direct</div><p>Deux informations en cinq minutes : <b>la forme</b> et <b>la couleur</b>. « Cocci à Gram positif en amas » dans un prélèvement cutané = staphylocoque jusqu'à preuve du contraire. « Diplocoques à Gram négatif » dans un LCR = méningocoque. C'est l'examen qui oriente l'antibiothérapie probabiliste, des heures avant la culture.</p></div>
+<div class="bx rose"><div class="h">Les bactéries que le Gram ne voit pas</div><p>Les <b>mycobactéries</b> (paroi riche en acides mycoliques : coloration de <b>Ziehl-Neelsen</b>, bacilles acido-alcoolo-résistants), les <b>mycoplasmes</b> (pas de paroi du tout : naturellement résistants aux bêta-lactamines), les <b>chlamydiae</b> (intracellulaires strictes), les <b>spirochètes</b> (trop fins : microscope à fond noir, immunofluorescence ou sérologie).</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 3 / 20</span></div></div><div class="pf" id="pf4"><div class="in"><h2>3. Croissance, métabolisme, formes de résistance</h2>
+<h3>3.1 La croissance</h3>
+<p>Multiplication par <b>scissiparité</b> (division binaire). Le temps de génération va de 20 minutes (<i>E. coli</i>) à 20 heures (<i>M. tuberculosis</i>) — d'où des cultures de 24 heures dans un cas et de plusieurs semaines dans l'autre.</p>
+<p>La courbe de croissance comporte quatre phases : <b>latence</b> (adaptation), <b>exponentielle</b> (croissance maximale, phase où les antibiotiques agissent le mieux), <b>stationnaire</b> (épuisement du milieu), <b>déclin</b>.</p>
+<h3>3.2 Le rapport à l'oxygène</h3>
+<table><thead><tr><th>Type</th><th>Définition</th><th>Exemples</th></tr></thead><tbody>
+<tr><td><b>Aérobie strict</b></td><td>exige l'oxygène</td><td><i>Pseudomonas aeruginosa</i>, <i>M. tuberculosis</i></td></tr>
+<tr><td><b>Anaérobie strict</b></td><td>l'oxygène est toxique (pas de catalase ni de superoxyde dismutase)</td><td><i>Clostridium</i>, <i>Bacteroides</i>, <i>Fusobacterium</i></td></tr>
+<tr><td><b>Aéro-anaérobie facultatif</b></td><td>pousse dans les deux conditions — le cas le plus fréquent</td><td>entérobactéries, staphylocoques, streptocoques</td></tr>
+<tr><td><b>Microaérophile</b></td><td>exige une faible pression d'oxygène</td><td><i>Campylobacter</i>, <i>Helicobacter pylori</i></td></tr>
+</tbody></table>
+<h3>3.3 La spore</h3>
+<p>Forme de <b>résistance</b> (et non de multiplication), produite par certains bacilles à Gram positif : <b><i>Bacillus</i></b> (aérobie) et <b><i>Clostridium</i></b> (anaérobie). Déshydratée, riche en acide dipicolinique et en calcium, elle résiste à la chaleur, à la dessiccation, aux désinfectants et aux antiseptiques alcooliques.</p>
+<div class="bx rose"><div class="h">Conséquence pratique majeure</div><p>Les solutions hydro-alcooliques <b>ne détruisent pas les spores</b>. Devant un patient porteur de <b><i>Clostridioides difficile</i></b>, le lavage des mains à l'<b>eau et au savon</b> est obligatoire, et la désinfection des surfaces se fait à l'<b>eau de Javel</b>. C'est l'exception à la règle du gel hydro-alcoolique.</p></div>
+<h3>3.4 Le biofilm</h3>
+<p>Communauté bactérienne enrobée d'une matrice d'exopolysaccharides, adhérente à une surface — valve prothétique, cathéter, prothèse articulaire, sonde urinaire, dents. Dans le biofilm, les bactéries sont <b>peu actives métaboliquement</b> et <b>inaccessibles</b> aux antibiotiques et aux phagocytes.</p>
+<div class="bx jaune"><div class="h">D'où la règle clinique</div><p>Une infection <b>sur matériel</b> (prothèse, cathéter, pacemaker) guérit rarement sans <b>ablation du matériel</b>, quelle que soit l'antibiothérapie. C'est le cœur du cours sur les infections ostéo-articulaires et sur les endocardites sur prothèse.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 4 / 20</span></div></div><div class="pf" id="pf5"><div class="in"><h2>4. Génétique bactérienne et acquisition de la résistance</h2>
+<h3>4.1 Deux sources de variabilité</h3>
+<ul><li><b>Mutation chromosomique</b> : spontanée, rare (10⁻⁶ à 10⁻⁹ par division), verticale, non transférable d'une espèce à l'autre. L'antibiotique ne crée pas la mutation : il <b>sélectionne</b> le mutant qui existait déjà. C'est la résistance de la tuberculose et des quinolones.</li>
+<li><b>Transfert horizontal de gènes</b> : d'une bactérie à une autre, y compris entre espèces différentes. C'est le mécanisme principal de la diffusion des résistances.</li></ul>
+<h3>4.2 Les trois mécanismes de transfert horizontal (+++)</h3>
+<table><thead><tr><th>Mécanisme</th><th>Vecteur</th><th>Principe</th></tr></thead><tbody>
+<tr><td><b>Transformation</b></td><td>ADN libre</td><td>la bactérie « compétente » capte de l'ADN nu du milieu (pneumocoque, <i>Neisseria</i>, <i>Haemophilus</i>)</td></tr>
+<tr><td><b>Transduction</b></td><td><b>bactériophage</b></td><td>un virus bactérien transporte un fragment d'ADN d'une bactérie à l'autre (c'est ainsi que des staphylocoques acquièrent certaines toxines)</td></tr>
+<tr><td><b>Conjugaison</b></td><td><b>pilus sexuel</b></td><td>contact direct entre deux bactéries et passage d'un <b>plasmide</b> : le mécanisme le plus efficace pour la résistance</td></tr>
+</tbody></table>
+<p>S'y ajoutent les <b>éléments mobiles</b> : transposons (« gènes sauteurs ») et <b>intégrons</b>, qui concentrent plusieurs cassettes de résistance et expliquent les <b>multirésistances</b>.</p>
+<div class="bx def"><div class="h">Les deux idées à retenir</div><p>1. L'antibiotique ne rend pas la bactérie résistante : il <b>sélectionne</b> celles qui le sont déjà, en éliminant les autres. D'où la règle : un antibiotique inutile est toujours nuisible.<br>2. La résistance peut sauter d'une espèce à l'autre par plasmide : une résistance née dans le tube digestif peut se retrouver dans une bactérie pathogène. D'où l'importance du <b>microbiote comme réservoir de résistances</b>.</p></div>
+<h3>4.3 Pression de sélection et écologie</h3>
+<p>Chaque prescription modifie l'écologie bactérienne du patient et de l'hôpital. Les conséquences sont : la sélection de <b>bactéries multirésistantes (BMR)</b> et <b>hautement résistantes émergentes (BHRe)</b>, la destruction du microbiote protecteur et le risque de <b>colite à <i>C. difficile</i></b>, et la sélection de levures. C'est l'objet du <b>bon usage des antibiotiques</b>, abordé le 10 février.</p></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 5 / 20</span></div></div><div class="pf" id="pf6"><div class="in"><h2>5. Pouvoir pathogène et facteurs de virulence</h2>
+<h3>5.1 Le vocabulaire exact</h3>
+<table><thead><tr><th>Terme</th><th>Définition</th></tr></thead><tbody>
+<tr><td><b>Pouvoir pathogène</b></td><td>capacité d'une espèce à provoquer une maladie</td></tr>
+<tr><td><b>Virulence</b></td><td>le <b>degré</b> de ce pouvoir, variable d'une souche à l'autre</td></tr>
+<tr><td><b>Pathogène strict</b></td><td>toujours pathogène : sa présence suffit au diagnostic (<i>M. tuberculosis</i>, <i>Salmonella</i> Typhi, gonocoque, <i>Treponema pallidum</i>)</td></tr>
+<tr><td><b>Pathogène opportuniste</b></td><td>commensal devenu pathogène à la faveur d'une brèche ou d'une immunodépression (staphylocoque à coagulase négative, <i>E. coli</i>, <i>Pseudomonas</i>, <i>Candida</i>)</td></tr>
+<tr><td><b>Commensal</b></td><td>vit sur ou dans l'hôte sans lui nuire, et souvent à son bénéfice</td></tr>
+<tr><td><b>Saprophyte</b></td><td>vit dans l'environnement, aux dépens de matières organiques</td></tr>
+</tbody></table>
+<h3>5.2 Les étapes de l'infection</h3>
+<p><b>Adhésion</b> (pili, adhésines) → <b>colonisation</b> → <b>invasion</b> (ou non) → <b>multiplication</b> → <b>lésion</b> directe ou par la réponse inflammatoire → <b>dissémination</b> éventuelle.</p>
+<h3>5.3 Les facteurs de virulence</h3>
+<ul><li><b>Adhésion</b> : pili, adhésines, protéines de surface (protéine M du streptocoque A).</li>
+<li><b>Échappement immunitaire</b> : <b>capsule</b> (antiphagocytaire), protéine A du staphylocoque (fixe le Fc des IgG à l'envers), <b>IgA protéases</b> (pneumocoque, méningocoque, <i>Haemophilus</i>, gonocoque), variation antigénique, survie intracellulaire.</li>
+<li><b>Enzymes</b> : coagulase, hyaluronidase, collagénase, lécithinase, streptokinase — elles dissèquent les tissus.</li>
+<li><b>Toxines</b>, de deux types fondamentalement différents (tableau ci-dessous).</li>
+<li><b>Captation du fer</b> : sidérophores, car le fer libre est rare chez l'hôte.</li></ul>
+<table><thead><tr><th></th><th><b>Exotoxine</b></th><th><b>Endotoxine</b></th></tr></thead><tbody>
+<tr><td><b>Nature</b></td><td><b>protéine</b> sécrétée</td><td><b>LPS</b>, composant de la membrane externe, libéré à la lyse</td></tr>
+<tr><td><b>Bactéries</b></td><td>Gram + surtout, mais aussi Gram −</td><td><b>Gram − uniquement</b></td></tr>
+<tr><td><b>Action</b></td><td>spécifique, à distance, très toxique à faible dose</td><td>non spécifique : activation massive du TLR4 → cytokines → fièvre, choc, CIVD</td></tr>
+<tr><td><b>Thermostabilité</b></td><td>thermolabile (sauf exceptions, comme l'entérotoxine staphylococcique)</td><td><b>thermostable</b></td></tr>
+<tr><td><b>Antigénicité</b></td><td><b>forte</b> → anatoxine → <b>vaccin</b> (tétanos, diphtérie) et sérothérapie</td><td>faible, pas de vaccin</td></tr>
+<tr><td><b>Exemples</b></td><td>toxine tétanique, diphtérique, botulique, de <i>C. difficile</i>, TSST-1, Shiga-toxine</td><td>le LPS de toutes les entérobactéries, du méningocoque</td></tr>
+</tbody></table>
+<div class="bx or"><div class="h">Les superantigènes</div><p>Certaines toxines (TSST-1 du staphylocoque, toxine érythrogène du streptocoque A) pontent directement le CMH de classe II et la chaîne Vβ du TCR, <b>en dehors de la niche à peptide</b>. Elles activent ainsi 5 à 20 % des LT d'un coup, au lieu d'un sur 100 000 : il en résulte un orage cytokinique et un <b>choc toxique</b>.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 6 / 20</span></div></div><div class="pf" id="pf7"><div class="in"><h2>6. Microbiote et santé humaine</h2>
+<h3>6.1 Les chiffres et les sites</h3>
+<p>Environ <b>10¹³ à 10¹⁴ bactéries</b> par individu, autant que de cellules humaines, pour un poids de l'ordre du kilogramme et plusieurs millions de gènes — le « second génome ». Densité croissante le long du tube digestif : estomac 10² à 10³, intestin grêle 10⁴ à 10⁷, <b>côlon 10¹¹ à 10¹² par gramme</b>, dominé par les anaérobies (<i>Bacteroides</i>, <i>Firmicutes</i>).</p>
+<table><thead><tr><th>Site</th><th>Flore dominante</th><th>Infections qui en découlent</th></tr></thead><tbody>
+<tr><td><b>Peau</b></td><td>staphylocoques à coagulase négative, <i>Cutibacterium acnes</i>, corynébactéries</td><td>infections de cathéter, de prothèse</td></tr>
+<tr><td><b>Oropharynx</b></td><td>streptocoques oraux, anaérobies, <i>Neisseria</i> commensales</td><td>endocardites, abcès pulmonaires d'inhalation</td></tr>
+<tr><td><b>Côlon</b></td><td>anaérobies ++, entérobactéries, entérocoques</td><td>infections urinaires, péritonites, bactériémies</td></tr>
+<tr><td><b>Vagin</b></td><td><b>lactobacilles</b> (flore de Döderlein), pH acide</td><td>vaginose en cas de déséquilibre</td></tr>
+<tr><td><b>Voies urinaires hautes, sang, LCR, poumon profond</b></td><td colspan="2"><b>normalement stériles</b> : toute bactérie y est pathologique</td></tr>
+</tbody></table>
+<h3>6.2 Les fonctions du microbiote</h3>
+<ul><li><b>Barrière</b> : effet de compétition d'espèce et de niche — il empêche l'implantation des pathogènes.</li>
+<li><b>Métabolique</b> : fermentation des fibres en <b>acides gras à chaîne courte</b> (butyrate, nourriture du colonocyte), synthèse de <b>vitamine K</b> et de vitamines du groupe B, métabolisme des sels biliaires et de certains médicaments.</li>
+<li><b>Immunitaire</b> : maturation du système immunitaire muqueux (plaques de Peyer, IgA sécrétoires, Treg induits), éducation à la tolérance.</li></ul>
+<div class="bx def"><div class="h">Dysbiose</div><p>Déséquilibre qualitatif ou quantitatif du microbiote. Causes principales : <b>antibiotiques</b>, alimentation, infections. Conséquences démontrées ou suspectées : <b>colite à <i>C. difficile</i></b>, maladies inflammatoires chroniques de l'intestin, obésité et syndrome métabolique, allergies, axe intestin-cerveau. La <b>transplantation de microbiote fécal</b> est aujourd'hui le traitement de référence des colites à <i>C. difficile</i> récidivantes.</p></div>
+<h3>6.3 Colonisation ou infection ?</h3>
+<p>C'est la question clinique la plus fréquente du module, et celle que les examens aiment poser.</p>
+<table><thead><tr><th></th><th>Colonisation (portage)</th><th>Infection</th></tr></thead><tbody>
+<tr><td><b>Bactérie</b></td><td>présente</td><td>présente</td></tr>
+<tr><td><b>Réaction de l'hôte</b></td><td><b>absente</b></td><td><b>présente</b> : signes cliniques, syndrome inflammatoire, leucocytes au site</td></tr>
+<tr><td><b>Exemple</b></td><td>bactériurie asymptomatique ; portage nasal de <i>S. aureus</i> (30 % de la population)</td><td>cystite, pyélonéphrite, furoncle</td></tr>
+<tr><td><b>Traitement</b></td><td><b>pas d'antibiotique</b> (sauf grossesse et geste urologique)</td><td>antibiotique</td></tr>
+</tbody></table></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 7 / 20</span></div></div><div class="pf" id="pf8"><div class="in"><h2>7. Les cocci à Gram positif : staphylocoques</h2>
+<h3>7.1 Le genre</h3>
+<p>Cocci à Gram positif <b>en amas</b>, <b>catalase positive</b> (ce qui les distingue des streptocoques, catalase négative). Deux groupes, séparés par la <b>coagulase</b> :</p>
+<table><thead><tr><th></th><th><i>Staphylococcus aureus</i></th><th>Staphylocoques à coagulase négative</th></tr></thead><tbody>
+<tr><td><b>Coagulase</b></td><td><b>positive</b></td><td>négative</td></tr>
+<tr><td><b>Habitat</b></td><td>portage nasal chez environ 30 % des sujets sains, peau</td><td>flore cutanée normale</td></tr>
+<tr><td><b>Pathogénicité</b></td><td><b>pathogène majeur</b></td><td><b>opportunistes</b> : infections sur matériel</td></tr>
+<tr><td><b>Espèces</b></td><td>—</td><td><i>S. epidermidis</i> (cathéters, prothèses), <i>S. lugdunensis</i> (agressif, proche d'<i>aureus</i>), <b><i>S. saprophyticus</i></b> (cystite de la femme jeune)</td></tr>
+</tbody></table>
+<h3>7.2 <i>Staphylococcus aureus</i> : trois tableaux</h3>
+<ul><li><b>Infections suppuratives</b> : furoncle, anthrax, abcès, panaris, impétigo, cellulite ; ostéomyélite et arthrite septique ; <b>endocardite aiguë</b> (souvent sur valve native, redoutable) ; pneumonie nécrosante ; bactériémies sur cathéter.</li>
+<li><b>Infections toxiniques</b> : <b>toxi-infection alimentaire</b> par entérotoxine préformée et thermostable (vomissements 2 à 4 h après le repas, sans fièvre) ; <b>syndrome du choc toxique</b> (TSST-1, superantigène) ; <b>épidermolyse staphylococcique</b> du nourrisson (exfoliatines).</li>
+<li><b>Infections sur matériel</b>, en biofilm.</li></ul>
+<h3>7.3 La résistance : une histoire en trois actes</h3>
+<ol><li><b>Pénicillinase</b> : acquise dès les années 1940, elle rend plus de 90 % des souches résistantes à la pénicilline G. D'où l'usage des pénicillines M (oxacilline, cloxacilline), stables.</li>
+<li><b>SARM</b> : <i>S. aureus</i> résistant à la méticilline. Le mécanisme est l'acquisition du gène <b>mecA</b>, qui code une <b>PLP2a</b> de faible affinité pour toutes les bêta-lactamines. Conséquence : <b>résistance à l'ensemble des bêta-lactamines</b>, et non à la seule méticilline. Traitement de référence : <b>glycopeptides</b> (vancomycine).</li>
+<li>Souches communautaires productrices de <b>leucocidine de Panton-Valentine</b> : furonculoses récidivantes et pneumonies nécrosantes du sujet jeune.</li></ol>
+<div class="bx rose"><div class="h">Le piège de l'hémoculture</div><p>Un staphylocoque à coagulase négative sur <b>une seule</b> hémoculture, chez un patient sans matériel, est presque toujours une <b>contamination cutanée</b> au moment du prélèvement. Le même germe sur <b>plusieurs</b> flacons, chez un patient porteur d'un cathéter ou d'une prothèse, est une <b>infection</b>. À l'inverse, <b><i>S. aureus</i> dans une hémoculture n'est jamais une contamination</b> : il impose la recherche d'une porte d'entrée et d'une endocardite.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 8 / 20</span></div></div><div class="pf" id="pf9"><div class="in"><h2>8. Les cocci à Gram positif : streptocoques, pneumocoque, entérocoques</h2>
+<p>Cocci à Gram positif <b>en chaînettes</b>, <b>catalase négative</b>. On les classe par leur hémolyse sur gélose au sang et par leur groupe de Lancefield.</p>
+<table><thead><tr><th>Groupe</th><th>Espèce</th><th>Pathologies</th></tr></thead><tbody>
+<tr><td><b>A</b> (β-hémolytique)</td><td><b><i>S. pyogenes</i></b></td><td>angine érythémateuse, <b>scarlatine</b>, impétigo, <b>érysipèle</b>, <b>fasciite nécrosante</b>, choc toxique streptococcique. Complications <b>post-streptococciques</b> immunologiques : <b>rhumatisme articulaire aigu</b> et <b>glomérulonéphrite aiguë</b>. <b>Toujours sensible à la pénicilline.</b></td></tr>
+<tr><td><b>B</b> (β-hémolytique)</td><td><b><i>S. agalactiae</i></b></td><td>portage vaginal chez 10 à 30 % des femmes → <b>infections materno-fœtales</b> : septicémie et méningite néonatales. D'où le <b>dépistage vaginal systématique au 8<sup>e</sup> mois</b> et l'antibioprophylaxie per-partum.</td></tr>
+<tr><td><b>Non groupables</b>, α-hémolytiques</td><td><b>streptocoques oraux</b> (groupe <i>viridans</i> : <i>mitis</i>, <i>sanguinis</i>, <i>mutans</i>)</td><td>flore buccale ; <b>endocardite subaiguë d'Osler</b> sur valve pathologique après geste dentaire</td></tr>
+<tr><td>α-hémolytique, en <b>diplocoques lancéolés</b>, <b>capsulé</b></td><td><b><i>Streptococcus pneumoniae</i></b> (pneumocoque)</td><td><b>première cause</b> de pneumonie communautaire, d'otite moyenne aiguë et de méningite bactérienne de l'adulte ; sinusite, bactériémie</td></tr>
+<tr><td><b>D</b></td><td><b>entérocoques</b> (<i>E. faecalis</i>, <i>E. faecium</i>)</td><td>flore digestive ; infections urinaires, endocardites, infections intra-abdominales. <b>Résistance naturelle</b> aux céphalosporines ; <i>E. faecium</i> peut être résistant aux glycopeptides (ERV, une BHRe).</td></tr>
+</tbody></table>
+<h3>8.1 Le pneumocoque en détail</h3>
+<ul><li>Facteur de virulence central : la <b>capsule polysaccharidique</b>, qui définit plus de 90 <b>sérotypes</b> et protège de la phagocytose.</li>
+<li>Terrains à risque : <b>asplénie</b>, drépanocytose, myélome, VIH, âges extrêmes, éthylisme, insuffisance respiratoire.</li>
+<li>Vaccins : <b>conjugué</b> (polysaccharide lié à une protéine porteuse → réponse thymo-dépendante, mémoire, efficace chez le nourrisson) et <b>polysaccharidique 23-valent</b> (thymo-indépendant, sans mémoire, inefficace avant 2 ans).</li>
+<li>Résistance : <b>pneumocoques de sensibilité diminuée à la pénicilline (PSDP)</b>, par modification des PLP — surmontable en augmentant la posologie, sauf dans les méningites.</li></ul>
+<div class="bx jaune"><div class="h">Catalase et coagulase : le premier arbre de décision</div><p>Cocci à Gram positif ? <b>Catalase +</b> → staphylocoque ; puis <b>coagulase +</b> → <i>S. aureus</i>, <b>coagulase −</b> → staphylocoque à coagulase négative. <b>Catalase −</b> → streptocoque ou entérocoque ; puis hémolyse et groupe de Lancefield. Deux tests, tout l'embranchement.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 9 / 20</span></div></div><div class="pf" id="pf10"><div class="in"><h2>9. Les cocci à Gram négatif et <i>Haemophilus</i></h2>
+<h3>9.1 Le genre <i>Neisseria</i></h3>
+<p>Diplocoques à Gram négatif « en grain de café », <b>oxydase positive</b>, fragiles (ils supportent mal le transport et le froid : il faut un <b>ensemencement rapide</b>).</p>
+<table><thead><tr><th></th><th><b><i>N. meningitidis</i></b> (méningocoque)</th><th><b><i>N. gonorrhoeae</i></b> (gonocoque)</th></tr></thead><tbody>
+<tr><td><b>Habitat</b></td><td>rhinopharynx ; portage asymptomatique chez 5 à 10 % de la population</td><td><b>strictement humain</b>, muqueuses génitales — toujours pathogène</td></tr>
+<tr><td><b>Transmission</b></td><td>gouttelettes, contact proche et prolongé</td><td>sexuelle</td></tr>
+<tr><td><b>Capsule</b></td><td><b>oui</b> : sérogroupes A, B, C, W, Y</td><td>non</td></tr>
+<tr><td><b>Tableaux</b></td><td><b>méningite purulente</b>, <b>purpura fulminans</b> (urgence absolue : antibiothérapie avant tout transfert)</td><td><b>urétrite aiguë</b> de l'homme (« chaude-pisse ») ; souvent <b>asymptomatique chez la femme</b> → salpingite, stérilité, grossesse extra-utérine</td></tr>
+<tr><td><b>Prévention</b></td><td>vaccins conjugués A, C, W, Y et vaccin protéique B ; <b>antibioprophylaxie des sujets contacts</b> ; maladie à <b>déclaration obligatoire</b></td><td>préservatif ; dépistage et traitement du partenaire</td></tr>
+</tbody></table>
+<p>Toute infection invasive à méningocoque doit faire rechercher un <b>déficit de la voie finale du complément</b> (C5 à C9) — rappel du cours d'immunologie.</p>
+<h3>9.2 <i>Haemophilus influenzae</i></h3>
+<ul><li>Petit <b>coccobacille à Gram négatif</b>, exigeant : il demande les facteurs X (hémine) et V (NAD) — d'où la culture sur <b>gélose chocolat</b>.</li>
+<li><b>Souches capsulées de type b</b> : méningites, épiglottites, arthrites de l'enfant. Devenues rares grâce au <b>vaccin conjugué Hib</b>, l'une des grandes réussites de la vaccination.</li>
+<li><b>Souches non capsulables</b> : otites, sinusites, surinfections bronchiques, surtout chez le BPCO.</li>
+<li>Résistance fréquente par <b>pénicillinase</b> → association amoxicilline + acide clavulanique.</li></ul>
+<h3>9.3 <i>Moraxella catarrhalis</i></h3>
+<p>Diplocoque à Gram négatif, troisième germe des otites et sinusites, presque toujours producteur de bêta-lactamase.</p>
+<div class="bx or"><div class="h">Le trio ORL et respiratoire haut</div><p><b>Pneumocoque</b>, <b><i>Haemophilus influenzae</i></b> et <b><i>Moraxella catarrhalis</i></b> : ce sont les trois germes des otites moyennes aiguës, des sinusites et des exacerbations de BPCO. À connaître comme un bloc.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 10 / 20</span></div></div><div class="pf" id="pf11"><div class="in"><h2>10. Les entérobactéries</h2>
+<p>Bacilles à Gram négatif, aéro-anaérobies facultatifs, <b>oxydase négative</b>, qui <b>fermentent le glucose</b> et <b>réduisent les nitrates en nitrites</b> (d'où la bandelette urinaire). Habitat : le tube digestif de l'homme et des animaux. C'est la famille la plus souvent isolée au laboratoire.</p>
+<table><thead><tr><th>Genre</th><th>Pathologies</th></tr></thead><tbody>
+<tr><td><b><i>Escherichia coli</i></b></td><td><b>première cause d'infection urinaire</b> (70 à 90 % des cystites) ; bactériémies ; infections intra-abdominales ; <b>méningite néonatale</b> (souches K1) ; diarrhées selon le pathovar (voir ci-dessous)</td></tr>
+<tr><td><b><i>Klebsiella pneumoniae</i></b></td><td>capsulée ; pneumonies, infections urinaires, infections nosocomiales ; souvent multirésistante</td></tr>
+<tr><td><b><i>Proteus mirabilis</i></b></td><td>infections urinaires ; <b>uréase</b> → alcalinisation des urines et <b>lithiase phospho-ammoniaco-magnésienne</b> ; envahit la gélose</td></tr>
+<tr><td><b><i>Salmonella</i></b></td><td><b>Typhi et Paratyphi</b> : fièvre typhoïde (pathogène strict, bactériémie) — <b>non Typhi</b> : toxi-infections alimentaires (œufs, volailles)</td></tr>
+<tr><td><b><i>Shigella</i></b></td><td>dysenterie bacillaire : diarrhée glairo-sanglante ; très faible inoculum infectant, transmission interhumaine</td></tr>
+<tr><td><b><i>Yersinia</i></b></td><td><i>enterocolitica</i> : diarrhée, adénite mésentérique simulant une appendicite — <i>pestis</i> : peste (zoonose)</td></tr>
+<tr><td><b><i>Enterobacter</i>, <i>Serratia</i>, <i>Citrobacter</i></b></td><td>nosocomiales ; <b>céphalosporinase inductible</b> naturelle</td></tr>
+</tbody></table>
+<h3>10.1 Les pathovars d'<i>E. coli</i> diarrhéiques</h3>
+<ul><li><b>ETEC</b> entérotoxinogène : diarrhée du voyageur (turista), toxines LT et ST.</li>
+<li><b>EHEC</b> entérohémorragique (dont <b>O157:H7</b>) : <b>Shiga-toxine</b> → colite hémorragique et <b>syndrome hémolytique et urémique</b> de l'enfant. Viande hachée mal cuite, lait cru. <b>Les antibiotiques sont contre-indiqués</b> : ils augmentent la libération de toxine.</li>
+<li><b>EPEC</b> entéropathogène : diarrhée du nourrisson. <b>EIEC</b> entéro-invasif : syndrome dysentérique. <b>EAEC</b> entéro-agrégatif : diarrhée persistante.</li></ul>
+<h3>10.2 Les bacilles à Gram négatif non fermentants</h3>
+<table><thead><tr><th>Espèce</th><th>Caractères</th><th>Pathologie</th></tr></thead><tbody>
+<tr><td><b><i>Pseudomonas aeruginosa</i></b> (bacille pyocyanique)</td><td><b>oxydase positive</b>, aérobie strict, pigment vert-bleu, odeur caractéristique ; vit dans les milieux humides</td><td>infections <b>nosocomiales</b> : pneumonies sous ventilation, infections urinaires sur sonde, brûlures, otites externes ; colonisation chronique dans la <b>mucoviscidose</b>. Nombreuses <b>résistances naturelles</b> et acquises.</td></tr>
+<tr><td><b><i>Acinetobacter baumannii</i></b></td><td>coccobacille, résiste longtemps sur les surfaces sèches</td><td>épidémies de réanimation ; <b>BHRe</b> fréquente</td></tr>
+<tr><td><b><i>Stenotrophomonas maltophilia</i></b></td><td>—</td><td>nosocomiale, multirésistante</td></tr>
+</tbody></table>
+<div class="bx rose"><div class="h">Oxydase : le second test d'orientation</div><p>Bacille à Gram négatif ? <b>Oxydase négative</b> → entérobactérie, donc origine digestive probable. <b>Oxydase positive</b> → <i>Pseudomonas</i>, <i>Vibrio</i>, <i>Campylobacter</i>, <i>Helicobacter</i>, <i>Neisseria</i>, <i>Moraxella</i>. Avec la catalase pour les cocci à Gram positif, ce sont les deux tests qui structurent toute l'identification classique.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 11 / 20</span></div></div><div class="pf" id="pf12"><div class="in"><h2>11. Bacilles à Gram positif, anaérobies, zoonoses</h2>
+<h3>11.1 Les bacilles à Gram positif</h3>
+<table><thead><tr><th>Espèce</th><th>Points clés</th></tr></thead><tbody>
+<tr><td><b><i>Listeria monocytogenes</i></b></td><td>bacille à Gram positif, <b>intracellulaire facultatif</b>, pousse à +4 °C (donc dans le réfrigérateur). Aliments : fromages au lait cru, charcuterie, poisson fumé. Terrains : <b>femme enceinte</b> (infection materno-fœtale, avortement), nouveau-né, sujet âgé, immunodéprimé. <b>Méningite à liquide panaché</b>, rhombencéphalite. <b>Résistance naturelle aux céphalosporines</b> : traiter par <b>amoxicilline</b> + gentamicine.</td></tr>
+<tr><td><b><i>Corynebacterium diphtheriae</i></b></td><td>diphtérie : fausses membranes pharyngées, et surtout <b>toxine</b> à tropisme cardiaque et neurologique. Vaccin = <b>anatoxine</b>.</td></tr>
+<tr><td><b><i>Bacillus anthracis</i></b></td><td>charbon ; bacille sporulé aérobie ; zoonose, bioterrorisme.</td></tr>
+<tr><td><b><i>Bacillus cereus</i></b></td><td>toxi-infection alimentaire du riz réchauffé.</td></tr>
+</tbody></table>
+<h3>11.2 Les anaérobies</h3>
+<p>Ils constituent la majorité du microbiote digestif et buccal. En pathologie, ils donnent des <b>suppurations</b> : abcès, gangrène, péritonite, abcès pulmonaire d'inhalation, infections du pied diabétique. Signes d'orientation : <b>odeur fétide</b>, <b>gaz</b> dans les tissus, nécrose, infection <b>polymicrobienne</b>, proximité d'une muqueuse colonisée, absence de culture en aérobiose malgré un examen direct positif.</p>
+<ul><li><b>Bacilles à Gram négatif anaérobies</b> : <i>Bacteroides fragilis</i> (le plus fréquent en pathologie abdominale), <i>Prevotella</i>, <i>Fusobacterium</i>.</li>
+<li><b><i>Clostridium</i></b>, sporulés : <b><i>C. tetani</i></b> (tétanos : toxine tétanospasmine, contractures ; vaccin = anatoxine) ; <b><i>C. botulinum</i></b> (botulisme : paralysie flasque descendante, toxine préformée des conserves) ; <b><i>C. perfringens</i></b> (gangrène gazeuse, toxi-infection alimentaire) ; <b><i>Clostridioides difficile</i></b> (colite pseudomembraneuse post-antibiotique, toxines A et B ; diagnostic par recherche des toxines dans les selles ; spores résistantes aux solutions hydro-alcooliques).</li>
+<li>Traitement général des anaérobies : <b>métronidazole</b>, amoxicilline-acide clavulanique, pipéracilline-tazobactam, carbapénèmes — et surtout <b>drainage chirurgical</b> de la collection.</li></ul>
+<h3>11.3 Les zoonoses bactériennes</h3>
+<table><thead><tr><th>Maladie</th><th>Agent</th><th>Réservoir et transmission</th></tr></thead><tbody>
+<tr><td><b>Brucellose</b></td><td><i>Brucella</i></td><td>bovins, caprins ; lait cru, contact professionnel ; fièvre ondulante sudoro-algique</td></tr>
+<tr><td><b>Leptospirose</b></td><td><i>Leptospira</i> (spirochète)</td><td>urines de rongeurs, eaux douces ; fièvre, ictère, insuffisance rénale</td></tr>
+<tr><td><b>Maladie de Lyme</b></td><td><i>Borrelia burgdorferi</i></td><td><b>tique</b> <i>Ixodes</i> ; érythème migrant puis atteintes neurologiques, articulaires, cardiaques</td></tr>
+<tr><td><b>Fièvre Q</b></td><td><i>Coxiella burnetii</i></td><td>inhalation d'aérosols d'élevages ; pneumonie, hépatite, endocardite à hémocultures négatives</td></tr>
+<tr><td><b>Pasteurellose</b></td><td><i>Pasteurella multocida</i></td><td><b>morsure ou griffure</b> de chat ou de chien ; inflammation très rapide (&lt; 24 h)</td></tr>
+<tr><td><b>Maladie des griffes du chat</b></td><td><i>Bartonella henselae</i></td><td>griffure ; adénopathie régionale chronique</td></tr>
+<tr><td><b>Tularémie</b></td><td><i>Francisella tularensis</i></td><td>lièvres, tiques ; ulcération et adénopathie</td></tr>
+<tr><td><b>Rickettsioses</b></td><td><i>Rickettsia conorii</i></td><td>tique du chien ; fièvre boutonneuse méditerranéenne, escarre d'inoculation</td></tr>
+</tbody></table></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 12 / 20</span></div></div><div class="pf" id="pf13"><div class="in"><h2>12. Mycobactéries, bactéries atypiques et IST</h2>
+<h3>12.1 Les mycobactéries</h3>
+<ul><li>Paroi riche en <b>acides mycoliques</b> : cireuse, hydrophobe, d'où l'acido-alcoolo-résistance. Coloration de <b>Ziehl-Neelsen</b> ou auramine : <b>BAAR</b> (bacille acido-alcoolo-résistant).</li>
+<li><b>Croissance très lente</b> : 20 heures de temps de génération ; culture sur milieu de <b>Löwenstein-Jensen</b> en 3 à 6 semaines, ou en milieu liquide automatisé en 1 à 2 semaines. Aujourd'hui, <b>PCR</b> pour un résultat rapide et pour détecter la résistance à la rifampicine.</li>
+<li><b><i>Mycobacterium tuberculosis</i></b> (bacille de Koch) : transmission par voie <b>aérienne</b>, primo-infection, <b>tuberculose latente</b> (granulome, 6 à 12 semaines, non contagieuse) puis éventuellement <b>tuberculose maladie</b> des années plus tard. Prélèvements : expectorations, <b>tubage gastrique</b> (le BK résiste à l'acidité gastrique, contrairement aux autres bactéries).</li>
+<li>Traitement : <b>quadrithérapie</b> initiale (isoniazide, rifampicine, pyrazinamide, éthambutol) pendant 2 mois, puis bithérapie 4 mois. Durée longue, car la bactérie est intracellulaire et à croissance lente. <b>Déclaration obligatoire</b>, dépistage de l'entourage.</li>
+<li><b>Mycobactéries atypiques</b> (environnementales) : pathogènes seulement sur terrain fragilisé (VIH, BPCO, dilatations des bronches). <b><i>M. leprae</i></b> : lèpre.</li></ul>
+<h3>12.2 Les bactéries « atypiques » des pneumopathies</h3>
+<table><thead><tr><th>Agent</th><th>Particularité</th><th>Traitement</th></tr></thead><tbody>
+<tr><td><b><i>Mycoplasma pneumoniae</i></b></td><td><b>pas de paroi</b> → invisible au Gram, <b>résistance naturelle aux bêta-lactamines</b> ; pneumonie du sujet jeune, en collectivité</td><td><b>macrolides</b></td></tr>
+<tr><td><b><i>Chlamydia pneumoniae</i></b> et <b><i>psittaci</i></b></td><td>intracellulaires strictes ; <i>psittaci</i> = oiseaux</td><td>macrolides, cyclines</td></tr>
+<tr><td><b><i>Legionella pneumophila</i></b></td><td>eaux chaudes, réseaux, climatisations ; <b>pas de transmission interhumaine</b> ; pneumonie grave avec signes digestifs et neurologiques ; diagnostic par <b>antigénurie</b> ; déclaration obligatoire</td><td>macrolides, fluoroquinolones</td></tr>
+<tr><td><b><i>Coxiella burnetii</i></b></td><td>fièvre Q</td><td>doxycycline</td></tr>
+</tbody></table>
+<h3>12.3 Les infections sexuellement transmissibles bactériennes</h3>
+<table><thead><tr><th>Agent</th><th>Tableau</th><th>Diagnostic</th></tr></thead><tbody>
+<tr><td><b><i>Chlamydia trachomatis</i></b> D-K</td><td><b>IST bactérienne la plus fréquente</b> ; souvent <b>asymptomatique</b>, surtout chez la femme → salpingite, stérilité tubaire, grossesse extra-utérine ; urétrite subaiguë chez l'homme</td><td><b>PCR</b> sur premier jet d'urine ou auto-prélèvement vaginal</td></tr>
+<tr><td><b><i>Neisseria gonorrhoeae</i></b></td><td>urétrite aiguë purulente ; cervicite souvent muette</td><td>examen direct, culture (pour l'antibiogramme), PCR</td></tr>
+<tr><td><b><i>Treponema pallidum</i></b></td><td><b>syphilis</b> : chancre induré indolore (primaire), roséole et syphilides (secondaire), gommes et atteintes neurologiques (tertiaire) ; <b>syphilis congénitale</b></td><td><b>sérologie</b> : TPHA / VDRL ; non cultivable</td></tr>
+<tr><td><b><i>Mycoplasma genitalium</i></b></td><td>urétrites et cervicites</td><td>PCR</td></tr>
+</tbody></table>
+<div class="bx jaune"><div class="h">Règle des IST</div><p>Une IST en cherche une autre : devant l'une, on dépiste les autres (VIH, VHB, VHC, syphilis, chlamydia, gonocoque). Et l'on traite <b>le ou les partenaires</b>, sans quoi la réinfection est assurée.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 13 / 20</span></div></div><div class="pf" id="pf14"><div class="in"><h2>13. Le diagnostic bactériologique : principes</h2>
+<h3>13.1 La chaîne complète</h3>
+<p><b>Prélèvement → transport → examen direct → culture → identification → antibiogramme.</b> Chaque maillon compte, et le premier est le plus souvent fautif.</p>
+<h3>13.2 Les règles du prélèvement</h3>
+<ul><li><b>Avant toute antibiothérapie</b> — sauf urgence vitale (purpura fulminans), où l'on traite d'abord.</li>
+<li>Au <b>site de l'infection</b>, en évitant la contamination par les flores commensales voisines.</li>
+<li>En <b>quantité suffisante</b>, dans un contenant adapté (flacon anaérobie pour une collection profonde).</li>
+<li><b>Acheminement rapide</b> au laboratoire : certaines bactéries sont fragiles (méningocoque, gonocoque, anaérobies), d'autres prolifèrent dans le tube (urines : conservation à +4 °C si le délai dépasse 2 heures).</li>
+<li>Renseignements cliniques indispensables : site, terrain, antibiothérapie en cours, germe suspecté.</li></ul>
+<h3>13.3 L'examen direct</h3>
+<p>À l'état frais (mobilité, levures) et après <b>coloration de Gram</b>. Il donne en quelques minutes deux informations majeures :</p>
+<ul><li>la <b>réaction cellulaire</b> : leucocytes (polynucléaires altérés = infection), cellules épithéliales (= contamination par la flore de surface) ;</li>
+<li>la <b>présence et la morphologie des bactéries</b>, qui orientent l'antibiothérapie probabiliste.</li></ul>
+<h3>13.4 La culture et l'identification</h3>
+<table><thead><tr><th>Milieu</th><th>Usage</th></tr></thead><tbody>
+<tr><td><b>Gélose au sang</b></td><td>milieu de base ; lecture de l'hémolyse (α, β, γ)</td></tr>
+<tr><td><b>Gélose chocolat</b></td><td>sang chauffé, qui libère les facteurs X et V : <i>Haemophilus</i>, <i>Neisseria</i></td></tr>
+<tr><td><b>Milieux sélectifs</b></td><td>inhibent une partie de la flore : Drigalski, Hektoen (entérobactéries et salmonelles), Chapman (staphylocoques), CLED (urines)</td></tr>
+<tr><td><b>Milieux chromogènes</b></td><td>la couleur de la colonie oriente l'espèce</td></tr>
+<tr><td><b>Löwenstein-Jensen</b></td><td>mycobactéries</td></tr>
+</tbody></table>
+<p>L'identification repose aujourd'hui sur la <b>spectrométrie de masse MALDI-TOF</b> : le spectre protéique d'une colonie est comparé à une banque et donne l'espèce en quelques minutes. Les galeries biochimiques classiques (oxydase, catalase, uréase, indole, fermentation des sucres) restent utiles à comprendre, car elles fondent la classification. La <b>biologie moléculaire</b> (PCR, PCR multiplex, séquençage) permet le diagnostic des bactéries non cultivables, à croissance lente, ou chez un patient déjà traité.</p>
+<div class="bx or"><div class="h">Un résultat ne vaut que par son prélèvement</div><p>Un « staphylocoque à coagulase négative » sur un écouvillon cutané, des « bactéries variées » sur un crachat plein de cellules épithéliales, une « hémoculture positive à <i>Cutibacterium</i> » sur un seul flacon : dans ces trois cas, le laboratoire a bien travaillé, mais le résultat ne veut rien dire. C'est le clinicien qui confère son sens au résultat.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 14 / 20</span></div></div><div class="pf" id="pf15"><div class="in"><h2>14. L'examen cytobactériologique des urines (ECBU)</h2>
+<h3>14.1 Le prélèvement</h3>
+<p>Urines du <b>milieu du jet</b>, après <b>toilette périnéale</b>, de préférence sur des urines ayant séjourné au moins 4 heures dans la vessie (première miction du matin). Chez le patient sondé : ponction sur le site dédié de la sonde, jamais dans le sac collecteur. Acheminement en moins de 2 heures, ou conservation à <b>+4 °C</b> (sinon, multiplication in vitro et faux positifs).</p>
+<h3>14.2 La bandelette urinaire, test d'orientation</h3>
+<table><thead><tr><th>Paramètre</th><th>Signification</th></tr></thead><tbody>
+<tr><td><b>Leucocyte-estérase</b></td><td>présence de leucocytes → réaction inflammatoire</td></tr>
+<tr><td><b>Nitrites</b></td><td>réduction des nitrates par une <b>entérobactérie</b>. <b>Négatifs</b> si le germe ne réduit pas les nitrates (entérocoque, <i>S. saprophyticus</i>, <i>Pseudomonas</i>) ou si le séjour vésical a été trop court.</td></tr>
+</tbody></table>
+<p>Chez la femme symptomatique, une bandelette <b>négative pour les deux</b> a une excellente valeur prédictive négative : elle permet d'écarter l'infection urinaire. Chez l'homme, une bandelette positive pour l'un des deux suffit à évoquer le diagnostic.</p>
+<h3>14.3 Les seuils de l'ECBU</h3>
+<table><thead><tr><th>Paramètre</th><th>Seuil</th><th>Interprétation</th></tr></thead><tbody>
+<tr><td><b>Leucocyturie</b></td><td>≥ <b>10⁴/mL</b> (10/mm³)</td><td>témoigne de la réaction inflammatoire. Une leucocyturie sans germe doit faire évoquer une infection décapitée par les antibiotiques, une urétrite à chlamydia, une tuberculose urinaire ou une cause non infectieuse.</td></tr>
+<tr><td><b>Bactériurie</b></td><td>le seuil dépend du <b>germe</b> et du <b>sexe</b> : ≥ <b>10³</b> UFC/mL pour <i>E. coli</i> et <i>S. saprophyticus</i>, ou pour tout germe chez l'homme ; ≥ <b>10⁴</b> à <b>10⁵</b> pour les autres germes chez la femme</td><td>une bactériurie <b>polymicrobienne</b> évoque une contamination : il faut refaire le prélèvement</td></tr>
+</tbody></table>
+<h3>14.4 Les germes et leur fréquence</h3>
+<p><b><i>E. coli</i></b> (70 à 90 % des cystites communautaires) &gt; <b><i>Proteus mirabilis</i></b> &gt; <b><i>Klebsiella</i></b> &gt; <b><i>S. saprophyticus</i></b> (femme jeune) &gt; entérocoques. À l'hôpital et sur sonde, le spectre s'élargit : <i>Pseudomonas</i>, <i>Enterobacter</i>, <i>Serratia</i>, levures.</p>
+<div class="bx rose"><div class="h">Ne pas traiter une colonisation</div><p>Une <b>bactériurie asymptomatique</b> ne se traite pas, et ne se recherche donc pas, à deux exceptions près : la <b>femme enceinte</b> (risque de pyélonéphrite et de prématurité) et avant un <b>geste urologique invasif</b>. Traiter les autres ne fait que sélectionner des résistances et exposer à la colite à <i>C. difficile</i>.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 15 / 20</span></div></div><div class="pf" id="pf16"><div class="in"><h2>15. Le LCR, les hémocultures, les expectorations</h2>
+<h3>15.1 L'examen cytobactériologique du liquide céphalorachidien</h3>
+<p>La ponction lombaire est une <b>urgence</b> : tout retard aggrave le pronostic. Trois tubes : cytologie et bactériologie, biochimie, et un tube de réserve. Transport <b>immédiat</b>, à température ambiante (jamais au réfrigérateur : le méningocoque meurt).</p>
+<table><thead><tr><th></th><th>Normal</th><th>Méningite <b>bactérienne</b></th><th>Méningite <b>virale</b></th><th>Méningite <b>tuberculeuse</b> ou à <i>Listeria</i></th></tr></thead><tbody>
+<tr><td><b>Aspect</b></td><td>« eau de roche »</td><td><b>trouble</b>, purulent</td><td>clair</td><td>clair ou légèrement trouble</td></tr>
+<tr><td><b>Cellules</b></td><td>&lt; 5/mm³</td><td>&gt; 500, <b>polynucléaires</b></td><td>lymphocytes</td><td><b>panaché</b> (formule mixte)</td></tr>
+<tr><td><b>Protéinorachie</b></td><td>&lt; 0,40 g/L</td><td><b>élevée</b> (&gt; 1 g/L)</td><td>normale ou peu élevée</td><td>élevée</td></tr>
+<tr><td><b>Glycorachie</b></td><td>≈ 2/3 de la glycémie</td><td><b>effondrée</b></td><td>normale</td><td><b>basse</b></td></tr>
+<tr><td><b>Lactates</b></td><td>bas</td><td><b>élevés</b></td><td>bas</td><td>élevés</td></tr>
+</tbody></table>
+<p>Germes selon l'âge : <b>nouveau-né</b> — streptocoque B, <i>E. coli</i> K1, <i>Listeria</i> ; <b>enfant et adulte jeune</b> — méningocoque, pneumocoque ; <b>adulte et sujet âgé</b> — pneumocoque, <i>Listeria</i> ; après neurochirurgie ou sur dérivation — staphylocoques, bacilles à Gram négatif. Outils complémentaires : <b>antigènes solubles</b>, <b>PCR multiplex</b> (utile si le patient a déjà reçu des antibiotiques).</p>
+<h3>15.2 Les hémocultures</h3>
+<ul><li>Indication : toute suspicion de <b>bactériémie</b> — fièvre &gt; 38,5 °C ou hypothermie &lt; 36 °C, frissons, sepsis, suspicion d'endocardite.</li>
+<li><b>Asepsie rigoureuse</b> de la peau : c'est la condition d'interprétation du résultat, car la flore cutanée est le principal contaminant.</li>
+<li>Deux flacons par prélèvement, <b>aérobie et anaérobie</b>, et un <b>volume de sang suffisant</b> (8 à 10 mL par flacon chez l'adulte) : c'est le paramètre qui détermine le plus la sensibilité.</li>
+<li>Au moins <b>deux à trois paires</b>, idéalement au moment des frissons ; dans l'<b>endocardite</b>, trois paires à des moments différents, car la bactériémie y est continue.</li>
+<li>Interprétation : un germe <b>pathogène strict</b> (<i>S. aureus</i>, pneumocoque, entérobactérie, <i>Pseudomonas</i>, <i>Candida</i>) est significatif dès un flacon. Un germe de la flore cutanée n'est significatif que s'il est retrouvé sur <b>plusieurs prélèvements distincts</b>.</li></ul>
+<h3>15.3 L'examen cytobactériologique des expectorations</h3>
+<p>C'est l'examen le plus difficile à interpréter, car l'expectoration traverse l'oropharynx, très colonisé. Critères de <b>validité</b> (avant toute culture) : <b>moins de 10 cellules épithéliales</b> et <b>plus de 25 polynucléaires</b> par champ. Un prélèvement non valide est rejeté. Seuil de significativité : ≥ <b>10⁷</b> UFC/mL. Pour un résultat fiable chez le patient grave, on préfère les prélèvements protégés : <b>lavage broncho-alvéolaire</b> (seuil 10⁴), brossage distal protégé (10³), aspiration trachéale sur sonde d'intubation (10⁵ à 10⁶).</p></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 16 / 20</span></div></div><div class="pf" id="pf17"><div class="in"><h2>16. Les antibiotiques : familles et cibles</h2>
+<h3>16.1 Les cinq cibles</h3>
+<table><thead><tr><th>Cible</th><th>Familles</th></tr></thead><tbody>
+<tr><td><b>Paroi</b> (synthèse du peptidoglycane)</td><td><b>bêta-lactamines</b> (pénicillines, céphalosporines, carbapénèmes, monobactames) ; <b>glycopeptides</b> (vancomycine, teicoplanine) ; fosfomycine</td></tr>
+<tr><td><b>Ribosome 30 S</b></td><td><b>aminosides</b> (gentamicine, amikacine) ; <b>cyclines</b> (doxycycline)</td></tr>
+<tr><td><b>Ribosome 50 S</b></td><td><b>macrolides</b> (azithromycine, clarithromycine) ; lincosamides (clindamycine) ; oxazolidinones (linézolide) ; phénicolés</td></tr>
+<tr><td><b>ADN</b></td><td><b>fluoroquinolones</b> (ADN gyrase et topo-isomérase IV) ; rifampicine (ARN polymérase) ; <b>métronidazole</b> (rupture de l'ADN, anaérobies seulement)</td></tr>
+<tr><td><b>Voie des folates</b></td><td>sulfamides + triméthoprime (<b>cotrimoxazole</b>)</td></tr>
+</tbody></table>
+<h3>16.2 Les bêta-lactamines, de proche en proche</h3>
+<ul><li><b>Pénicilline G et V</b> : streptocoques, méningocoque, tréponème.</li>
+<li><b>Aminopénicillines</b> (amoxicilline) : spectre élargi aux entérocoques, à <i>Listeria</i>, à certaines entérobactéries. Détruites par les pénicillinases → association à l'<b>acide clavulanique</b>.</li>
+<li><b>Pénicillines M</b> (oxacilline, cloxacilline) : stables aux pénicillinases staphylococciques → <b><i>S. aureus</i> sensible à la méticilline</b>.</li>
+<li><b>Céphalosporines</b> de 1<sup>re</sup> à 5<sup>e</sup> génération : spectre croissant sur les Gram négatif ; la <b>ceftriaxone</b> (C3G) traverse la barrière hémato-encéphalique — traitement des méningites. <b>Toutes les céphalosporines sont inactives sur les entérocoques et sur <i>Listeria</i></b> (résistance naturelle).</li>
+<li><b>Carbapénèmes</b> (imipénème, méropénème) : très large spectre, réservés aux bactéries multirésistantes.</li></ul>
+<h3>16.3 Vocabulaire pharmacologique</h3>
+<table><thead><tr><th>Terme</th><th>Définition</th></tr></thead><tbody>
+<tr><td><b>CMI</b></td><td>concentration minimale inhibitrice : la plus faible concentration qui inhibe la croissance visible</td></tr>
+<tr><td><b>Bactériostatique</b></td><td>inhibe la multiplication (macrolides, cyclines, sulfamides)</td></tr>
+<tr><td><b>Bactéricide</b></td><td>tue la bactérie (bêta-lactamines, aminosides, fluoroquinolones) — indispensable si l'immunité est défaillante, en cas d'endocardite, de méningite ou de neutropénie</td></tr>
+<tr><td><b>Synergie</b></td><td>l'association fait plus que la somme : bêta-lactamine + aminoside</td></tr>
+<tr><td><b>Spectre</b></td><td>l'ensemble des espèces habituellement sensibles</td></tr>
+</tbody></table>
+<div class="bx jaune"><div class="h">Pourquoi associer des antibiotiques</div><p>Trois raisons seulement : élargir le spectre dans une infection grave avant l'identification ; obtenir une <b>synergie</b> bactéricide (endocardite) ; <b>prévenir l'émergence de résistances</b> (tuberculose, <i>Pseudomonas</i>, rifampicine). En dehors de ces cas, la monothérapie est la règle, et l'on <b>désescalade</b> dès que l'antibiogramme est connu.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 17 / 20</span></div></div><div class="pf" id="pf18"><div class="in"><h2>17. Résistance et antibiogramme</h2>
+<h3>17.1 Naturelle ou acquise</h3>
+<ul><li><b>Résistance naturelle</b> : constante dans l'espèce, elle définit le spectre. Exemples à connaître : les <b>mycoplasmes</b> sont résistants aux bêta-lactamines (pas de paroi) ; les <b>entérocoques</b> et <b><i>Listeria</i></b> sont résistants aux <b>céphalosporines</b> ; les bactéries à Gram négatif sont résistantes aux glycopeptides (molécule trop grosse pour franchir la membrane externe) ; les bactéries <b>aérobies strictes</b> sont résistantes au métronidazole.</li>
+<li><b>Résistance acquise</b> : présente seulement chez certaines souches, par mutation ou par acquisition de gènes. C'est elle que l'antibiogramme recherche.</li></ul>
+<h3>17.2 Les quatre mécanismes</h3>
+<table><thead><tr><th>Mécanisme</th><th>Exemple</th></tr></thead><tbody>
+<tr><td><b>Inactivation enzymatique</b></td><td><b>bêta-lactamases</b> : pénicillinases, céphalosporinases, <b>BLSE</b> (bêta-lactamases à spectre étendu), <b>carbapénémases</b> ; enzymes modifiant les aminosides</td></tr>
+<tr><td><b>Modification de la cible</b></td><td><b>PLP2a</b> du SARM (gène <i>mecA</i>) ; modification des PLP du pneumocoque (PSDP) ; mutation de l'ADN gyrase (quinolones) ; méthylation du ribosome (macrolides)</td></tr>
+<tr><td><b>Imperméabilité</b></td><td>perte de <b>porines</b> chez les bacilles à Gram négatif</td></tr>
+<tr><td><b>Efflux actif</b></td><td>pompes qui rejettent l'antibiotique (<i>Pseudomonas</i>, cyclines)</td></tr>
+</tbody></table>
+<h3>17.3 L'antibiogramme</h3>
+<p>Il mesure la sensibilité d'une souche à une série d'antibiotiques. Deux méthodes : <b>diffusion en milieu gélosé</b> (disques imprégnés, mesure du diamètre d'inhibition) et <b>détermination de la CMI</b> (dilutions, bandelettes à gradient, automates).</p>
+<p>Lecture : la souche est classée <b>S</b> (sensible, à posologie standard), <b>I</b> (sensible à forte posologie) ou <b>R</b> (résistante), selon des <b>concentrations critiques</b> fixées chaque année par le CA-SFM et l'EUCAST, qui tiennent compte des concentrations atteignables dans l'organisme.</p>
+<ul><li><b>Lecture interprétative</b> : le biologiste déduit d'un phénotype les résistances non testées ; il peut rendre « R » un antibiotique testé sensible <i>in vitro</i> mais inefficace <i>in vivo</i>.</li>
+<li><b>Antibiogramme ciblé</b> : on ne rend que les molécules utiles au site infecté, pour éviter les prescriptions à large spectre.</li></ul>
+<h3>17.4 BMR et BHRe</h3>
+<table><thead><tr><th>Sigle</th><th>Définition</th><th>Exemples</th></tr></thead><tbody>
+<tr><td><b>BMR</b></td><td>bactérie multirésistante : résistante à plusieurs familles, laissant peu d'options</td><td><b>SARM</b>, entérobactérie productrice de <b>BLSE</b>, <i>Pseudomonas</i> multirésistant, <i>Acinetobacter</i></td></tr>
+<tr><td><b>BHRe</b></td><td>bactérie hautement résistante émergente : résistance à presque tout, diffusion épidémique à prévenir absolument</td><td><b>entérobactérie productrice de carbapénémase (EPC)</b>, <b>entérocoque résistant aux glycopeptides (ERV ou ERG)</b></td></tr>
+</tbody></table>
+<p>Devant une BHRe : <b>isolement</b>, personnel dédié si possible, dépistage des contacts, signalement. C'est l'articulation entre le cours sur les résistances et celui sur l'hygiène.</p></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 18 / 20</span></div></div><div class="pf" id="pf19"><div class="in"><h2>18. Prévention : hygiène et vaccins</h2>
+<h3>18.1 Les précautions standard, pour tous les patients et à tout moment</h3>
+<ul><li><b>Hygiène des mains par friction hydro-alcoolique</b> : c'est la mesure la plus efficace de la prévention des infections associées aux soins. Les <b>cinq indications</b> de l'OMS : avant le contact avec le patient, avant un geste aseptique, après un risque d'exposition à un liquide biologique, après le contact avec le patient, après le contact avec son environnement.</li>
+<li>Port de <b>gants</b> en cas de contact avec un liquide biologique — les gants ne remplacent jamais l'hygiène des mains.</li>
+<li>Masque, lunettes, surblouse selon le risque de projection ; gestion des <b>objets piquants et tranchants</b> (ne jamais recapuchonner une aiguille) ; traitement du matériel et des surfaces.</li></ul>
+<h3>18.2 Les précautions complémentaires</h3>
+<table><thead><tr><th>Type</th><th>Indications</th><th>Mesures</th></tr></thead><tbody>
+<tr><td><b>Contact</b></td><td>BMR, BHRe, <i>C. difficile</i>, gale</td><td>chambre individuelle, gants et surblouse ; pour <i>C. difficile</i>, <b>lavage à l'eau et au savon</b> et désinfection à l'<b>eau de Javel</b> (les spores résistent à l'alcool)</td></tr>
+<tr><td><b>Gouttelettes</b></td><td>méningocoque, coqueluche, grippe</td><td>masque chirurgical à moins d'un mètre</td></tr>
+<tr><td><b>Air</b></td><td><b>tuberculose bacillifère</b>, rougeole, varicelle</td><td>chambre à pression négative, <b>masque FFP2</b> pour le soignant</td></tr>
+</tbody></table>
+<p>On distingue : <b>nettoyage</b> (élimination des salissures), <b>désinfection</b> (réduction des micro-organismes sur un support inerte), <b>antisepsie</b> (sur les tissus vivants) et <b>stérilisation</b> (destruction de toute forme de vie, spores comprises — autoclave à 134 °C pendant 18 minutes).</p>
+<h3>18.3 Les vaccins bactériens</h3>
+<table><thead><tr><th>Type</th><th>Principe</th><th>Exemples</th></tr></thead><tbody>
+<tr><td><b>Anatoxine</b></td><td>toxine détoxifiée mais restée antigénique</td><td><b>tétanos</b>, <b>diphtérie</b></td></tr>
+<tr><td><b>Polysaccharidique pur</b></td><td>antigène <b>thymo-indépendant</b> : pas de mémoire, inefficace avant 2 ans</td><td>pneumocoque 23-valent</td></tr>
+<tr><td><b>Conjugué</b></td><td>polysaccharide lié à une protéine porteuse → réponse <b>thymo-dépendante</b>, mémoire, efficace chez le nourrisson, et effet sur le <b>portage</b> donc immunité de groupe</td><td><b>Hib</b>, pneumocoque conjugué, méningocoque C et ACWY</td></tr>
+<tr><td><b>Sous-unitaire protéique</b></td><td>antigènes protéiques purifiés</td><td>coqueluche acellulaire, méningocoque B</td></tr>
+<tr><td><b>Vivant atténué</b></td><td>souche de virulence réduite ; <b>contre-indiqué chez l'immunodéprimé et la femme enceinte</b></td><td><b>BCG</b></td></tr>
+</tbody></table>
+<div class="bx def"><div class="h">Pourquoi conjuguer : le rappel d'immunologie</div><p>Un sucre ne peut pas être présenté par le CMH : les LT sont « aveugles » à son égard. Sans aide du LT CD4, pas de commutation isotypique, pas d'hypermutation somatique, pas de mémoire. En liant le sucre à une protéine, le LB internalise l'ensemble, présente des <b>peptides</b> de la protéine au LT folliculaire helper, et rétablit la collaboration. C'est le même raisonnement que celui de la fiche d'immunologie.</p></div></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 19 / 20</span></div></div><div class="pf" id="pf20"><div class="in"><h2>19. Mémo : les réflexes du module</h2>
+<h3>19.1 Le germe selon le site</h3>
+<table><thead><tr><th>Site</th><th>Germes à évoquer en premier</th></tr></thead><tbody>
+<tr><td><b>Peau et parties molles</b></td><td><i>S. aureus</i>, streptocoque A</td></tr>
+<tr><td><b>Pneumonie communautaire</b></td><td><b>pneumocoque</b> ++, <i>Haemophilus</i>, puis atypiques (mycoplasme, légionelle, chlamydia)</td></tr>
+<tr><td><b>Otite, sinusite</b></td><td>pneumocoque, <i>Haemophilus</i>, <i>Moraxella</i></td></tr>
+<tr><td><b>Angine</b></td><td>virale ++ ; bactérienne : <b>streptocoque A</b></td></tr>
+<tr><td><b>Méningite de l'adulte</b></td><td>pneumocoque, méningocoque ; <i>Listeria</i> si terrain</td></tr>
+<tr><td><b>Méningite néonatale</b></td><td>streptocoque B, <i>E. coli</i> K1, <i>Listeria</i></td></tr>
+<tr><td><b>Infection urinaire</b></td><td><b><i>E. coli</i></b> ++, <i>Proteus</i>, <i>Klebsiella</i>, <i>S. saprophyticus</i></td></tr>
+<tr><td><b>Diarrhée communautaire</b></td><td><i>Campylobacter</i>, <i>Salmonella</i>, <i>Shigella</i>, <i>E. coli</i> selon le pathovar</td></tr>
+<tr><td><b>Diarrhée nosocomiale</b></td><td><b><i>Clostridioides difficile</i></b></td></tr>
+<tr><td><b>Endocardite</b></td><td>streptocoques oraux (subaiguë), <b><i>S. aureus</i></b> (aiguë), entérocoques, staphylocoques à coagulase négative sur prothèse</td></tr>
+<tr><td><b>Infection ostéo-articulaire</b></td><td><b><i>S. aureus</i></b> ++ ; sur matériel : staphylocoques à coagulase négative, <i>Cutibacterium acnes</i></td></tr>
+<tr><td><b>Infection materno-fœtale</b></td><td>streptocoque B, <i>E. coli</i>, <b><i>Listeria</i></b></td></tr>
+<tr><td><b>Morsure animale</b></td><td><i>Pasteurella multocida</i>, anaérobies</td></tr>
+</tbody></table>
+<h3>19.2 Vingt phrases à savoir</h3>
+<ol style="font-size:12px;line-height:1.45">
+<li>Gram + = peptidoglycane épais, violet, TLR2. Gram − = membrane externe, LPS, rose, TLR4.</li>
+<li>Catalase sépare staphylocoques (+) et streptocoques (−) ; coagulase sépare <i>S. aureus</i> (+) des staphylocoques à coagulase négative.</li>
+<li>Oxydase négative = entérobactérie ; oxydase positive = <i>Pseudomonas</i>, <i>Neisseria</i>, <i>Campylobacter</i>.</li>
+<li>La capsule est antiphagocytaire : pneumocoque, méningocoque, Hib, <i>Klebsiella</i>.</li>
+<li>Exotoxine = protéine, antigénique, vaccinable par anatoxine. Endotoxine = LPS, thermostable, non vaccinable.</li>
+<li>Un superantigène ponte le CMH-II et le TCR hors de la niche : choc toxique.</li>
+<li>La spore résiste à l'alcool : <i>C. difficile</i> impose eau, savon et eau de Javel.</li>
+<li>Le biofilm rend une infection sur matériel incurable sans ablation du matériel.</li>
+<li>Conjugaison, transformation, transduction : les trois transferts horizontaux de gènes.</li>
+<li>L'antibiotique ne crée pas la résistance, il la sélectionne.</li>
+<li>Le SARM porte le gène <i>mecA</i> → PLP2a → résistance à <b>toutes</b> les bêta-lactamines.</li>
+<li>Entérocoques et <i>Listeria</i> sont naturellement résistants aux céphalosporines : amoxicilline.</li>
+<li>Les mycoplasmes n'ont pas de paroi : macrolides, jamais de bêta-lactamines.</li>
+<li>Légionelle : eaux chaudes, antigénurie, pas de transmission interhumaine, déclaration obligatoire.</li>
+<li>Seuils de l'ECBU : leucocyturie ≥ 10⁴/mL ; bactériurie ≥ 10³ pour <i>E. coli</i> ou chez l'homme.</li>
+<li>La bactériurie asymptomatique ne se traite que chez la femme enceinte et avant un geste urologique.</li>
+<li>LCR bactérien : trouble, polynucléaires, protéines hautes, <b>glycorachie effondrée</b>, lactates élevés.</li>
+<li>Hémocultures : volume de sang et asepsie font la qualité ; <i>S. aureus</i> n'est jamais un contaminant.</li>
+<li>Crachat valide : moins de 10 cellules épithéliales et plus de 25 polynucléaires par champ.</li>
+<li>Vaccin conjugué = réponse thymo-dépendante, mémoire, efficace chez le nourrisson et actif sur le portage.</li>
+</ol></div><div class="ft"><span>Prérequis · bactériologie — le socle du module</span><span>page 20 / 20</span></div></div></div><script src="view.js"></script></body></html>
