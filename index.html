@@ -479,7 +479,7 @@ function subject(k){
           <div class="meta">${c.d?esc(c.d)+' · ':''}${c.n?`${c.n} pages${c.q.length?` · ${c.q.length>1?c.q.length+' pages de QCM':'QCM et dossiers'}`:''}`:c.nq+' questions corrigées'}</div>${chips(c)}</div>
         <div class="acts">${c.n?`<a class="btn" href="#c-${c.id}">Fiche</a>`:''}${c.v?`<a class="btn" href="#c-${c.id}-video">Vidéo</a>`:''}${c.q.length?`<a class="btn q" href="#c-${c.id}-qcm">QCM</a>`:''}</div>
       </div>`).join('')}</div>`:''}).join('')}`;
-  subjPdf(k, cs, s.n);
+  window.SUBJ = SUBJ; subjPdf(k, cs, s.n);
   $('#subjq').onclick = async () => { await loadBank(); const ids = shuffle(BANK.filter(q => byId[q.c]?.s === k).map(q=>q.id)).slice(0,20); if (ids.length) startSession(ids, 'train', s.n + ' : 20 QCM au hasard'); };
 }
 
@@ -611,7 +611,7 @@ function course(id, mode, page){
     touch(id); save(); b.setAttribute('aria-pressed', !!p[k]);
   });
   const lexb = $('#lexb'); if (lexb) lexb.onclick = () => lexique(id, lexb);
-  pdfCourse(c);
+  window.SUBJ = SUBJ; pdfCourse(c);
   const rd = $('#revd'); if (rd) rd.onclick = () => { markRevised(id); rd.remove(); };
   const body = $('#body');
   pageObs?.disconnect();
