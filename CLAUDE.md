@@ -58,6 +58,7 @@ Au S2, « Anatomie 2 » est la **neuroanatomie**, organes des sens compris. La f
 - Clair : fond **beige** `#f3ede1`, titres noirs `#171310` et dorés. Jamais de blanc pur ni de violet.
 - Sombre : **marron doré mat** `#2c231b`, accent `#d3b071`.
 - `royal` et `vert` sont inchangés. Accueil : vignettes à **anneau de progression**.
+- Logo : mat, fond marron `#2c231b`, or sourd `#c2a06a`, texte beige `#e9dfd0`.
 
 ## Citations des QCM
 
