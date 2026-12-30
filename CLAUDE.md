@@ -58,7 +58,7 @@ Au S2, « Anatomie 2 » est la **neuroanatomie**, organes des sens compris. La f
 - Clair : fond **beige** `#f3ede1`, titres noirs `#171310` et dorés. Jamais de blanc pur ni de violet.
 - Sombre : **marron doré mat** `#2c231b`, accent `#d3b071`.
 - `royal` et `vert` sont inchangés. Accueil : vignettes à **anneau de progression**.
-- Logo : **aucun texte, pas de couronnes**, fond **beige mat** `#e6dac5`, coupe frontale du **lobe temporal entier** (T1 à T5) avec l’hippocampe (corne d’Ammon, gyrus denté, alveus en filaments, fimbria), début de l’**insula** qui s’efface en dégradé, sans substance blanche colorée.
+- Logo : **aucun texte, pas de couronnes**, fond **beige mat** `#e6dac5`, coupe frontale du **lobe temporal entier** (T1 à T5) avec l’hippocampe (corne d’Ammon, gyrus denté, alveus en filaments, fimbria), **insula entière** jusqu’au sillon circulaire supérieur, puis opercule frontal qui s’efface en dégradé, sans substance blanche colorée.
 
 ## Citations des QCM
 
