@@ -63,3 +63,12 @@ Au S2, « Anatomie 2 » est la **neuroanatomie**, organes des sens compris. La f
 ## Citations des QCM
 
 `tools/cite.py` lit la fiche par phrases et lignes de tableau, et compare l'item **et** son explication. Relire le résultat ; pour corriger un renvoi hors sujet, passer `preuves={'question.item': extrait exact}` à `construire`.
+
+## PDF téléchargeables
+
+- `pdf/<id>.pdf` : un par fiche, thème clair ; `data/pdfs.json` = `{id: [taille en Mo, adresse de la copie sur Claude]}` ; boutons « ⤓ PDF » et « Tous les PDF » dans `pdf.js`.
+- **Après toute modification de `c/<id>.html`, refaire son PDF** : `node tools/pdf.js $PWD pdf <id>`, l'envoyer sur l'artifact avec `upload_asset`, puis mettre à jour `data/pdfs.json`.
+
+## Taille des pages
+
+En mode livre et page simple : boutons − / % / + / plein écran (`.bzo` dans `index.html`, `zoome` dans `c/view.js`). 100 % = page entière à l'écran ; choix retenu séparément pour une et deux pages.

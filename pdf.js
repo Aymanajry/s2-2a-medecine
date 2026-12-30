@@ -2,10 +2,10 @@
    - ordinateur, Android : téléchargement classique
    - iPhone, iPad : feuille de partage (« Enregistrer dans Fichiers »), car l'application installée ignore les téléchargements
    - version Claude : enregistrement par Claude (capacité « downloads ») */
-const PSITE = 'https://aymanajry.github.io/s1-2a-medecine/', PCL = !/(github\.io|localhost|^127\..*)$/.test(location.hostname);
+const PSITE = 'https://aymanajry.github.io/s2-2a-medecine/', PCL = !/(github\.io|localhost|^127\..*)$/.test(location.hostname);
 const PIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
 let PDFS; const loadPdf = async () => PDFS ||= await fetch('data/pdfs.json').then(r => r.json()).catch(() => ({}));
-const pmo = x => String(x).replace('.', ',') + ' Mo', pname = c => c.t.replace(/[\\/:*?"<>|]+/g, ' -').replace(/\s+/g, ' ').trim() + '.pdf';
+const pmo = x => String(x).replace('.', ',') + ' Mo', pname = c => (SUBJ[c.s].n + ' - ' + c.t).replace(/[\\/:*?"<>|]+/g, ' -').replace(/\s+/g, ' ').trim() + '.pdf';
 async function pget(c){ const r = await fetch(PCL ? PDFS[c.id][1] : `pdf/${c.id}.pdf`); if (!r.ok) throw Error('réseau'); return r.blob(); }
 let psay; function pmsg(t, href){ // message en bas de l'écran
   if (!psay) { psay = document.createElement('div'); psay.setAttribute('role', 'status'); psay.style.cssText = 'position:fixed;left:12px;right:12px;bottom:16px;z-index:99;max-width:520px;margin:auto;padding:14px 16px;border-radius:12px;background:#12121a;color:#f6ead2;border:1px solid #d9b45a;font-size:15px;line-height:1.4'; psay.onclick = () => psay.hidden = true; document.body.append(psay); }
