@@ -71,4 +71,8 @@ Au S2, « Anatomie 2 » est la **neuroanatomie**, organes des sens compris. La f
 
 ## Taille des pages
 
-En mode livre et page simple : boutons − / % / + / plein écran (`.bzo` dans `index.html`, `zoome` dans `c/view.js`). 100 % = page entière à l'écran ; choix retenu séparément pour une et deux pages.
+En mode livre et page simple, la lecture s'ouvre **en grand d'office** : en-tête masqué (`html[data-plein]`, bouton ☰ pour le revoir, choix retenu), marges de la feuille rognées (`body.bk .pf` dans `c/view.js`), page simple grossie jusqu'à 1,4 sur écran large. Boutons − / % / + : `.bzo` et `zoome`. L'utilisateur lit surtout sur **iPad, application installée** : tester en 1366 × 1000 et 1024 × 1342.
+
+## Mise à jour de l'application installée
+
+`sw.js` laisse passer les requêtes `no-store` ; au retour dans l'application, elle se recharge si `files.json` a changé de version (sauf pendant des QCM). Tout fichier de `SHELL` doit exister, sinon le service worker ne s'installe pas.

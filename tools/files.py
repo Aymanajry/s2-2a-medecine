@@ -7,7 +7,7 @@ files={}
 for dp,dn,fn in os.walk(R):
     dn[:]=[d for d in dn if d not in EXCL and not d.startswith('.')]
     for f in fn:
-        if f in ('files.json',) or f.startswith('.'): continue
+        if f=='files.json' or f.endswith('.md') or f.startswith('.'): continue
         p=os.path.join(dp,f); rel=os.path.relpath(p,R)
         files[rel]=hashlib.sha1(open(p,'rb').read()).hexdigest()[:10]
 # chg : fichiers modifiés à chaque version, lus par sw.js pour rafraîchir l'application installée

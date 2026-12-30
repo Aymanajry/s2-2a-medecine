@@ -11,8 +11,10 @@ function unclip(){[].forEach.call(document.querySelectorAll('.pf .in'),function(
 })}
 var pc=document.getElementById('page-container'),pfs=[].slice.call(document.querySelectorAll('.pf'));
 /* mode livre : deux pages côte à côte, on tourne de droite à gauche */
-var BK=0,PGS=2,SP=[],cur=0,G=18,PAD=12,tFin=0,base='',drag=null,st=document.createElement('style');
-st.textContent='body.bk{overflow:hidden;margin:0;touch-action:pan-y pinch-zoom}body.bk #page-container{display:flex;align-items:flex-start;gap:'+G+'px;width:auto!important}body.bk .pf{margin:0;flex:none;box-shadow:0 3px 18px rgba(0,0,0,.42)}';
+var BK=0,PGS=2,SP=[],cur=0,G=8,PAD=4,tFin=0,base='',drag=null,st=document.createElement('style');
+st.textContent='body.bk{overflow:hidden;margin:0;touch-action:pan-y pinch-zoom}body.bk #page-container{display:flex;align-items:flex-start;gap:'+G+'px;width:auto!important}body.bk .pf{margin:0;flex:none;box-shadow:0 3px 18px rgba(0,0,0,.42)}'+
+ /* en lecture, on rogne les marges blanches de la feuille : le texte est plus grand */
+ 'body.bk .pf{width:706px!important;height:1064px!important}body.bk .pf .in{left:16px!important;right:16px!important;top:12px!important}body.bk .pf .ft{left:16px!important;right:16px!important;bottom:7px!important}';
 document.head.appendChild(st);
 function vw(){return document.documentElement.clientWidth||innerWidth}
 function vh(){return document.documentElement.clientHeight||innerHeight}
@@ -36,8 +38,8 @@ function blayout(anim){
   var W=vw(),H=vh(),w=pfs[SP[cur][0]].offsetWidth||595,k=SP[cur].length,h=0;
   SP[cur].forEach(function(i){h=Math.max(h,pfs[i].offsetHeight)});
   /* une seule page (téléphone) : on cale sur la largeur et on lit en faisant défiler ; deux pages : tout tient à l'écran */
-  var un=k===1&&W<760,
-      s=un?(W-2*PAD)/w:Math.min((W-2*PAD)/(w*k+G*(k-1)),(H-2*PAD)/h,1.8);
+  var un=PGS===1&&(W<760||W>H),   /* une page, écran large : on la grossit et on lit en défilant */
+      s=un?Math.min((W-2*PAD)/w,1.4):Math.min((W-2*PAD)/(w*k+G*(k-1)),(H-2*PAD)/h,1.8);
   s*=ZM;var z=ZM>1,
       x=z?0:SP[cur][0]*(w+G),sw=(w*k+G*(k-1))*s,sh=h*s;
   base='translate('+Math.max(z?PAD:0,(W-sw)/2).toFixed(1)+'px,'+(un?PAD:Math.max(z?PAD:0,(H-sh)/2)).toFixed(1)+'px) scale('+s.toFixed(4)+') translateX('+(-x)+'px)';

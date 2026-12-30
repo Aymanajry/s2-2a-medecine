@@ -4,18 +4,19 @@
    - version Claude : enregistrement par Claude (capacité « downloads ») */
 const PSITE = 'https://aymanajry.github.io/s2-2a-medecine/', PCL = !/(github\.io|localhost|^127\..*)$/.test(location.hostname);
 const PIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-let PDFS; const loadPdf = async () => PDFS ||= await fetch('data/pdfs.json').then(r => r.json()).catch(() => ({}));
-const pmo = x => String(x).replace('.', ',') + ' Mo', pname = c => (SUBJ[c.s].n + ' - ' + c.t).replace(/[\\/:*?"<>|]+/g, ' -').replace(/\s+/g, ' ').trim() + '.pdf';
+let PDFS; const loadPdf = async () => { if (!PDFS?.ok) { try { const r = await fetch('data/pdfs.json', {cache: 'no-cache'}); if (!r.ok) throw 0; PDFS = await r.json(); Object.defineProperty(PDFS, 'ok', {value: 1}); } catch { PDFS = {}; } } return PDFS; };
+const pmo = x => String(x).replace('.', ',') + ' Mo', pname = c => ((window.SUBJ?.[c.s]?.n || 'S2') + ' - ' + c.t).replace(/[\\/:*?"<>|]+/g, ' -').replace(/\s+/g, ' ').trim() + '.pdf';
 async function pget(c){ const r = await fetch(PCL ? PDFS[c.id][1] : `pdf/${c.id}.pdf`); if (!r.ok) throw Error('réseau'); return r.blob(); }
-let psay; function pmsg(t, href){ // message en bas de l'écran
+let psay; function pmsg(t, href, lien){ // message en bas de l'écran
   if (!psay) { psay = document.createElement('div'); psay.setAttribute('role', 'status'); psay.style.cssText = 'position:fixed;left:12px;right:12px;bottom:16px;z-index:99;max-width:520px;margin:auto;padding:14px 16px;border-radius:12px;background:#12121a;color:#f6ead2;border:1px solid #d9b45a;font-size:15px;line-height:1.4'; psay.onclick = () => psay.hidden = true; document.body.append(psay); }
-  psay.textContent = t; psay.hidden = false; if (href) { const a = document.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = ' Ouvrir sur le site'; a.style.color = '#f0d48a'; psay.append(a); }
+  psay.textContent = t; psay.hidden = false; if (href) { const a = document.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = lien || 'Ouvrir sur le site'; a.style.cssText = 'display:inline-block;margin:8px 0 0;padding:9px 14px;border:1px solid #d9b45a;border-radius:9px;font-weight:700;text-decoration:none;color:#f0d48a'; psay.append(document.createElement('br')); psay.append(a); }
   clearTimeout(pmsg.t); if (!href) pmsg.t = setTimeout(() => psay.hidden = true, 8000);
 }
 function pbtn(cls, lab, aria, make, name, page){ // make(dire) → Blob
   const b = document.createElement('button'); b.type = 'button'; b.className = cls; b.textContent = lab; b.setAttribute('aria-label', aria);
-  let file = null, busy = false;
-  const share = async () => { try { await navigator.share({files: [file]}); file = null; b.textContent = lab; } catch (e) { if (e.name === 'AbortError') { file = null; b.textContent = lab; } else { b.textContent = 'Enregistrer'; pmsg('Le PDF est prêt : touche « Enregistrer », puis « Enregistrer dans Fichiers ».'); } } };
+  let file = null, busy = false; const direct = /\.pdf$/.test(page) ? page : null;
+  const aide = () => direct && pmsg('Le PDF est envoyé dans tes téléchargements. Rien ne s’est enregistré ? Ouvre-le directement :', direct, 'Ouvrir le PDF');
+  const share = async () => { try { await navigator.share({files: [file]}); file = null; b.textContent = lab; } catch (e) { if (e.name === 'AbortError') { file = null; b.textContent = lab; } else { b.textContent = 'Enregistrer'; pmsg('Le PDF est prêt : touche « Enregistrer », puis « Enregistrer dans Fichiers ». Ou bien :', direct, 'Ouvrir le PDF'); } } };
   b.onclick = async () => {
     if (busy) return; if (file) return share();
     busy = true; b.textContent = 'Préparation…';
@@ -23,15 +24,15 @@ function pbtn(cls, lab, aria, make, name, page){ // make(dire) → Blob
       const data = await make(t => b.textContent = t);
       if (PCL) {
         const d = await Promise.race([window.claude?.use?.('downloads'), new Promise(r => setTimeout(r, 15000, null))]);
-        if (!d) pmsg('Le téléchargement n’est pas disponible dans cette fenêtre.', page);
-        else await d.save({filename: name, data});
+        if (!d) pmsg('Le téléchargement n’est pas disponible dans cette fenêtre.', page, direct && 'Ouvrir le PDF');
+        else { await d.save({filename: name, data}); aide(); }
         b.textContent = lab;
       } else {
         const f = new File([data], name, {type: name.endsWith('.zip') ? 'application/zip' : 'application/pdf'});
         if (PIOS && navigator.canShare?.({files: [f]})) { file = f; await share(); }
-        else { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 6e4); b.textContent = lab; }
+        else { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 6e4); b.textContent = lab; aide(); }
       }
-    } catch (e) { b.textContent = lab; if (e?.code !== 'declined') pmsg(e?.code === 'rate_limited' ? 'Une demande est déjà ouverte : réponds-y, puis réessaie.' : 'Le téléchargement n’a pas abouti.', page); }
+    } catch (e) { b.textContent = lab; if (e?.code !== 'declined') pmsg(e?.code === 'rate_limited' ? 'Une demande est déjà ouverte : réponds-y, puis réessaie.' : 'Le téléchargement n’a pas abouti.', page, direct && 'Ouvrir le PDF'); }
     busy = false;
   };
   return b;
