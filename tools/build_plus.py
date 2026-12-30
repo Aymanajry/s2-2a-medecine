@@ -9,7 +9,7 @@ sys.path.insert(0, '/home/user/s2-2a-medecine/tools')
 import cite
 
 R = '/home/user/s2-2a-medecine/'
-SEUIL_SUR, SEUIL_LIE = 0.45, 0.26
+SEUIL_SUR, SEUIL_LIE = 0.45, 0.36
 
 def esc(s):
     return html.escape(s, quote=False)
@@ -40,7 +40,9 @@ def definitions_html(glos, textes):
         out += '<dt>' + esc(t) + '</dt><dd>' + d + '</dd>'
     return out + '</dl>'
 
-def construire(cid, titre, Q, appoint, hashes):
+def construire(cid, titre, Q, appoint, hashes, preuves=None):
+    # preuves : {'question.item': extrait exact de la fiche}, choisi à la main ; '' = aucune citation
+    preuves = preuves or {}
     glos = {k: (v[0], v[1]) for k, v in appoint['glossaire'].items()}
     rappels = appoint['rappels']
     par_partie = appoint['partie_rappel']
@@ -54,9 +56,13 @@ def construire(cid, titre, Q, appoint, hashes):
         assert len(h['items']) == len(items_src), 'items dépareillés en %s q%d' % (cid, n)
         I = {}
         bitems = []
-        for hi, src in zip(h['items'], items_src):
+        for ki, (hi, src) in enumerate(zip(h['items'], items_src)):
             txt, vrai, expl = src[0], src[1], src[2]
-            r = cite.meilleure(txt, unites, idf, npages)
+            r = cite.meilleure(txt, unites, idf, npages, expl)
+            cle = '%d.%d' % (n, ki)
+            if cle in preuves:
+                m = preuves[cle]
+                r = (1.0, next((a, b) for a, b, _ in unites if m in b)) if m else None
             c = ''
             if r and r[0] >= SEUIL_LIE:
                 c = citation_html(r[0], r[1], titre)

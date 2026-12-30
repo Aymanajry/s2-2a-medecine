@@ -40,3 +40,25 @@ Sept unités d'enseignement, inscrites d'après les programmes officiels : `card
 ## Couleur des encadrés de clarification
 
 Les encadrés « clarification » (classe `.bx rose` : clarifications, pièges, précisions) sont en **bleu turquoise** dans tous les thèmes, jamais en rose. Le nom de classe `rose` est conservé pour ne pas toucher au contenu. Clair : fond `#d9efec`, filet `#1f9a94`, titre `#0f625e`. Sombre : fond `#173f40`, filet `#2ba8a2`, titre `#7fd6d0`.
+
+## Rangs A et B au fil du texte
+
+Comme les étoiles : une pastille `<span class="rgA">A</span>` ou `rgB` à la **fin de chaque notion** (phrase, puce, cellule ou ligne de tableau), jamais à côté d'un titre. `tools/rangs_fil.py` liste les éléments (`unites`) et pose les pastilles (`poser`) ; le mémo final est traité par `tools/rangs.py`. Le classement est indicatif et la fiche le dit en page 1.
+
+## Images
+
+Chaque fiche contient de **vraies images** (histologie, radiographie, IRM, scanner, photo clinique), surtout en neuroanatomie et pour les organes des sens. Pages « En images · … » placées juste après la partie concernée. Sources déjà utilisées : OpenStax (CC BY 4.0), articles en libre accès (licence **CC BY** vérifiée une par une ; écarter NC et ND), atlas ICBM 152. La source est écrite sous chaque image.
+
+## Anatomie = neuroanatomie
+
+Au S2, « Anatomie 2 » est la **neuroanatomie**, organes des sens compris. La fiche `pre-anat` et ses QCM portent là-dessus.
+
+## Thèmes
+
+- Clair : fond **beige** `#f3ede1`, titres noirs `#171310` et dorés. Jamais de blanc pur ni de violet.
+- Sombre : **marron doré mat** `#2c231b`, accent `#d3b071`.
+- `royal` et `vert` sont inchangés. Accueil : vignettes à **anneau de progression**.
+
+## Citations des QCM
+
+`tools/cite.py` lit la fiche par phrases et lignes de tableau, et compare l'item **et** son explication. Relire le résultat ; pour corriger un renvoi hors sujet, passer `preuves={'question.item': extrait exact}` à `construire`.

@@ -44,6 +44,8 @@ def maj_texte(cid):
         inn = re.search(r'<div class="in">(.*?)</div><div class="ft">', pg, re.S)
         body = inn.group(1) if inn else pg
         body = re.sub(r'<img[^>]*>', ' ', body)
+        body = re.sub(r'<span class="rg[AB]"[^>]*>[AB]</span>', '', body)
+        body = re.sub(r'<span class="src">.*?</span>', '', body)
         txt.append(re.sub(r'\s+', ' ', re.sub('<[^>]+>', ' ', body)).strip())
     T = json.load(open(R + 'data/text.json', encoding='utf8'))
     for x in T:
