@@ -1436,6 +1436,38 @@
   "d": "vendredi 23 avril 2027 · Pr D. Seguy"
  },
  {
+  "id": "ed-endo-bioch1",
+  "s": "endocrino",
+  "t": "ED1 de biochimie · Syndrome métabolique, diabète et dyslipidémies",
+  "q": [],
+  "nq": 0,
+  "d": "du 13 au 29 janvier 2027 selon le groupe · Dr J. Leclerc et Dr C. Cauffiez"
+ },
+ {
+  "id": "ed-endo-pharma",
+  "s": "endocrino",
+  "t": "ED de pharmacologie",
+  "q": [],
+  "nq": 0,
+  "d": "du 1er au 5 février 2027 selon le groupe · salle Libellule · Dr T. Ouk"
+ },
+ {
+  "id": "ed-endo-bioch2",
+  "s": "endocrino",
+  "t": "ED2 de biochimie · Insuffisance surrénalienne : l’exemple de l’hyperplasie congénitale des surrénales",
+  "q": [],
+  "nq": 0,
+  "d": "du 12 au 23 avril 2027 selon le groupe · Dr J. Leclerc et Dr C. Cauffiez"
+ },
+ {
+  "id": "ed-endo-histo",
+  "s": "endocrino",
+  "t": "ED d’histologie",
+  "q": [],
+  "nq": 0,
+  "d": "du 12 au 23 avril 2027 selon le groupe · salles L127 et L129 · Dr A. Sharif"
+ },
+ {
   "id": "anat-1",
   "s": "anat",
   "t": "Séance 1 · Neuroanatomie (8h – 10h)",
