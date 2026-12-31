@@ -76,3 +76,7 @@ En mode livre et page simple, la lecture s'ouvre **en grand d'office** : en-têt
 ## Mise à jour de l'application installée
 
 `sw.js` laisse passer les requêtes `no-store` ; au retour dans l'application, elle se recharge si `files.json` a changé de version (sauf pendant des QCM). Tout fichier de `SHELL` doit exister, sinon le service worker ne s'installe pas.
+
+## Schémas adaptés au thème (demande permanente)
+
+Tout schéma, tableau ou figure **doit prendre les couleurs du thème actif** dès que c'est possible : l'écrire en HTML ou SVG avec des variables de couleur, **jamais en image PNG** à fond blanc. Vérifier dans les quatre thèmes. Modèle : `tools/schemas.py` et le style `id="fig"` (`.fg`, panneaux `.pa` à `.pd`, `.li` « Le lien », `.re` « À retenir »). Seules les vraies photos et les figures d'auteurs gardent leurs couleurs.
