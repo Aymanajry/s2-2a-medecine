@@ -24,6 +24,14 @@ Toute fiche créée ou modifiée doit avoir :
 4. **Un « Rappel de cours » après chaque QCM**.
 5. Rien de tout cela n'est visible avant la correction. Même contenu dans la page `q/` et dans la banque.
 
+## QCM : répartition des bonnes réponses (demande permanente, 1er janvier 2027)
+
+Valable pour les **prochains QCM** du second semestre. Ne pas modifier les QCM déjà écrits sans demande.
+
+- **2,5 bonnes réponses en moyenne** par QCM de 5 items, en variant le nombre d'un QCM à l'autre.
+- **Varier la position des bonnes réponses** : A, B, C, D et E vraies à peu près aussi souvent, pas de « ABC » à répétition ni de vrai presque toujours en A.
+- Avant de publier, compter sur le lot : moyenne de bonnes réponses, part de vrai par lettre, combinaisons les plus fréquentes.
+
 ## Où c'est dans le code
 
 - Pages `q/*.html` : bloc entre `<!--plus-->` et `<!--/plus-->`. Le JSON `#plus` vaut `{"q":{clé: {"i":{clé d'item: html}, "b": html des définitions, "r":[ids de rappels]}}, "r":{id:[titre, html]}}`. Clé d'un item : empreinte **FNV-1a** du texte de `.item` sans `.corr`, `.L` ni `input` ; clé d'une question : empreinte des clés d'items **triées** et concaténées. Modifier le texte d'un item impose de recalculer ses clés — le script `tools/plus.js` les relit dans la page rendue.
