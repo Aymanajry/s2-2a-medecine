@@ -84,3 +84,12 @@ En mode livre et page simple, la lecture s'ouvre **en grand d'office** : en-têt
 ## Mise à jour de l'application installée
 
 `sw.js` laisse passer les requêtes `no-store` ; au retour dans l'application, elle se recharge si `files.json` a changé de version (sauf pendant des QCM). Tout fichier de `SHELL` doit exister, sinon le service worker ne s'installe pas.
+
+## Voix des prochaines vidéos
+
+Choix de l'utilisateur (1er janvier 2027) : les **nouvelles** vidéos sont lues par la **voix d'homme `fr_FR-tom-medium`** (Piper, 44 100 Hz).
+Les vidéos existantes gardent leur voix actuelle (`siwis`) : ne pas les refaire sans demande.
+
+- Modèle : `https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/tom/medium/fr_FR-tom-medium.onnx` (et le même nom suivi de `.json`).
+- Adapter la fréquence d'échantillonnage du montage (44 100 Hz, et non 22 050 Hz comme `siwis`).
+- Voix environ 15 % plus lente que `siwis` ; vérifier la prononciation des noms latins et des sigles.
